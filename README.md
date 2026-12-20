@@ -12,7 +12,7 @@ API boş yerlərin görüntülənməsini, rezervasiyanı, təsdiqi və ləğvi t
 | `src/SecureTicketApi` | API-nin mənbə kodu (controller-lər, servislər, verilənlər bazası modeli) |
 | `src/SecureTicketApi/Lab` | **Qəsdən zəif** endpointlər. Yalnız göstəriş üçündür, standart olaraq söndürülüb |
 | `tests/SecureTicketApi.Tests` | Təhlükəsizlik testləri (xUnit) |
-| `docs/` | DFD, verilənlər bazası diaqramı, STRIDE cədvəli |
+| `docs/` | DFD, verilənlər bazası diaqramı, STRIDE cədvəli, testlərin real nəticələri (`docs/test-results`) |
 
 ## Quraşdırma (Windows, sıfırdan)
 
@@ -77,14 +77,28 @@ Hər testin adı nəyi yoxladığını göstərir. `ZƏİFLİK:` ilə başlayanl
 
 ## Lab rejimi (zəif endpointlər)
 
-Testlər `/lab/...` endpointlərini işlədir. Onları Swagger-də görmək üçün tətbiqi bu cür işə salın:
+Testlər `/lab/...` endpointlərini işlədir. Onları Swagger-də də görmək və əl ilə sınamaq üçün tətbiqi **"lab" profili** ilə işə salın:
 
 ```powershell
-$env:Lab__Enabled = "true"
-dotnet run
+cd src\SecureTicketApi
+dotnet run --launch-profile lab
 ```
 
-**Production mühitində lab rejimi açılarsa tətbiq başlamır.** Onu heç vaxt real serverdə işə salmayın.
+Bu əmr (yalnız bu işə salma üçün) `Lab__Enabled=true` təyin edir. Swagger-də `/lab/vulnerable/...` (qəsdən zəif) və `/lab/secure/...` endpointləri görünəcək. **Production mühitində lab rejimi açılarsa tətbiq başlamır.** Onu heç vaxt real serverdə işə salmayın.
+
+## Asılılıqların zəiflik yoxlaması
+
+Layihədə istifadə olunan NuGet paketlərində (tranzitiv olanlar da daxil) məlum zəifliklərin olub-olmadığını bu əmr göstərir:
+
+```powershell
+dotnet list package --vulnerable --include-transitive
+```
+
+Normal nəticə: `has no vulnerable packages given the current sources`. Nəticələrin nümunəsi `docs/test-results/` qovluğundadır.
+
+## Harada yoxlanılıb
+
+Layihə .NET SDK 10.0.405 və PostgreSQL 16 ilə Linux mühitində build edilib və bütün testlər orada işlədilib. Windows-da eyni addımlar işləməlidir (README-dəki əmrlər Windows PowerShell üçün yazılıb), amma Windows-da ayrıca sınanmayıb.
 
 ## Təhlükəsizlik mexanizmlərinin qısa siyahısı
 

@@ -1,0 +1,1147 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="b75bdd61-7e43-4911-9901-2db9b18092c5" name="@vm 2026-12-20 21:48:37" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-20T21:48:37.1295251+04:00" queuing="2026-12-20T21:48:37.1295252+04:00" start="2026-12-20T21:48:33.2310956+04:00" finish="2026-12-20T21:48:46.7880275+04:00" />
+  <TestSettings name="default" id="ec6c77eb-5cb2-49b1-9306-81269921ed76">
+    <Deployment runDeploymentRoot="_vm_2026-12-20_21_48_37" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="5837c469-2d9c-45d7-9dac-ad1aea79750c" testId="3f1e4b80-ae7f-4ef1-d2df-c646bb2aeab0" testName="Production mühitində Lab:Enabled=true olarsa tətbiq işə düşmür" computerName="vm" duration="00:00:00.0691546" startTime="2026-12-20T21:48:40.3146164+04:00" endTime="2026-12-20T21:48:40.3834486+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5837c469-2d9c-45d7-9dac-ad1aea79750c" />
+    <UnitTestResult executionId="4828b629-bc98-4562-a075-f96fefe0d91e" testId="2409294b-f504-4cf9-fe8e-f2b6f818be00" testName="ZƏİFLİK: limitsiz endpointə 12 sorğu göndərilir -&gt; hamısı qəbul edilir, 12 yer tutulur" computerName="vm" duration="00:00:02.5141459" startTime="2026-12-20T21:48:41.0279122+04:00" endTime="2026-12-20T21:48:43.5423095+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4828b629-bc98-4562-a075-f96fefe0d91e" />
+    <UnitTestResult executionId="dafd5495-77f9-4914-a10c-63d9a4626f8f" testId="95f44c10-b26b-5ea7-2b89-84aea30a5b1b" testName="ZƏİFLİK: UNION hücumu ilə istifadəçilərin e-poçt ünvanları oğurlanır" computerName="vm" duration="00:00:00.0200780" startTime="2026-12-20T21:48:45.2085418+04:00" endTime="2026-12-20T21:48:45.2261471+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dafd5495-77f9-4914-a10c-63d9a4626f8f" />
+    <UnitTestResult executionId="a260c2cd-cab7-413f-b788-68c2b2268eed" testId="206ed0b7-4f38-e4d7-73e7-403a653b1732" testName="Başqa açarla imzalanmış token -&gt; 401" computerName="vm" duration="00:00:00.1287252" startTime="2026-12-20T21:48:39.0552257+04:00" endTime="2026-12-20T21:48:39.1840799+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a260c2cd-cab7-413f-b788-68c2b2268eed" />
+    <UnitTestResult executionId="112ce7d3-41fb-466f-bc04-a9246a929d9b" testId="265eadc3-103e-fe03-6059-d1a77d9f4018" testName="Rezervasiya: yanlış formatlı JSON və yanlış tip rədd edilir (400)" computerName="vm" duration="00:00:00.0110888" startTime="2026-12-20T21:48:44.8232299+04:00" endTime="2026-12-20T21:48:44.8368747+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="112ce7d3-41fb-466f-bc04-a9246a929d9b" />
+    <UnitTestResult executionId="59aa113c-7f12-4972-b7b4-dab070b05a58" testId="32843137-840d-ab8b-9d1a-61af19e031d2" testName="MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: &quot;A1; DROP TABLE \&quot;Seats\&quot;&quot;)" computerName="vm" duration="00:00:00.0278613" startTime="2026-12-20T21:48:45.0852188+04:00" endTime="2026-12-20T21:48:45.1131779+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="59aa113c-7f12-4972-b7b4-dab070b05a58" />
+    <UnitTestResult executionId="09caadbb-542f-400f-9cfb-45a889687f40" testId="39cf6b14-7d19-a880-0763-4cf833e1d79b" testName="Tokenin məzmunu (role=Admin) dəyişdirilib, imza saxlanılıb -&gt; 401" computerName="vm" duration="00:00:00.0088359" startTime="2026-12-20T21:48:39.7423112+04:00" endTime="2026-12-20T21:48:39.7514233+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="09caadbb-542f-400f-9cfb-45a889687f40" />
+    <UnitTestResult executionId="43149bf9-ea80-463e-8cb0-b6457cb180da" testId="92d212ef-45e0-c4e6-6683-3d30d1b33c5e" testName="MÜDAFİƏ (brute force): eyni IP-dən 6 səhv giriş cəhdindən 3-ü keçir, qalanı 429 alır" computerName="vm" duration="00:00:00.3699791" startTime="2026-12-20T21:48:40.5262527+04:00" endTime="2026-12-20T21:48:40.8966168+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="43149bf9-ea80-463e-8cb0-b6457cb180da" />
+    <UnitTestResult executionId="f300dbad-a30a-48e0-bf18-131d63d77323" testId="ee342b3d-6f8d-bcd6-1b1c-5e35b393fbe1" testName="Parol bazada açıq mətnlə deyil, heş şəklində saxlanılır" computerName="vm" duration="00:00:00.0935900" startTime="2026-12-20T21:48:39.6481377+04:00" endTime="2026-12-20T21:48:39.7419712+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f300dbad-a30a-48e0-bf18-131d63d77323" />
+    <UnitTestResult executionId="86796b2b-2714-436d-a86e-7c26ff928b73" testId="a8ba4b40-9d8c-2983-edf7-7c4c1f03e016" testName="MÜDAFİƏ: rezervasiya sorğusuna userId/status/expiresAtUtc qoşmaq olmur (400)" computerName="vm" duration="00:00:02.7776512" startTime="2026-12-20T21:48:34.2936594+04:00" endTime="2026-12-20T21:48:37.0845034+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="86796b2b-2714-436d-a86e-7c26ff928b73" />
+    <UnitTestResult executionId="f078c8bf-d508-4297-9852-715e44bc18e3" testId="1229ec3d-aa6f-b465-38fc-e3a8a46d6d64" testName="ZƏİFLİK (IDOR): başqasının rezervasiyasının id-sini bilən hücumçu onu oxuya bilir" computerName="vm" duration="00:00:00.0345704" startTime="2026-12-20T21:48:45.4557549+04:00" endTime="2026-12-20T21:48:45.4903747+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f078c8bf-d508-4297-9852-715e44bc18e3" />
+    <UnitTestResult executionId="b56d3b91-6e99-4dee-a358-960904db5b21" testId="12ceb498-f101-e5db-1208-9e1e4aa8f3e0" testName="MÜDAFİƏ: seat siyahısı başqasının kimliyini göstərmir (yalnız IsAvailable)" computerName="vm" duration="00:00:00.0794094" startTime="2026-12-20T21:48:37.6621337+04:00" endTime="2026-12-20T21:48:37.7399903+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b56d3b91-6e99-4dee-a358-960904db5b21" />
+    <UnitTestResult executionId="aa146906-859a-4ff1-9fe1-501e631078c4" testId="ef75ec87-355d-90fc-df5d-937cd146abd8" testName="MÜDAFİƏ: ləğv edilmiş rezervasiya təsdiqlənmir (409)" computerName="vm" duration="00:00:00.0369587" startTime="2026-12-20T21:48:46.0998173+04:00" endTime="2026-12-20T21:48:46.1395150+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aa146906-859a-4ff1-9fe1-501e631078c4" />
+    <UnitTestResult executionId="58d4dad0-7c39-435d-b118-473af97390c0" testId="db1dbeee-29b5-368a-1fe0-47d06c55324f" testName="MÜDAFİƏ: limitə çatan istifadəçi rezervasiyanı ləğv edəndən sonra yenidən yer tuta bilir" computerName="vm" duration="00:00:00.1152644" startTime="2026-12-20T21:48:38.1312532+04:00" endTime="2026-12-20T21:48:38.2465797+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="58d4dad0-7c39-435d-b118-473af97390c0" />
+    <UnitTestResult executionId="8db22260-1a10-4b21-adce-8f87d1de3d4e" testId="bd935a49-fddc-a72e-ed0d-ae51738fc369" testName="MÜDAFİƏ: log forging - e-poçtdakı yeni sətir simvolları jurnala keçmir" computerName="vm" duration="00:00:00.0818753" startTime="2026-12-20T21:48:44.1220712+04:00" endTime="2026-12-20T21:48:44.2040686+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8db22260-1a10-4b21-adce-8f87d1de3d4e" />
+    <UnitTestResult executionId="b8ee8788-6be2-40e3-b4f2-3ad1f8d4a93b" testId="a1773ec2-7fcd-3e32-9455-e8935f3e691b" testName="MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: &quot;' UNION SELECT \&quot;Email\&quot; AS \&quot;Value\&quot; FROM \&quot;Users&quot;···)" computerName="vm" duration="00:00:00.0172060" startTime="2026-12-20T21:48:45.0494592+04:00" endTime="2026-12-20T21:48:45.0667487+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b8ee8788-6be2-40e3-b4f2-3ad1f8d4a93b" />
+    <UnitTestResult executionId="a89e1f29-f280-4bf9-8eb2-2127550301e8" testId="54f46867-7157-a21a-723b-cef55e669547" testName="ZƏİFLİK: zəif endpoint xəta zamanı stack trace və SQL mətnini istifadəçiyə göstərir" computerName="vm" duration="00:00:00.0116475" startTime="2026-12-20T21:48:44.2044308+04:00" endTime="2026-12-20T21:48:44.2161510+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a89e1f29-f280-4bf9-8eb2-2127550301e8" />
+    <UnitTestResult executionId="807a4b70-83c7-4dbd-9d14-83bd961d3fb5" testId="e82abdfa-7f5a-6159-3118-9d8e5cd6e67e" testName="Siyahı: öz rezervasiyalar səhifələnərək qaytarılır" computerName="vm" duration="00:00:00.1905221" startTime="2026-12-20T21:48:46.4084888+04:00" endTime="2026-12-20T21:48:46.6018368+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="807a4b70-83c7-4dbd-9d14-83bd961d3fb5" />
+    <UnitTestResult executionId="fd03b4e3-5d52-4e0a-9869-c53d2b13b63d" testId="b1c8737a-16cb-7e85-512e-ae36cebb1d96" testName="MÜDAFİƏ: iki istifadəçi A12-ni eyni anda rezerv edir -&gt; yalnız biri uğurlu olur" computerName="vm" duration="00:00:00.0329481" startTime="2026-12-20T21:48:38.6940415+04:00" endTime="2026-12-20T21:48:38.7248503+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fd03b4e3-5d52-4e0a-9869-c53d2b13b63d" />
+    <UnitTestResult executionId="e1ac31a1-06ab-450c-acc5-08943c9c6753" testId="4b2f0bb4-0d66-0ed3-a296-3652585354d9" testName="MÜDAFİƏ: xəta server jurnalına yazılır (araşdırma üçün), istifadəçiyə yox" computerName="vm" duration="00:00:00.0136382" startTime="2026-12-20T21:48:44.1078496+04:00" endTime="2026-12-20T21:48:44.1217707+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e1ac31a1-06ab-450c-acc5-08943c9c6753" />
+    <UnitTestResult executionId="43137692-5532-452a-a5e6-98663d928a5e" testId="d4436efa-52c6-b4c2-20b6-ca757ea8d1ad" testName="Səhifələmə: həddindən böyük və ya yanlış parametrlər rədd edilir (400)(query: &quot;page=0&amp;pageSize=10&quot;)" computerName="vm" duration="00:00:00.1521840" startTime="2026-12-20T21:48:44.5355216+04:00" endTime="2026-12-20T21:48:44.6881578+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="43137692-5532-452a-a5e6-98663d928a5e" />
+    <UnitTestResult executionId="d4db60d6-9cf6-4255-8b05-96d95d495cc1" testId="8bbf8cbc-e9ab-d766-1072-e38792e2a36b" testName="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;a@example.com&quot;, password: &quot;NoDigitsInThisPassword&quot;)" computerName="vm" duration="00:00:00.0022463" startTime="2026-12-20T21:48:44.7370239+04:00" endTime="2026-12-20T21:48:44.7393319+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d4db60d6-9cf6-4255-8b05-96d95d495cc1" />
+    <UnitTestResult executionId="912e0ff4-1e2b-4043-b6d8-542fad6041f8" testId="cac1b7d0-2511-b054-f59f-c83c5dd23d5e" testName="MÜDAFİƏ (user enumeration): mövcud olmayan e-poçt və səhv parol EYNİ cavabı verir" computerName="vm" duration="00:00:00.2750720" startTime="2026-12-20T21:48:39.1949994+04:00" endTime="2026-12-20T21:48:39.4741735+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="912e0ff4-1e2b-4043-b6d8-542fad6041f8" />
+    <UnitTestResult executionId="57027798-f302-40cf-b47d-80e4801439b2" testId="00c5c39c-503c-fc41-747c-dae28187d403" testName="Rezervasiya: mövcud olmayan yer -&gt; 404" computerName="vm" duration="00:00:00.0132236" startTime="2026-12-20T21:48:44.8089322+04:00" endTime="2026-12-20T21:48:44.8229319+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="57027798-f302-40cf-b47d-80e4801439b2" />
+    <UnitTestResult executionId="b21bc3b8-c372-47dd-9d87-834f3eed1aef" testId="6e291bdc-5964-f181-58e2-f181bd8d745b" testName="ZƏİFLİK: hücumçu qurbanın rezervasiyasını təsdiqləyir" computerName="vm" duration="00:00:00.0562728" startTime="2026-12-20T21:48:45.5823324+04:00" endTime="2026-12-20T21:48:45.6387605+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b21bc3b8-c372-47dd-9d87-834f3eed1aef" />
+    <UnitTestResult executionId="fc6321c1-c80f-4bda-8043-d8ec7b439bf7" testId="f90d24e5-fd81-f6d6-d1dd-0b2bd6ca15aa" testName="Yanlış audience və ya issuer olan token -&gt; 401" computerName="vm" duration="00:00:00.0102758" startTime="2026-12-20T21:48:39.1844154+04:00" endTime="2026-12-20T21:48:39.1947336+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fc6321c1-c80f-4bda-8043-d8ec7b439bf7" />
+    <UnitTestResult executionId="3ca1e210-7f08-4c39-8b8c-e1efc58010a1" testId="53276ea0-8d04-30be-a6db-e9b6cab36e8f" testName="Qeydiyyat -&gt; giriş -&gt; token ilə qorunan endpoint: tam axın işləyir" computerName="vm" duration="00:00:00.2119401" startTime="2026-12-20T21:48:39.7516805+04:00" endTime="2026-12-20T21:48:39.9663508+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3ca1e210-7f08-4c39-8b8c-e1efc58010a1" />
+    <UnitTestResult executionId="a0c69d40-6f7f-4cb8-b1cc-691bc288968f" testId="138e7520-9f82-ac0d-1e59-bc52e93e583f" testName="MÜDAFİƏ (IDOR): mövcud olmayan id ilə başqasının id-si EYNİ cavabı verir (404) - varlıq bilinmir" computerName="vm" duration="00:00:00.0263364" startTime="2026-12-20T21:48:45.5190536+04:00" endTime="2026-12-20T21:48:45.5454564+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a0c69d40-6f7f-4cb8-b1cc-691bc288968f" />
+    <UnitTestResult executionId="89872cb0-a816-4ba6-8c64-160c84365032" testId="1acd785b-83bf-6caf-80a4-56b4e6530e6b" testName="MÜDAFİƏ: müddəti bitmiş rezervasiya təsdiqlənmir (server saatına görə)" computerName="vm" duration="00:00:00.0450954" startTime="2026-12-20T21:48:46.0167725+04:00" endTime="2026-12-20T21:48:46.0619751+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="89872cb0-a816-4ba6-8c64-160c84365032" />
+    <UnitTestResult executionId="3513bce3-639a-4f9b-ad45-6027efa26717" testId="df0749b5-687c-b100-bfe5-9f13f134a5a9" testName="MÜDAFİƏ: təsdiqlənmiş rezervasiya ləğv edilə bilər və yer yenidən boşalır" computerName="vm" duration="00:00:00.0401693" startTime="2026-12-20T21:48:46.2946606+04:00" endTime="2026-12-20T21:48:46.3349092+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3513bce3-639a-4f9b-ad45-6027efa26717" />
+    <UnitTestResult executionId="e07b4018-d1aa-48d4-a004-8b2367dc9c43" testId="e07f3a01-14d5-7ae1-63d1-659a8c03ba89" testName="MÜDAFİƏ: doğrulamadan keçən dəyər də parametr kimi göndərilir; normal axtarış düzgün işləyir" computerName="vm" duration="00:00:00.0451361" startTime="2026-12-20T21:48:45.1622073+04:00" endTime="2026-12-20T21:48:45.2081784+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e07b4018-d1aa-48d4-a004-8b2367dc9c43" />
+    <UnitTestResult executionId="f8eb71a3-fe4f-412b-a203-b88cccf83bc1" testId="98e357e6-b259-aaad-f552-fb08ba9d2bf1" testName="ZƏİFLİK: bir istifadəçi 10 paralel sorğu ilə 10 yer tutur (limit yoxdur)" computerName="vm" duration="00:00:00.2916904" startTime="2026-12-20T21:48:38.2469340+04:00" endTime="2026-12-20T21:48:38.5386974+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f8eb71a3-fe4f-412b-a203-b88cccf83bc1" />
+    <UnitTestResult executionId="6c0b9041-e5fd-47a3-b464-0d3ee4f56fd3" testId="bf2365e9-24b5-b761-eeb8-8cc2d2cea0ff" testName="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;a@example.com&quot;, password: &quot;short1A&quot;)" computerName="vm" duration="00:00:00.0029510" startTime="2026-12-20T21:48:44.7282640+04:00" endTime="2026-12-20T21:48:44.7311891+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6c0b9041-e5fd-47a3-b464-0d3ee4f56fd3" />
+    <UnitTestResult executionId="8cb194cc-6a56-4942-b661-319df1d55b16" testId="fe3eae09-69d7-d181-1d65-9b6ab1562337" testName="MÜDAFİƏ: təsdiqlənmiş (satılmış) yer başqası tərəfindən rezerv edilə bilmir" computerName="vm" duration="00:00:00.2175258" startTime="2026-12-20T21:48:45.7774756+04:00" endTime="2026-12-20T21:48:45.9951816+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8cb194cc-6a56-4942-b661-319df1d55b16" />
+    <UnitTestResult executionId="2f8546ce-3a29-405b-89fe-525aaa37b4c2" testId="28bf32ed-f3e6-2927-0b4a-db2b365d8235" testName="MÜDAFİƏ: eyni xəta zamanı istifadəçi yalnız ümumi mesaj və traceId görür" computerName="vm" duration="00:00:00.0217343" startTime="2026-12-20T21:48:44.0859221+04:00" endTime="2026-12-20T21:48:44.1075629+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2f8546ce-3a29-405b-89fe-525aaa37b4c2" />
+    <UnitTestResult executionId="fee94266-9010-40ad-8bcc-0a1e243f5848" testId="eb31fa6c-f041-aa74-c9bf-8b6521b3c25a" testName="MÜDAFİƏ: eyni istifadəçinin 12 rezervasiya sorğusundan yalnız 5-i limitdən keçir, qalanı 429 alır" computerName="vm" duration="00:00:00.0553450" startTime="2026-12-20T21:48:40.9722090+04:00" endTime="2026-12-20T21:48:41.0276346+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fee94266-9010-40ad-8bcc-0a1e243f5848" />
+    <UnitTestResult executionId="717ff7d3-f0f3-4bcb-86fd-5d6b8998649e" testId="a3a15695-dfc5-794d-1bb7-3a963a93bf0e" testName="MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: &quot;A1' --&quot;)" computerName="vm" duration="00:00:00.0178970" startTime="2026-12-20T21:48:45.0669739+04:00" endTime="2026-12-20T21:48:45.0849677+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="717ff7d3-f0f3-4bcb-86fd-5d6b8998649e" />
+    <UnitTestResult executionId="5492fdba-2734-4116-a7c4-eaa2955234ff" testId="f4456c24-f548-dc36-c598-ca32923be756" testName="MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: &quot;' OR '1'='1&quot;)" computerName="vm" duration="00:00:00.1586042" startTime="2026-12-20T21:48:44.8918479+04:00" endTime="2026-12-20T21:48:45.0491676+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5492fdba-2734-4116-a7c4-eaa2955234ff" />
+    <UnitTestResult executionId="e57cc861-d794-4f2f-82ac-be55d7d36524" testId="379d2dba-251f-e352-440c-5c4741ee62e8" testName="ZƏİFLİK: ' OR '1'='1 ilə axtarış yalnız 1 yer əvəzinə bazadakı BÜTÜN tədbirlərin bütün yerlərini qaytarır" computerName="vm" duration="00:00:00.0443301" startTime="2026-12-20T21:48:45.1134684+04:00" endTime="2026-12-20T21:48:45.1606631+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e57cc861-d794-4f2f-82ac-be55d7d36524" />
+    <UnitTestResult executionId="ca0f8235-9aa1-4fda-9cbd-098b35b434b7" testId="fa8439ba-5c04-1816-b097-49b5f9d67833" testName="MÜDAFİƏ: istifadəçi yalnız öz rezervasiyalarını siyahıda görür" computerName="vm" duration="00:00:00.0361507" startTime="2026-12-20T21:48:45.5457908+04:00" endTime="2026-12-20T21:48:45.5820343+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ca0f8235-9aa1-4fda-9cbd-098b35b434b7" />
+    <UnitTestResult executionId="f42a1bef-af95-4f37-b1ac-764dc18c59c9" testId="222ba0db-7bea-30a4-6a82-4feb92ee3ea4" testName="MÜDAFİƏ: yanlış JSON və naməlum sahə cavabı daxili .NET tip adlarını və parser detallarını göstərmir(json: &quot;{bu json deyil&quot;)" computerName="vm" duration="00:00:00.1441755" startTime="2026-12-20T21:48:43.5875889+04:00" endTime="2026-12-20T21:48:43.7313798+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f42a1bef-af95-4f37-b1ac-764dc18c59c9" />
+    <UnitTestResult executionId="190fee53-c535-4962-aae0-c1112f206323" testId="968a4de0-3f57-11be-70e1-4cb6ba58403a" testName="ZƏİFLİK: hücumçu qurbanın rezervasiyasını ləğv edir və yeri boşaldır" computerName="vm" duration="00:00:00.0371383" startTime="2026-12-20T21:48:45.6855016+04:00" endTime="2026-12-20T21:48:45.7244770+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="190fee53-c535-4962-aae0-c1112f206323" />
+    <UnitTestResult executionId="3284e855-9d2f-4d72-8124-a55a99101b8a" testId="535f5ce3-a9d1-ce7d-ea6a-811547ae8f4c" testName="MÜDAFİƏ: müddət bitəndən sonra yer başqasına açılır, köhnə sahib artıq təsdiqləyə bilmir" computerName="vm" duration="00:00:00.0433083" startTime="2026-12-20T21:48:46.1398580+04:00" endTime="2026-12-20T21:48:46.1804604+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3284e855-9d2f-4d72-8124-a55a99101b8a" />
+    <UnitTestResult executionId="7dbef517-80df-435d-bac4-606e3c6e1499" testId="1e5478e4-6399-15c3-a6d3-bffafc99a463" testName="Etibarlı token ilə sorğu -&gt; 200" computerName="vm" duration="00:00:00.0093789" startTime="2026-12-20T21:48:39.9666453+04:00" endTime="2026-12-20T21:48:39.9746036+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7dbef517-80df-435d-bac4-606e3c6e1499" />
+    <UnitTestResult executionId="df73d084-3cf3-4562-bb1c-9499b51ae2ef" testId="1f8b1d8e-509b-6ab9-52cf-ba6255a78f01" testName="MÜDAFİƏ (IDOR): başqasının rezervasiyası 404 qaytarır, öz rezervasiyası oxunur" computerName="vm" duration="00:00:00.0280291" startTime="2026-12-20T21:48:45.4907081+04:00" endTime="2026-12-20T21:48:45.5187495+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="df73d084-3cf3-4562-bb1c-9499b51ae2ef" />
+    <UnitTestResult executionId="0b1921cc-2410-4b81-adad-d0c341085273" testId="1d12093a-a56f-2f9a-bda2-a5f4d4776b5c" testName="MÜDAFİƏ: eyni rezervasiya iki dəfə təsdiqlənmir və iki dəfə ləğv edilmir" computerName="vm" duration="00:00:00.0390799" startTime="2026-12-20T21:48:46.1807561+04:00" endTime="2026-12-20T21:48:46.2198645+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0b1921cc-2410-4b81-adad-d0c341085273" />
+    <UnitTestResult executionId="86c43b42-f7bc-4da1-942b-0d3538f3bcef" testId="ecc64b50-4b8e-65b1-80eb-6443affe8b0e" testName="Token olmadan qorunan endpointə müraciət -&gt; 401" computerName="vm" duration="00:00:00.0031421" startTime="2026-12-20T21:48:39.4745296+04:00" endTime="2026-12-20T21:48:39.4775877+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="86c43b42-f7bc-4da1-942b-0d3538f3bcef" />
+    <UnitTestResult executionId="c4befd3f-a250-4d0c-a52b-02d135258b45" testId="26d74f7d-ef83-ac05-6212-cbd1ae674fac" testName="ZƏİFLİK (Mass Assignment): qeydiyyatda role=Admin göndərən hücumçu administrator olur" computerName="vm" duration="00:00:00.1013003" startTime="2026-12-20T21:48:37.5597865+04:00" endTime="2026-12-20T21:48:37.6618534+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c4befd3f-a250-4d0c-a52b-02d135258b45" />
+    <UnitTestResult executionId="d8bdbdfe-b6b6-4573-ae33-b7048acdb336" testId="7a65485c-c65e-0139-fd9a-9fbe70d35b66" testName="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;a@example.com&quot;, password: &quot;alllowercase12345&quot;)" computerName="vm" duration="00:00:00.0104887" startTime="2026-12-20T21:48:44.7185533+04:00" endTime="2026-12-20T21:48:44.7279338+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d8bdbdfe-b6b6-4573-ae33-b7048acdb336" />
+    <UnitTestResult executionId="dcf89536-1d57-43d5-afd0-5ed76a37f714" testId="e1b86bdd-c44c-bd9f-7d89-c2b4146ee8ba" testName="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;not-an-email&quot;, password: &quot;Str0ng-Test-Passw0rd!&quot;)" computerName="vm" duration="00:00:00.0031142" startTime="2026-12-20T21:48:44.7313830+04:00" endTime="2026-12-20T21:48:44.7345560+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dcf89536-1d57-43d5-afd0-5ed76a37f714" />
+    <UnitTestResult executionId="807cb6cd-cc5b-4aad-9df3-4423413aa2ff" testId="6cb84d29-d368-9a41-2cee-60766491ad72" testName="ZƏİFLİK: müddəti bitmiş rezervasiya təsdiqlənir (müddət yoxlanılmır)" computerName="vm" duration="00:00:00.0272762" startTime="2026-12-20T21:48:46.2545557+04:00" endTime="2026-12-20T21:48:46.2790918+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="807cb6cd-cc5b-4aad-9df3-4423413aa2ff" />
+    <UnitTestResult executionId="740ccceb-91d3-4b46-ade3-af9578e7bd04" testId="d65bbdfd-286e-20ca-99f8-fe01f10a75b9" testName="Cavablarda istifadəçi və təhlükəsizlik başlıqları: nosniff, DENY, no-store" computerName="vm" duration="00:00:00.0158042" startTime="2026-12-20T21:48:44.7928782+04:00" endTime="2026-12-20T21:48:44.8086364+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="740ccceb-91d3-4b46-ade3-af9578e7bd04" />
+    <UnitTestResult executionId="c1e11c4d-db17-479c-bebd-8b7ee095c8c3" testId="01945b93-18e7-48eb-c1fe-33d10818c6ae" testName="ZƏİFLİK: ləğv edilmiş rezervasiya yenidən təsdiqlənir (status keçidi yoxlanılmır)" computerName="vm" duration="00:00:00.0308568" startTime="2026-12-20T21:48:46.3352178+04:00" endTime="2026-12-20T21:48:46.3661978+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c1e11c4d-db17-479c-bebd-8b7ee095c8c3" />
+    <UnitTestResult executionId="cbbe98a9-239a-47fe-9d17-0366ffa95268" testId="9d39e22c-f3ce-fc7c-0597-81b2f9d4ad65" testName="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;&quot;, password: &quot;Str0ng-Test-Passw0rd!&quot;)" computerName="vm" duration="00:00:00.0020427" startTime="2026-12-20T21:48:44.7395028+04:00" endTime="2026-12-20T21:48:44.7416117+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cbbe98a9-239a-47fe-9d17-0366ffa95268" />
+    <UnitTestResult executionId="cc0dcdf2-3170-426c-950a-2d82a82e4971" testId="29e0bf29-da3d-7ae5-d839-5226b432c0c9" testName="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;a@example.com&quot;, password: &quot;ALLUPPERCASE12345&quot;)" computerName="vm" duration="00:00:00.0019679" startTime="2026-12-20T21:48:44.7347500+04:00" endTime="2026-12-20T21:48:44.7368130+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cc0dcdf2-3170-426c-950a-2d82a82e4971" />
+    <UnitTestResult executionId="afc38e3e-32cc-40e2-a8c6-91cd5d7f8503" testId="1725d231-7af2-a002-3cf0-a77b88586384" testName="JWT açarı çox qısadırsa (&lt;32 bayt) tətbiq işə düşmür" computerName="vm" duration="00:00:00.1441425" startTime="2026-12-20T21:48:40.1684952+04:00" endTime="2026-12-20T21:48:40.3134796+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="afc38e3e-32cc-40e2-a8c6-91cd5d7f8503" />
+    <UnitTestResult executionId="8c11f214-16e9-49e2-b99d-cd928ae727b3" testId="cdbd7065-1446-1c41-16d6-d0bc53f8c2c1" testName="MÜDAFİƏ: tədbir başlayıbsa rezervasiya edilmir" computerName="vm" duration="00:00:00.0149217" startTime="2026-12-20T21:48:46.2793819+04:00" endTime="2026-12-20T21:48:46.2943915+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8c11f214-16e9-49e2-b99d-cd928ae727b3" />
+    <UnitTestResult executionId="4e9a6fff-4bd9-4a4b-9a98-064dba54e361" testId="22ad6ad5-6756-c910-27d5-2a9dfffc2e90" testName="Adi istifadəçi tədbir yarada bilmir (403), administrator yarada bilir (201)" computerName="vm" duration="00:00:00.0614541" startTime="2026-12-20T21:48:39.5906114+04:00" endTime="2026-12-20T21:48:39.6478448+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4e9a6fff-4bd9-4a4b-9a98-064dba54e361" />
+    <UnitTestResult executionId="beaa8fc8-75e7-48ca-a771-d58b65f2c32c" testId="28124e3d-61dc-8bd9-f5f1-cb302e0fc26c" testName="Eyni e-poçtla ikinci qeydiyyat -&gt; 409" computerName="vm" duration="00:00:00.1015752" startTime="2026-12-20T21:48:39.4840203+04:00" endTime="2026-12-20T21:48:39.5880192+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="beaa8fc8-75e7-48ca-a771-d58b65f2c32c" />
+    <UnitTestResult executionId="3e20649a-1065-4d88-99e3-5c71cc7c0b3d" testId="18d6c322-d27a-5a89-2e1d-dbd7d01a6959" testName="Səhifələmə: həddindən böyük və ya yanlış parametrlər rədd edilir (400)(query: &quot;page=-5&amp;pageSize=10&quot;)" computerName="vm" duration="00:00:00.0180145" startTime="2026-12-20T21:48:44.6916389+04:00" endTime="2026-12-20T21:48:44.7064650+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3e20649a-1065-4d88-99e3-5c71cc7c0b3d" />
+    <UnitTestResult executionId="e6f5314e-8edc-463d-b14c-c38fdc95bf1a" testId="6ad154d7-ef37-ddc3-a1ec-d4980468dc35" testName="appsettings.json-da məxfi məlumat yoxdur (JWT açarı, bağlantı sətri, parol)" computerName="vm" duration="00:00:00.0108653" startTime="2026-12-20T21:48:40.0371345+04:00" endTime="2026-12-20T21:48:40.0438999+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e6f5314e-8edc-463d-b14c-c38fdc95bf1a" />
+    <UnitTestResult executionId="24d79d82-91b5-43cc-a947-8c337830b461" testId="77e949ad-e1d3-3b4f-a163-b52c5ce2ab3a" testName="MÜDAFİƏ: limit istifadəçi başınadır - başqa istifadəçi təsirlənmir" computerName="vm" duration="00:00:00.0749007" startTime="2026-12-20T21:48:40.8969667+04:00" endTime="2026-12-20T21:48:40.9718846+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="24d79d82-91b5-43cc-a947-8c337830b461" />
+    <UnitTestResult executionId="15eb758c-4eaa-4e05-a87d-20e91014b37a" testId="e1cbef31-0031-f1f2-f8c3-7ef2fa0b1c4a" testName="Müddəti bitmiş token -&gt; 401" computerName="vm" duration="00:00:00.0032562" startTime="2026-12-20T21:48:39.9748791+04:00" endTime="2026-12-20T21:48:39.9778893+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="15eb758c-4eaa-4e05-a87d-20e91014b37a" />
+    <UnitTestResult executionId="1356541f-9298-4d0d-b5f9-744d763db810" testId="7e5c5d43-17a9-94a5-a677-9a326cc94490" testName="MÜDAFİƏ: adi qeydiyyat həmişə 'User' rolu ilə yaradılır" computerName="vm" duration="00:00:00.1299148" startTime="2026-12-20T21:48:37.4258643+04:00" endTime="2026-12-20T21:48:37.5584002+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1356541f-9298-4d0d-b5f9-744d763db810" />
+    <UnitTestResult executionId="ebab121f-ae1c-430b-8d0c-2caa7783ac92" testId="80c49d99-55dc-3b74-9b18-075deeafd9d6" testName="Səhifələmə: həddindən böyük və ya yanlış parametrlər rədd edilir (400)(query: &quot;page=1&amp;pageSize=1000&quot;)" computerName="vm" duration="00:00:00.0103569" startTime="2026-12-20T21:48:44.7067065+04:00" endTime="2026-12-20T21:48:44.7182663+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ebab121f-ae1c-430b-8d0c-2caa7783ac92" />
+    <UnitTestResult executionId="768d9a22-3c38-4126-a9a3-2ce253e3495b" testId="a7aee738-9bb1-6b79-b651-0164009341ff" testName="MÜDAFİƏ: arxa plan təmizləyicisi müddəti bitmiş tutmaları azad edir" computerName="vm" duration="00:00:00.0370170" startTime="2026-12-20T21:48:46.0622916+04:00" endTime="2026-12-20T21:48:46.0995105+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="768d9a22-3c38-4126-a9a3-2ce253e3495b" />
+    <UnitTestResult executionId="a27968e2-3843-4fc4-a570-3743f4d4f278" testId="eec2939b-8d3a-77ab-1a7f-7e103acc7032" testName="Mənbə kodunda sərt kodlanmış açar və parol yoxdur" computerName="vm" duration="00:00:00.0052620" startTime="2026-12-20T21:48:40.0274201+04:00" endTime="2026-12-20T21:48:40.0328908+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a27968e2-3843-4fc4-a570-3743f4d4f278" />
+    <UnitTestResult executionId="30b45fba-41bf-436d-84e8-e184e9b04e78" testId="4a1d0ed9-87fa-ef8f-54b7-8e6d94a12c60" testName="Rezervasiya: boş (Guid.Empty) seatId rədd edilir (400)" computerName="vm" duration="00:00:00.0280643" startTime="2026-12-20T21:48:44.7618482+04:00" endTime="2026-12-20T21:48:44.7926064+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="30b45fba-41bf-436d-84e8-e184e9b04e78" />
+    <UnitTestResult executionId="52ac17a9-b04d-43d1-8f4d-1d968786bb41" testId="46201865-89d7-6c33-82be-0c7fea682aef" testName="ZƏİFLİK: iki istifadəçi A12-ni eyni anda rezerv edir -&gt; hər ikisi uğurlu olur (ikiqat satış)" computerName="vm" duration="00:00:00.2340893" startTime="2026-12-20T21:48:38.7252612+04:00" endTime="2026-12-20T21:48:38.9642685+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="52ac17a9-b04d-43d1-8f4d-1d968786bb41" />
+    <UnitTestResult executionId="2df9178c-a522-465c-981b-25b7bd34780e" testId="ebd3fd4a-b57c-8a98-f9f0-12b42df6c970" testName="Tam axın: tədbir yarat -&gt; boş yerlər -&gt; rezerv et -&gt; təsdiqlə -&gt; ləğv et" computerName="vm" duration="00:00:00.0783171" startTime="2026-12-20T21:48:46.6021471+04:00" endTime="2026-12-20T21:48:46.6779189+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2df9178c-a522-465c-981b-25b7bd34780e" />
+    <UnitTestResult executionId="223dc68c-c3a3-4e2a-91ab-860d1b85c40e" testId="d9ec7088-35d5-3d79-10fb-ccd1693e1dee" testName="MÜDAFİƏ: parol, JWT token və tam e-poçt jurnala yazılmır; uğursuz giriş maskalı e-poçtla qeyd olunur" computerName="vm" duration="00:00:00.2593817" startTime="2026-12-20T21:48:43.8262364+04:00" endTime="2026-12-20T21:48:44.0854454+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="223dc68c-c3a3-4e2a-91ab-860d1b85c40e" />
+    <UnitTestResult executionId="465d12a9-f4d0-4e53-84df-9c7ae388a09b" testId="b18e84a8-97bf-38ef-9aab-de73a9ab7b35" testName="MÜDAFİƏ: yanlış JSON və naməlum sahə cavabı daxili .NET tip adlarını və parser detallarını göstərmir(json: &quot;{\&quot;email\&quot;:\&quot;x@example.test\&quot;,\&quot;password\&quot;:\&quot;Str0n&quot;···)" computerName="vm" duration="00:00:00.0936211" startTime="2026-12-20T21:48:43.7316757+04:00" endTime="2026-12-20T21:48:43.8258675+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="465d12a9-f4d0-4e53-84df-9c7ae388a09b" />
+    <UnitTestResult executionId="094947f7-5da9-40f9-9b4c-144d9cc27b10" testId="b96988c6-390e-6801-5c2e-ae70f7daea01" testName="İmzasız token (alg=none) ilə Admin rolu iddiası -&gt; 401" computerName="vm" duration="00:00:00.0068652" startTime="2026-12-20T21:48:39.9941399+04:00" endTime="2026-12-20T21:48:40.0027403+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="094947f7-5da9-40f9-9b4c-144d9cc27b10" />
+    <UnitTestResult executionId="8a95114b-a3d9-43e7-bab0-f299748c151d" testId="f5dff999-76e1-7779-c211-d3e0081d6c1e" testName="MÜDAFİƏ: başqasının rezervasiyasını təsdiqləmək olmur (404), status dəyişmir" computerName="vm" duration="00:00:00.1859849" startTime="2026-12-20T21:48:45.2690080+04:00" endTime="2026-12-20T21:48:45.4554531+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8a95114b-a3d9-43e7-bab0-f299748c151d" />
+    <UnitTestResult executionId="eebe8c0d-2f7f-4c40-abcf-9167dc3e5791" testId="fb9fce6c-70af-de69-482b-a119cf19aa7d" testName="MÜDAFİƏ: 20 istifadəçi eyni yeri eyni anda tutmağa çalışır -&gt; düz 1 qalib" computerName="vm" duration="00:00:00.1522742" startTime="2026-12-20T21:48:38.5389635+04:00" endTime="2026-12-20T21:48:38.6938001+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eebe8c0d-2f7f-4c40-abcf-9167dc3e5791" />
+    <UnitTestResult executionId="f84fb96c-fbb9-4e6a-91eb-484be7cf2d71" testId="1bf8b0f2-ca65-3884-314e-663d1aad4389" testName="MÜDAFİƏ: bir istifadəçi 10 paralel sorğu göndərsə də yalnız 4 yer tuta bilir" computerName="vm" duration="00:00:00.3234504" startTime="2026-12-20T21:48:37.8096017+04:00" endTime="2026-12-20T21:48:38.1308805+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f84fb96c-fbb9-4e6a-91eb-484be7cf2d71" />
+    <UnitTestResult executionId="53d59b75-55a2-4c4d-9b2e-caf35bfc44de" testId="83c78f36-750a-bf3b-67fe-f9ecbaedba56" testName="Tədbir: keçmiş tarix və həddindən uzun ad rədd edilir (400)" computerName="vm" duration="00:00:00.0158436" startTime="2026-12-20T21:48:44.7418824+04:00" endTime="2026-12-20T21:48:44.7603997+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="53d59b75-55a2-4c4d-9b2e-caf35bfc44de" />
+    <UnitTestResult executionId="52613bdd-67e9-46be-b5fd-92f439c932c5" testId="13edc2b1-15b3-f43d-034d-040a3dbb1a33" testName="MÜDAFİƏ: rezervasiyanın sahibi, statusu və bitmə vaxtı serverdə təyin olunur" computerName="vm" duration="00:00:00.2840108" startTime="2026-12-20T21:48:37.1021570+04:00" endTime="2026-12-20T21:48:37.3737799+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="52613bdd-67e9-46be-b5fd-92f439c932c5" />
+    <UnitTestResult executionId="f3521f03-8b1f-4dd0-8486-ec644c87f43f" testId="944cbb2f-e227-b1d4-9397-561e23c2ef1f" testName="JWT açarı verilməyibsə tətbiq işə düşmür (fail fast)" computerName="vm" duration="00:00:00.1236552" startTime="2026-12-20T21:48:40.0441782+04:00" endTime="2026-12-20T21:48:40.1681332+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f3521f03-8b1f-4dd0-8486-ec644c87f43f" />
+    <UnitTestResult executionId="fa6406c1-e7ac-4633-b782-1df39d587760" testId="8eb60d83-8f13-6e74-43dc-31672542ed9b" testName="VERİLƏNLƏR BAZASI: yerin uyğunsuz vəziyyəti CHECK məhdudiyyəti ilə rədd edilir" computerName="vm" duration="00:00:00.0208289" startTime="2026-12-20T21:48:45.9954916+04:00" endTime="2026-12-20T21:48:46.0164877+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fa6406c1-e7ac-4633-b782-1df39d587760" />
+    <UnitTestResult executionId="37b40739-f575-4155-be96-e9f1b333a399" testId="78d0e7c5-4f3e-731b-f64e-357da355fac6" testName="Swagger/OpenAPI sənədi yaranır və JWT (Bearer) təhlükəsizlik sxemini təsvir edir" computerName="vm" duration="00:00:00.2282028" startTime="2026-12-20T21:48:44.2605701+04:00" endTime="2026-12-20T21:48:44.4890032+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="37b40739-f575-4155-be96-e9f1b333a399" />
+    <UnitTestResult executionId="15b80476-b7d5-4318-9747-dfaa9b2ac5a6" testId="e751412d-3599-47cf-65b4-33ce6a79b85a" testName="MÜDAFİƏ: qeydiyyat sorğusuna əlavə 'role' sahəsi qoşulsa sorğu rədd edilir, istifadəçi yaradılmır" computerName="vm" duration="00:00:00.0512647" startTime="2026-12-20T21:48:37.3768189+04:00" endTime="2026-12-20T21:48:37.4252836+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="15b80476-b7d5-4318-9747-dfaa9b2ac5a6" />
+    <UnitTestResult executionId="7e3918b6-4cd8-44c8-8313-514ea1db3094" testId="89629152-8480-3137-88b9-612fdeab50bd" testName="MÜDAFİƏ: müddət bitməmişdən əvvəl təsdiq uğurlu olur" computerName="vm" duration="00:00:00.0312060" startTime="2026-12-20T21:48:46.2201294+04:00" endTime="2026-12-20T21:48:46.2514893+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7e3918b6-4cd8-44c8-8313-514ea1db3094" />
+    <UnitTestResult executionId="7b761930-3b0c-4d41-bef2-d8db3b57abcd" testId="32306d35-9c9f-1d86-b120-ea8a5c28278e" testName="MÜDAFİƏ: başqasının rezervasiyasını ləğv etmək olmur (404), yer qurbanda qalır" computerName="vm" duration="00:00:00.0450445" startTime="2026-12-20T21:48:45.6390960+04:00" endTime="2026-12-20T21:48:45.6841826+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7b761930-3b0c-4d41-bef2-d8db3b57abcd" />
+    <UnitTestResult executionId="c8f4a2cb-bc7d-48e6-9845-e2e21e52aafd" testId="3f804b83-8cd0-a050-1077-4dd46089dbf3" testName="Tədbir yaradılarkən həddindən çox yer (&gt;500) rədd edilir (resurs tükənməsi)" computerName="vm" duration="00:00:00.0145667" startTime="2026-12-20T21:48:39.9781919+04:00" endTime="2026-12-20T21:48:39.9938451+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c8f4a2cb-bc7d-48e6-9845-e2e21e52aafd" />
+    <UnitTestResult executionId="42edbe76-cb11-40c2-bc43-6a833a5a856f" testId="ba3b659e-50fc-1124-5254-b4b04461d3d6" testName="Etibarsız (zibil) token -&gt; 401" computerName="vm" duration="00:00:00.0054039" startTime="2026-12-20T21:48:39.4780196+04:00" endTime="2026-12-20T21:48:39.4837751+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="42edbe76-cb11-40c2-bc43-6a833a5a856f" />
+    <UnitTestResult executionId="25b6b3f4-8225-4957-9d2a-3478b4069fd0" testId="6e3acbb9-34fe-b0b1-4df4-3c65cb57b4dd" testName="Lab endpointləri standart olaraq söndürülüb (404)" computerName="vm" duration="00:00:00.1281039" startTime="2026-12-20T21:48:40.3837857+04:00" endTime="2026-12-20T21:48:40.5099198+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="25b6b3f4-8225-4957-9d2a-3478b4069fd0" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ZƏİFLİK: iki istifadəçi A12-ni eyni anda rezerv edir -&gt; hər ikisi uğurlu olur (ikiqat satış)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="46201865-89d7-6c33-82be-0c7fea682aef">
+      <Execution id="52ac17a9-b04d-43d1-8f4d-1d968786bb41" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.RaceConditionTests" name="Vulnerable_TwoUsersSameSeat_BothSucceed" />
+    </UnitTest>
+    <UnitTest name="ZƏİFLİK: zəif endpoint xəta zamanı stack trace və SQL mətnini istifadəçiyə göstərir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="54f46867-7157-a21a-723b-cef55e669547">
+      <Execution id="a89e1f29-f280-4bf9-8eb2-2127550301e8" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ErrorHandlingAndLoggingTests" name="Vulnerable_Crash_LeaksInternals" />
+    </UnitTest>
+    <UnitTest name="Başqa açarla imzalanmış token -&gt; 401" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="206ed0b7-4f38-e4d7-73e7-403a653b1732">
+      <Execution id="a260c2cd-cab7-413f-b788-68c2b2268eed" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="TokenSignedWithOtherKey_Returns401" />
+    </UnitTest>
+    <UnitTest name="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;a@example.com&quot;, password: &quot;alllowercase12345&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="7a65485c-c65e-0139-fd9a-9fbe70d35b66">
+      <Execution id="d8bdbdfe-b6b6-4573-ae33-b7048acdb336" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Register_InvalidInput_Returns400" />
+    </UnitTest>
+    <UnitTest name="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;&quot;, password: &quot;Str0ng-Test-Passw0rd!&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="9d39e22c-f3ce-fc7c-0597-81b2f9d4ad65">
+      <Execution id="cbbe98a9-239a-47fe-9d17-0366ffa95268" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Register_InvalidInput_Returns400" />
+    </UnitTest>
+    <UnitTest name="Etibarlı token ilə sorğu -&gt; 200" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="1e5478e4-6399-15c3-a6d3-bffafc99a463">
+      <Execution id="7dbef517-80df-435d-bac4-606e3c6e1499" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="ValidToken_Returns200" />
+    </UnitTest>
+    <UnitTest name="JWT açarı çox qısadırsa (&lt;32 bayt) tətbiq işə düşmür" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="1725d231-7af2-a002-3cf0-a77b88586384">
+      <Execution id="afc38e3e-32cc-40e2-a8c6-91cd5d7f8503" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ConfigurationAndSecretsTests" name="WeakJwtKey_StopsStartup" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: təsdiqlənmiş (satılmış) yer başqası tərəfindən rezerv edilə bilmir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="fe3eae09-69d7-d181-1d65-9b6ab1562337">
+      <Execution id="8cb194cc-6a56-4942-b661-319df1d55b16" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Secure_BookedSeat_CannotBeReservedByOthers" />
+    </UnitTest>
+    <UnitTest name="Cavablarda istifadəçi və təhlükəsizlik başlıqları: nosniff, DENY, no-store" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="d65bbdfd-286e-20ca-99f8-fe01f10a75b9">
+      <Execution id="740ccceb-91d3-4b46-ade3-af9578e7bd04" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Responses_ContainSecurityHeaders" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ (brute force): eyni IP-dən 6 səhv giriş cəhdindən 3-ü keçir, qalanı 429 alır" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="92d212ef-45e0-c4e6-6683-3d30d1b33c5e">
+      <Execution id="43149bf9-ea80-463e-8cb0-b6457cb180da" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.RateLimitTests" name="Secure_Login_BruteForce_IsLimited" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: qeydiyyat sorğusuna əlavə 'role' sahəsi qoşulsa sorğu rədd edilir, istifadəçi yaradılmır" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="e751412d-3599-47cf-65b4-33ce6a79b85a">
+      <Execution id="15b80476-b7d5-4318-9747-dfaa9b2ac5a6" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.MassAssignmentTests" name="Secure_Register_RejectsUnknownRoleField" />
+    </UnitTest>
+    <UnitTest name="Mənbə kodunda sərt kodlanmış açar və parol yoxdur" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="eec2939b-8d3a-77ab-1a7f-7e103acc7032">
+      <Execution id="a27968e2-3843-4fc4-a570-3743f4d4f278" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ConfigurationAndSecretsTests" name="SourceCode_ContainsNoHardcodedSecrets" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: müddət bitməmişdən əvvəl təsdiq uğurlu olur" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="89629152-8480-3137-88b9-612fdeab50bd">
+      <Execution id="7e3918b6-4cd8-44c8-8313-514ea1db3094" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Secure_BeforeExpiry_ConfirmSucceeds" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: &quot;' OR '1'='1&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="f4456c24-f548-dc36-c598-ca32923be756">
+      <Execution id="5492fdba-2734-4116-a7c4-eaa2955234ff" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.SqlInjectionTests" name="Secure_MaliciousLabel_IsRejected" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: &quot;' UNION SELECT \&quot;Email\&quot; AS \&quot;Value\&quot; FROM \&quot;Users&quot;···)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="a1773ec2-7fcd-3e32-9455-e8935f3e691b">
+      <Execution id="b8ee8788-6be2-40e3-b4f2-3ad1f8d4a93b" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.SqlInjectionTests" name="Secure_MaliciousLabel_IsRejected" />
+    </UnitTest>
+    <UnitTest name="Production mühitində Lab:Enabled=true olarsa tətbiq işə düşmür" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="3f1e4b80-ae7f-4ef1-d2df-c646bb2aeab0">
+      <Execution id="5837c469-2d9c-45d7-9dac-ad1aea79750c" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ConfigurationAndSecretsTests" name="LabEnabledInProduction_StopsStartup" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: müddəti bitmiş rezervasiya təsdiqlənmir (server saatına görə)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="1acd785b-83bf-6caf-80a4-56b4e6530e6b">
+      <Execution id="89872cb0-a816-4ba6-8c64-160c84365032" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Secure_ExpiredReservation_CannotBeConfirmed" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: limit istifadəçi başınadır - başqa istifadəçi təsirlənmir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="77e949ad-e1d3-3b4f-a163-b52c5ce2ab3a">
+      <Execution id="24d79d82-91b5-43cc-a947-8c337830b461" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.RateLimitTests" name="Secure_RateLimit_IsPerUser" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: eyni xəta zamanı istifadəçi yalnız ümumi mesaj və traceId görür" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="28bf32ed-f3e6-2927-0b4a-db2b365d8235">
+      <Execution id="2f8546ce-3a29-405b-89fe-525aaa37b4c2" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ErrorHandlingAndLoggingTests" name="Secure_Crash_HidesInternals" />
+    </UnitTest>
+    <UnitTest name="Müddəti bitmiş token -&gt; 401" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="e1cbef31-0031-f1f2-f8c3-7ef2fa0b1c4a">
+      <Execution id="15eb758c-4eaa-4e05-a87d-20e91014b37a" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="ExpiredToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Tədbir yaradılarkən həddindən çox yer (&gt;500) rədd edilir (resurs tükənməsi)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="3f804b83-8cd0-a050-1077-4dd46089dbf3">
+      <Execution id="c8f4a2cb-bc7d-48e6-9845-e2e21e52aafd" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="EventTooLarge_IsRejected" />
+    </UnitTest>
+    <UnitTest name="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;not-an-email&quot;, password: &quot;Str0ng-Test-Passw0rd!&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="e1b86bdd-c44c-bd9f-7d89-c2b4146ee8ba">
+      <Execution id="dcf89536-1d57-43d5-afd0-5ed76a37f714" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Register_InvalidInput_Returns400" />
+    </UnitTest>
+    <UnitTest name="ZƏİFLİK: müddəti bitmiş rezervasiya təsdiqlənir (müddət yoxlanılmır)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="6cb84d29-d368-9a41-2cee-60766491ad72">
+      <Execution id="807cb6cd-cc5b-4aad-9df3-4423413aa2ff" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Vulnerable_ExpiredReservation_CanBeConfirmed" />
+    </UnitTest>
+    <UnitTest name="Etibarsız (zibil) token -&gt; 401" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="ba3b659e-50fc-1124-5254-b4b04461d3d6">
+      <Execution id="42edbe76-cb11-40c2-bc43-6a833a5a856f" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="GarbageToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: xəta server jurnalına yazılır (araşdırma üçün), istifadəçiyə yox" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="4b2f0bb4-0d66-0ed3-a296-3652585354d9">
+      <Execution id="e1ac31a1-06ab-450c-acc5-08943c9c6753" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ErrorHandlingAndLoggingTests" name="Secure_Crash_IsLoggedServerSide" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: başqasının rezervasiyasını ləğv etmək olmur (404), yer qurbanda qalır" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="32306d35-9c9f-1d86-b120-ea8a5c28278e">
+      <Execution id="7b761930-3b0c-4d41-bef2-d8db3b57abcd" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.IdorTests" name="Secure_Cancel_OtherUsersReservation_IsDenied" />
+    </UnitTest>
+    <UnitTest name="ZƏİFLİK (Mass Assignment): qeydiyyatda role=Admin göndərən hücumçu administrator olur" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="26d74f7d-ef83-ac05-6212-cbd1ae674fac">
+      <Execution id="c4befd3f-a250-4d0c-a52b-02d135258b45" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.MassAssignmentTests" name="Vulnerable_Register_AllowsChoosingAdminRole" />
+    </UnitTest>
+    <UnitTest name="Tədbir: keçmiş tarix və həddindən uzun ad rədd edilir (400)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="83c78f36-750a-bf3b-67fe-f9ecbaedba56">
+      <Execution id="53d59b75-55a2-4c4d-9b2e-caf35bfc44de" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="CreateEvent_InvalidFields_Return400" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: doğrulamadan keçən dəyər də parametr kimi göndərilir; normal axtarış düzgün işləyir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="e07f3a01-14d5-7ae1-63d1-659a8c03ba89">
+      <Execution id="e07b4018-d1aa-48d4-a004-8b2367dc9c43" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.SqlInjectionTests" name="Secure_ValidLabel_ReturnsExactlyOneSeat_AndDataIsIntact" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: təsdiqlənmiş rezervasiya ləğv edilə bilər və yer yenidən boşalır" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="df0749b5-687c-b100-bfe5-9f13f134a5a9">
+      <Execution id="3513bce3-639a-4f9b-ad45-6027efa26717" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Secure_CancelConfirmed_FreesTheSeat" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: müddət bitəndən sonra yer başqasına açılır, köhnə sahib artıq təsdiqləyə bilmir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="535f5ce3-a9d1-ce7d-ea6a-811547ae8f4c">
+      <Execution id="3284e855-9d2f-4d72-8124-a55a99101b8a" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Secure_AfterExpiry_SeatGoesToOthers_OldOwnerCannotConfirm" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ (user enumeration): mövcud olmayan e-poçt və səhv parol EYNİ cavabı verir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="cac1b7d0-2511-b054-f59f-c83c5dd23d5e">
+      <Execution id="912e0ff4-1e2b-4043-b6d8-542fad6041f8" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="Login_UnknownEmail_And_WrongPassword_LookTheSame" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: 20 istifadəçi eyni yeri eyni anda tutmağa çalışır -&gt; düz 1 qalib" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="fb9fce6c-70af-de69-482b-a119cf19aa7d">
+      <Execution id="eebe8c0d-2f7f-4c40-abcf-9167dc3e5791" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.RaceConditionTests" name="Secure_TwentyUsersSameSeat_ExactlyOneWinner" />
+    </UnitTest>
+    <UnitTest name="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;a@example.com&quot;, password: &quot;NoDigitsInThisPassword&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="8bbf8cbc-e9ab-d766-1072-e38792e2a36b">
+      <Execution id="d4db60d6-9cf6-4255-8b05-96d95d495cc1" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Register_InvalidInput_Returns400" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: iki istifadəçi A12-ni eyni anda rezerv edir -&gt; yalnız biri uğurlu olur" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="b1c8737a-16cb-7e85-512e-ae36cebb1d96">
+      <Execution id="fd03b4e3-5d52-4e0a-9869-c53d2b13b63d" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.RaceConditionTests" name="Secure_TwoUsersSameSeat_OnlyOneSucceeds" />
+    </UnitTest>
+    <UnitTest name="Rezervasiya: boş (Guid.Empty) seatId rədd edilir (400)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="4a1d0ed9-87fa-ef8f-54b7-8e6d94a12c60">
+      <Execution id="30b45fba-41bf-436d-84e8-e184e9b04e78" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Reserve_EmptySeatId_Returns400" />
+    </UnitTest>
+    <UnitTest name="Siyahı: öz rezervasiyalar səhifələnərək qaytarılır" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="e82abdfa-7f5a-6159-3118-9d8e5cd6e67e">
+      <Execution id="807a4b70-83c7-4dbd-9d14-83bd961d3fb5" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.FunctionalFlowTests" name="ListMine_IsPaged" />
+    </UnitTest>
+    <UnitTest name="appsettings.json-da məxfi məlumat yoxdur (JWT açarı, bağlantı sətri, parol)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="6ad154d7-ef37-ddc3-a1ec-d4980468dc35">
+      <Execution id="e6f5314e-8edc-463d-b14c-c38fdc95bf1a" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ConfigurationAndSecretsTests" name="AppSettings_ContainsNoSecrets" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: ləğv edilmiş rezervasiya təsdiqlənmir (409)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="ef75ec87-355d-90fc-df5d-937cd146abd8">
+      <Execution id="aa146906-859a-4ff1-9fe1-501e631078c4" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Secure_CancelledReservation_CannotBeConfirmed" />
+    </UnitTest>
+    <UnitTest name="Rezervasiya: mövcud olmayan yer -&gt; 404" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="00c5c39c-503c-fc41-747c-dae28187d403">
+      <Execution id="57027798-f302-40cf-b47d-80e4801439b2" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Reserve_UnknownSeat_Returns404" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: eyni rezervasiya iki dəfə təsdiqlənmir və iki dəfə ləğv edilmir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="1d12093a-a56f-2f9a-bda2-a5f4d4776b5c">
+      <Execution id="0b1921cc-2410-4b81-adad-d0c341085273" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Secure_RepeatedActions_AreRejected" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: yanlış JSON və naməlum sahə cavabı daxili .NET tip adlarını və parser detallarını göstərmir(json: &quot;{\&quot;email\&quot;:\&quot;x@example.test\&quot;,\&quot;password\&quot;:\&quot;Str0n&quot;···)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="b18e84a8-97bf-38ef-9aab-de73a9ab7b35">
+      <Execution id="465d12a9-f4d0-4e53-84df-9c7ae388a09b" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ErrorHandlingAndLoggingTests" name="Secure_MalformedRequest_DoesNotLeakInternalDetails" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: rezervasiyanın sahibi, statusu və bitmə vaxtı serverdə təyin olunur" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="13edc2b1-15b3-f43d-034d-040a3dbb1a33">
+      <Execution id="52613bdd-67e9-46be-b5fd-92f439c932c5" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.MassAssignmentTests" name="Secure_Reserve_OwnerStatusAndExpiryAreServerControlled" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: istifadəçi yalnız öz rezervasiyalarını siyahıda görür" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="fa8439ba-5c04-1816-b097-49b5f9d67833">
+      <Execution id="ca0f8235-9aa1-4fda-9cbd-098b35b434b7" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.IdorTests" name="Secure_List_ContainsOnlyOwnReservations" />
+    </UnitTest>
+    <UnitTest name="Rezervasiya: yanlış formatlı JSON və yanlış tip rədd edilir (400)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="265eadc3-103e-fe03-6059-d1a77d9f4018">
+      <Execution id="112ce7d3-41fb-466f-bc04-a9246a929d9b" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Reserve_MalformedBody_Returns400" />
+    </UnitTest>
+    <UnitTest name="Səhifələmə: həddindən böyük və ya yanlış parametrlər rədd edilir (400)(query: &quot;page=1&amp;pageSize=1000&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="80c49d99-55dc-3b74-9b18-075deeafd9d6">
+      <Execution id="ebab121f-ae1c-430b-8d0c-2caa7783ac92" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Paging_InvalidValues_Return400" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: limitə çatan istifadəçi rezervasiyanı ləğv edəndən sonra yenidən yer tuta bilir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="db1dbeee-29b5-368a-1fe0-47d06c55324f">
+      <Execution id="58d4dad0-7c39-435d-b118-473af97390c0" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.RaceConditionTests" name="Secure_AfterCancel_UserCanReserveAgain" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: yanlış JSON və naməlum sahə cavabı daxili .NET tip adlarını və parser detallarını göstərmir(json: &quot;{bu json deyil&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="222ba0db-7bea-30a4-6a82-4feb92ee3ea4">
+      <Execution id="f42a1bef-af95-4f37-b1ac-764dc18c59c9" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ErrorHandlingAndLoggingTests" name="Secure_MalformedRequest_DoesNotLeakInternalDetails" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ (IDOR): başqasının rezervasiyası 404 qaytarır, öz rezervasiyası oxunur" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="1f8b1d8e-509b-6ab9-52cf-ba6255a78f01">
+      <Execution id="df73d084-3cf3-4562-bb1c-9499b51ae2ef" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.IdorTests" name="Secure_Get_OtherUsersReservation_Returns404" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ (IDOR): mövcud olmayan id ilə başqasının id-si EYNİ cavabı verir (404) - varlıq bilinmir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="138e7520-9f82-ac0d-1e59-bc52e93e583f">
+      <Execution id="a0c69d40-6f7f-4cb8-b1cc-691bc288968f" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.IdorTests" name="Secure_OtherUsers_And_NonExistent_LookLikeTheSame" />
+    </UnitTest>
+    <UnitTest name="ZƏİFLİK: ləğv edilmiş rezervasiya yenidən təsdiqlənir (status keçidi yoxlanılmır)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="01945b93-18e7-48eb-c1fe-33d10818c6ae">
+      <Execution id="c1e11c4d-db17-479c-bebd-8b7ee095c8c3" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Vulnerable_CancelledReservation_CanBeConfirmed" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: log forging - e-poçtdakı yeni sətir simvolları jurnala keçmir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="bd935a49-fddc-a72e-ed0d-ae51738fc369">
+      <Execution id="8db22260-1a10-4b21-adce-8f87d1de3d4e" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ErrorHandlingAndLoggingTests" name="Logs_NewlineInEmail_IsNotForged" />
+    </UnitTest>
+    <UnitTest name="ZƏİFLİK: UNION hücumu ilə istifadəçilərin e-poçt ünvanları oğurlanır" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="95f44c10-b26b-5ea7-2b89-84aea30a5b1b">
+      <Execution id="dafd5495-77f9-4914-a10c-63d9a4626f8f" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.SqlInjectionTests" name="Vulnerable_UnionInjection_LeaksUserEmails" />
+    </UnitTest>
+    <UnitTest name="Tokenin məzmunu (role=Admin) dəyişdirilib, imza saxlanılıb -&gt; 401" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="39cf6b14-7d19-a880-0763-4cf833e1d79b">
+      <Execution id="09caadbb-542f-400f-9cfb-45a889687f40" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="TamperedPayload_Returns401" />
+    </UnitTest>
+    <UnitTest name="VERİLƏNLƏR BAZASI: yerin uyğunsuz vəziyyəti CHECK məhdudiyyəti ilə rədd edilir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="8eb60d83-8f13-6e74-43dc-31672542ed9b">
+      <Execution id="fa6406c1-e7ac-4633-b782-1df39d587760" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Database_CheckConstraint_RejectsInconsistentSeat" />
+    </UnitTest>
+    <UnitTest name="Qeydiyyat -&gt; giriş -&gt; token ilə qorunan endpoint: tam axın işləyir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="53276ea0-8d04-30be-a6db-e9b6cab36e8f">
+      <Execution id="3ca1e210-7f08-4c39-8b8c-e1efc58010a1" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="Register_Login_UseToken_FullFlow" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: adi qeydiyyat həmişə 'User' rolu ilə yaradılır" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="7e5c5d43-17a9-94a5-a677-9a326cc94490">
+      <Execution id="1356541f-9298-4d0d-b5f9-744d763db810" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.MassAssignmentTests" name="Secure_Register_AlwaysCreatesNormalUser" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: seat siyahısı başqasının kimliyini göstərmir (yalnız IsAvailable)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="12ceb498-f101-e5db-1208-9e1e4aa8f3e0">
+      <Execution id="b56d3b91-6e99-4dee-a358-960904db5b21" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.MassAssignmentTests" name="Secure_SeatList_DoesNotLeakOtherUsers" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: arxa plan təmizləyicisi müddəti bitmiş tutmaları azad edir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="a7aee738-9bb1-6b79-b651-0164009341ff">
+      <Execution id="768d9a22-3c38-4126-a9a3-2ce253e3495b" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Cleaner_ReleasesExpiredHolds" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: rezervasiya sorğusuna userId/status/expiresAtUtc qoşmaq olmur (400)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="a8ba4b40-9d8c-2983-edf7-7c4c1f03e016">
+      <Execution id="86796b2b-2714-436d-a86e-7c26ff928b73" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.MassAssignmentTests" name="Secure_Reserve_RejectsInternalFields" />
+    </UnitTest>
+    <UnitTest name="Adi istifadəçi tədbir yarada bilmir (403), administrator yarada bilir (201)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="22ad6ad5-6756-c910-27d5-2a9dfffc2e90">
+      <Execution id="4e9a6fff-4bd9-4a4b-9a98-064dba54e361" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="OnlyAdmin_CanCreateEvents" />
+    </UnitTest>
+    <UnitTest name="Eyni e-poçtla ikinci qeydiyyat -&gt; 409" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="28124e3d-61dc-8bd9-f5f1-cb302e0fc26c">
+      <Execution id="beaa8fc8-75e7-48ca-a771-d58b65f2c32c" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="DuplicateEmail_Returns409" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: &quot;A1; DROP TABLE \&quot;Seats\&quot;&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="32843137-840d-ab8b-9d1a-61af19e031d2">
+      <Execution id="59aa113c-7f12-4972-b7b4-dab070b05a58" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.SqlInjectionTests" name="Secure_MaliciousLabel_IsRejected" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: parol, JWT token və tam e-poçt jurnala yazılmır; uğursuz giriş maskalı e-poçtla qeyd olunur" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="d9ec7088-35d5-3d79-10fb-ccd1693e1dee">
+      <Execution id="223dc68c-c3a3-4e2a-91ab-860d1b85c40e" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ErrorHandlingAndLoggingTests" name="Logs_DoNotContainSecrets" />
+    </UnitTest>
+    <UnitTest name="ZƏİFLİK: hücumçu qurbanın rezervasiyasını ləğv edir və yeri boşaldır" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="968a4de0-3f57-11be-70e1-4cb6ba58403a">
+      <Execution id="190fee53-c535-4962-aae0-c1112f206323" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.IdorTests" name="Vulnerable_Cancel_OtherUsersReservation_Succeeds" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: tədbir başlayıbsa rezervasiya edilmir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="cdbd7065-1446-1c41-16d6-d0bc53f8c2c1">
+      <Execution id="8c11f214-16e9-49e2-b99d-cd928ae727b3" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ExpiryAndStatusTests" name="Secure_EventAlreadyStarted_CannotReserve" />
+    </UnitTest>
+    <UnitTest name="Token olmadan qorunan endpointə müraciət -&gt; 401" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="ecc64b50-4b8e-65b1-80eb-6443affe8b0e">
+      <Execution id="86c43b42-f7bc-4da1-942b-0d3538f3bcef" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="NoToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="ZƏİFLİK: limitsiz endpointə 12 sorğu göndərilir -&gt; hamısı qəbul edilir, 12 yer tutulur" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="2409294b-f504-4cf9-fe8e-f2b6f818be00">
+      <Execution id="4828b629-bc98-4562-a075-f96fefe0d91e" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.RateLimitTests" name="Vulnerable_NoRateLimit_AllRequestsAccepted" />
+    </UnitTest>
+    <UnitTest name="JWT açarı verilməyibsə tətbiq işə düşmür (fail fast)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="944cbb2f-e227-b1d4-9397-561e23c2ef1f">
+      <Execution id="f3521f03-8b1f-4dd0-8486-ec644c87f43f" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ConfigurationAndSecretsTests" name="MissingJwtKey_StopsStartup" />
+    </UnitTest>
+    <UnitTest name="ZƏİFLİK: bir istifadəçi 10 paralel sorğu ilə 10 yer tutur (limit yoxdur)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="98e357e6-b259-aaad-f552-fb08ba9d2bf1">
+      <Execution id="f8eb71a3-fe4f-412b-a203-b88cccf83bc1" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.RaceConditionTests" name="Vulnerable_OneUserTenParallel_HoldsTenSeats" />
+    </UnitTest>
+    <UnitTest name="ZƏİFLİK: hücumçu qurbanın rezervasiyasını təsdiqləyir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="6e291bdc-5964-f181-58e2-f181bd8d745b">
+      <Execution id="b21bc3b8-c372-47dd-9d87-834f3eed1aef" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.IdorTests" name="Vulnerable_Confirm_OtherUsersReservation_Succeeds" />
+    </UnitTest>
+    <UnitTest name="Yanlış audience və ya issuer olan token -&gt; 401" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="f90d24e5-fd81-f6d6-d1dd-0b2bd6ca15aa">
+      <Execution id="fc6321c1-c80f-4bda-8043-d8ec7b439bf7" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="WrongAudienceOrIssuer_Returns401" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: bir istifadəçi 10 paralel sorğu göndərsə də yalnız 4 yer tuta bilir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="1bf8b0f2-ca65-3884-314e-663d1aad4389">
+      <Execution id="f84fb96c-fbb9-4e6a-91eb-484be7cf2d71" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.RaceConditionTests" name="Secure_OneUserTenParallel_HoldsOnlyLimit" />
+    </UnitTest>
+    <UnitTest name="Lab endpointləri standart olaraq söndürülüb (404)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="6e3acbb9-34fe-b0b1-4df4-3c65cb57b4dd">
+      <Execution id="25b6b3f4-8225-4957-9d2a-3478b4069fd0" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ConfigurationAndSecretsTests" name="LabEndpoints_AreDisabledByDefault" />
+    </UnitTest>
+    <UnitTest name="Parol bazada açıq mətnlə deyil, heş şəklində saxlanılır" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="ee342b3d-6f8d-bcd6-1b1c-5e35b393fbe1">
+      <Execution id="f300dbad-a30a-48e0-bf18-131d63d77323" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="Password_IsStoredHashed" />
+    </UnitTest>
+    <UnitTest name="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;a@example.com&quot;, password: &quot;short1A&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="bf2365e9-24b5-b761-eeb8-8cc2d2cea0ff">
+      <Execution id="6c0b9041-e5fd-47a3-b464-0d3ee4f56fd3" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Register_InvalidInput_Returns400" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: &quot;A1' --&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="a3a15695-dfc5-794d-1bb7-3a963a93bf0e">
+      <Execution id="717ff7d3-f0f3-4bcb-86fd-5d6b8998649e" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.SqlInjectionTests" name="Secure_MaliciousLabel_IsRejected" />
+    </UnitTest>
+    <UnitTest name="ZƏİFLİK (IDOR): başqasının rezervasiyasının id-sini bilən hücumçu onu oxuya bilir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="1229ec3d-aa6f-b465-38fc-e3a8a46d6d64">
+      <Execution id="f078c8bf-d508-4297-9852-715e44bc18e3" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.IdorTests" name="Vulnerable_Get_OtherUsersReservation_IsReadable" />
+    </UnitTest>
+    <UnitTest name="İmzasız token (alg=none) ilə Admin rolu iddiası -&gt; 401" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="b96988c6-390e-6801-5c2e-ae70f7daea01">
+      <Execution id="094947f7-5da9-40f9-9b4c-144d9cc27b10" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.AuthenticationTests" name="AlgNoneToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: &quot;a@example.com&quot;, password: &quot;ALLUPPERCASE12345&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="29e0bf29-da3d-7ae5-d839-5226b432c0c9">
+      <Execution id="cc0dcdf2-3170-426c-950a-2d82a82e4971" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Register_InvalidInput_Returns400" />
+    </UnitTest>
+    <UnitTest name="ZƏİFLİK: ' OR '1'='1 ilə axtarış yalnız 1 yer əvəzinə bazadakı BÜTÜN tədbirlərin bütün yerlərini qaytarır" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="379d2dba-251f-e352-440c-5c4741ee62e8">
+      <Execution id="e57cc861-d794-4f2f-82ac-be55d7d36524" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.SqlInjectionTests" name="Vulnerable_BooleanInjection_ReturnsAllSeats" />
+    </UnitTest>
+    <UnitTest name="Tam axın: tədbir yarat -&gt; boş yerlər -&gt; rezerv et -&gt; təsdiqlə -&gt; ləğv et" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="ebd3fd4a-b57c-8a98-f9f0-12b42df6c970">
+      <Execution id="2df9178c-a522-465c-981b-25b7bd34780e" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.FunctionalFlowTests" name="FullBookingFlow" />
+    </UnitTest>
+    <UnitTest name="Səhifələmə: həddindən böyük və ya yanlış parametrlər rədd edilir (400)(query: &quot;page=0&amp;pageSize=10&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="d4436efa-52c6-b4c2-20b6-ca757ea8d1ad">
+      <Execution id="43137692-5532-452a-a5e6-98663d928a5e" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Paging_InvalidValues_Return400" />
+    </UnitTest>
+    <UnitTest name="Səhifələmə: həddindən böyük və ya yanlış parametrlər rədd edilir (400)(query: &quot;page=-5&amp;pageSize=10&quot;)" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="18d6c322-d27a-5a89-2e1d-dbd7d01a6959">
+      <Execution id="3e20649a-1065-4d88-99e3-5c71cc7c0b3d" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.ValidationTests" name="Paging_InvalidValues_Return400" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: başqasının rezervasiyasını təsdiqləmək olmur (404), status dəyişmir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="f5dff999-76e1-7779-c211-d3e0081d6c1e">
+      <Execution id="8a95114b-a3d9-43e7-bab0-f299748c151d" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.IdorTests" name="Secure_Confirm_OtherUsersReservation_IsDenied" />
+    </UnitTest>
+    <UnitTest name="Swagger/OpenAPI sənədi yaranır və JWT (Bearer) təhlükəsizlik sxemini təsvir edir" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="78d0e7c5-4f3e-731b-f64e-357da355fac6">
+      <Execution id="37b40739-f575-4155-be96-e9f1b333a399" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.SwaggerTests" name="OpenApiDocument_ContainsEndpointsAndBearerScheme" />
+    </UnitTest>
+    <UnitTest name="MÜDAFİƏ: eyni istifadəçinin 12 rezervasiya sorğusundan yalnız 5-i limitdən keçir, qalanı 429 alır" storage="/home/claude/secureticketapi/tests/secureticketapi.tests/bin/debug/net10.0/secureticketapi.tests.dll" id="eb31fa6c-f041-aa74-c9bf-8b6521b3c25a">
+      <Execution id="fee94266-9010-40ad-8bcc-0a1e243f5848" />
+      <TestMethod codeBase="/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="SecureTicketApi.Tests.Tests.RateLimitTests" name="Secure_Booking_IsRateLimitedPerUser" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="3f1e4b80-ae7f-4ef1-d2df-c646bb2aeab0" executionId="5837c469-2d9c-45d7-9dac-ad1aea79750c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2409294b-f504-4cf9-fe8e-f2b6f818be00" executionId="4828b629-bc98-4562-a075-f96fefe0d91e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="95f44c10-b26b-5ea7-2b89-84aea30a5b1b" executionId="dafd5495-77f9-4914-a10c-63d9a4626f8f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="206ed0b7-4f38-e4d7-73e7-403a653b1732" executionId="a260c2cd-cab7-413f-b788-68c2b2268eed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="265eadc3-103e-fe03-6059-d1a77d9f4018" executionId="112ce7d3-41fb-466f-bc04-a9246a929d9b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="32843137-840d-ab8b-9d1a-61af19e031d2" executionId="59aa113c-7f12-4972-b7b4-dab070b05a58" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="39cf6b14-7d19-a880-0763-4cf833e1d79b" executionId="09caadbb-542f-400f-9cfb-45a889687f40" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="92d212ef-45e0-c4e6-6683-3d30d1b33c5e" executionId="43149bf9-ea80-463e-8cb0-b6457cb180da" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ee342b3d-6f8d-bcd6-1b1c-5e35b393fbe1" executionId="f300dbad-a30a-48e0-bf18-131d63d77323" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a8ba4b40-9d8c-2983-edf7-7c4c1f03e016" executionId="86796b2b-2714-436d-a86e-7c26ff928b73" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1229ec3d-aa6f-b465-38fc-e3a8a46d6d64" executionId="f078c8bf-d508-4297-9852-715e44bc18e3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="12ceb498-f101-e5db-1208-9e1e4aa8f3e0" executionId="b56d3b91-6e99-4dee-a358-960904db5b21" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ef75ec87-355d-90fc-df5d-937cd146abd8" executionId="aa146906-859a-4ff1-9fe1-501e631078c4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="db1dbeee-29b5-368a-1fe0-47d06c55324f" executionId="58d4dad0-7c39-435d-b118-473af97390c0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bd935a49-fddc-a72e-ed0d-ae51738fc369" executionId="8db22260-1a10-4b21-adce-8f87d1de3d4e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a1773ec2-7fcd-3e32-9455-e8935f3e691b" executionId="b8ee8788-6be2-40e3-b4f2-3ad1f8d4a93b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="54f46867-7157-a21a-723b-cef55e669547" executionId="a89e1f29-f280-4bf9-8eb2-2127550301e8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e82abdfa-7f5a-6159-3118-9d8e5cd6e67e" executionId="807a4b70-83c7-4dbd-9d14-83bd961d3fb5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b1c8737a-16cb-7e85-512e-ae36cebb1d96" executionId="fd03b4e3-5d52-4e0a-9869-c53d2b13b63d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4b2f0bb4-0d66-0ed3-a296-3652585354d9" executionId="e1ac31a1-06ab-450c-acc5-08943c9c6753" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d4436efa-52c6-b4c2-20b6-ca757ea8d1ad" executionId="43137692-5532-452a-a5e6-98663d928a5e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8bbf8cbc-e9ab-d766-1072-e38792e2a36b" executionId="d4db60d6-9cf6-4255-8b05-96d95d495cc1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cac1b7d0-2511-b054-f59f-c83c5dd23d5e" executionId="912e0ff4-1e2b-4043-b6d8-542fad6041f8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="00c5c39c-503c-fc41-747c-dae28187d403" executionId="57027798-f302-40cf-b47d-80e4801439b2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6e291bdc-5964-f181-58e2-f181bd8d745b" executionId="b21bc3b8-c372-47dd-9d87-834f3eed1aef" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f90d24e5-fd81-f6d6-d1dd-0b2bd6ca15aa" executionId="fc6321c1-c80f-4bda-8043-d8ec7b439bf7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="53276ea0-8d04-30be-a6db-e9b6cab36e8f" executionId="3ca1e210-7f08-4c39-8b8c-e1efc58010a1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="138e7520-9f82-ac0d-1e59-bc52e93e583f" executionId="a0c69d40-6f7f-4cb8-b1cc-691bc288968f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1acd785b-83bf-6caf-80a4-56b4e6530e6b" executionId="89872cb0-a816-4ba6-8c64-160c84365032" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="df0749b5-687c-b100-bfe5-9f13f134a5a9" executionId="3513bce3-639a-4f9b-ad45-6027efa26717" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e07f3a01-14d5-7ae1-63d1-659a8c03ba89" executionId="e07b4018-d1aa-48d4-a004-8b2367dc9c43" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="98e357e6-b259-aaad-f552-fb08ba9d2bf1" executionId="f8eb71a3-fe4f-412b-a203-b88cccf83bc1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bf2365e9-24b5-b761-eeb8-8cc2d2cea0ff" executionId="6c0b9041-e5fd-47a3-b464-0d3ee4f56fd3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fe3eae09-69d7-d181-1d65-9b6ab1562337" executionId="8cb194cc-6a56-4942-b661-319df1d55b16" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="28bf32ed-f3e6-2927-0b4a-db2b365d8235" executionId="2f8546ce-3a29-405b-89fe-525aaa37b4c2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eb31fa6c-f041-aa74-c9bf-8b6521b3c25a" executionId="fee94266-9010-40ad-8bcc-0a1e243f5848" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a3a15695-dfc5-794d-1bb7-3a963a93bf0e" executionId="717ff7d3-f0f3-4bcb-86fd-5d6b8998649e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f4456c24-f548-dc36-c598-ca32923be756" executionId="5492fdba-2734-4116-a7c4-eaa2955234ff" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="379d2dba-251f-e352-440c-5c4741ee62e8" executionId="e57cc861-d794-4f2f-82ac-be55d7d36524" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fa8439ba-5c04-1816-b097-49b5f9d67833" executionId="ca0f8235-9aa1-4fda-9cbd-098b35b434b7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="222ba0db-7bea-30a4-6a82-4feb92ee3ea4" executionId="f42a1bef-af95-4f37-b1ac-764dc18c59c9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="968a4de0-3f57-11be-70e1-4cb6ba58403a" executionId="190fee53-c535-4962-aae0-c1112f206323" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="535f5ce3-a9d1-ce7d-ea6a-811547ae8f4c" executionId="3284e855-9d2f-4d72-8124-a55a99101b8a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1e5478e4-6399-15c3-a6d3-bffafc99a463" executionId="7dbef517-80df-435d-bac4-606e3c6e1499" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1f8b1d8e-509b-6ab9-52cf-ba6255a78f01" executionId="df73d084-3cf3-4562-bb1c-9499b51ae2ef" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1d12093a-a56f-2f9a-bda2-a5f4d4776b5c" executionId="0b1921cc-2410-4b81-adad-d0c341085273" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ecc64b50-4b8e-65b1-80eb-6443affe8b0e" executionId="86c43b42-f7bc-4da1-942b-0d3538f3bcef" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="26d74f7d-ef83-ac05-6212-cbd1ae674fac" executionId="c4befd3f-a250-4d0c-a52b-02d135258b45" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7a65485c-c65e-0139-fd9a-9fbe70d35b66" executionId="d8bdbdfe-b6b6-4573-ae33-b7048acdb336" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e1b86bdd-c44c-bd9f-7d89-c2b4146ee8ba" executionId="dcf89536-1d57-43d5-afd0-5ed76a37f714" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6cb84d29-d368-9a41-2cee-60766491ad72" executionId="807cb6cd-cc5b-4aad-9df3-4423413aa2ff" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d65bbdfd-286e-20ca-99f8-fe01f10a75b9" executionId="740ccceb-91d3-4b46-ade3-af9578e7bd04" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="01945b93-18e7-48eb-c1fe-33d10818c6ae" executionId="c1e11c4d-db17-479c-bebd-8b7ee095c8c3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9d39e22c-f3ce-fc7c-0597-81b2f9d4ad65" executionId="cbbe98a9-239a-47fe-9d17-0366ffa95268" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="29e0bf29-da3d-7ae5-d839-5226b432c0c9" executionId="cc0dcdf2-3170-426c-950a-2d82a82e4971" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1725d231-7af2-a002-3cf0-a77b88586384" executionId="afc38e3e-32cc-40e2-a8c6-91cd5d7f8503" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cdbd7065-1446-1c41-16d6-d0bc53f8c2c1" executionId="8c11f214-16e9-49e2-b99d-cd928ae727b3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="22ad6ad5-6756-c910-27d5-2a9dfffc2e90" executionId="4e9a6fff-4bd9-4a4b-9a98-064dba54e361" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="28124e3d-61dc-8bd9-f5f1-cb302e0fc26c" executionId="beaa8fc8-75e7-48ca-a771-d58b65f2c32c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="18d6c322-d27a-5a89-2e1d-dbd7d01a6959" executionId="3e20649a-1065-4d88-99e3-5c71cc7c0b3d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6ad154d7-ef37-ddc3-a1ec-d4980468dc35" executionId="e6f5314e-8edc-463d-b14c-c38fdc95bf1a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="77e949ad-e1d3-3b4f-a163-b52c5ce2ab3a" executionId="24d79d82-91b5-43cc-a947-8c337830b461" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e1cbef31-0031-f1f2-f8c3-7ef2fa0b1c4a" executionId="15eb758c-4eaa-4e05-a87d-20e91014b37a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7e5c5d43-17a9-94a5-a677-9a326cc94490" executionId="1356541f-9298-4d0d-b5f9-744d763db810" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="80c49d99-55dc-3b74-9b18-075deeafd9d6" executionId="ebab121f-ae1c-430b-8d0c-2caa7783ac92" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a7aee738-9bb1-6b79-b651-0164009341ff" executionId="768d9a22-3c38-4126-a9a3-2ce253e3495b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eec2939b-8d3a-77ab-1a7f-7e103acc7032" executionId="a27968e2-3843-4fc4-a570-3743f4d4f278" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4a1d0ed9-87fa-ef8f-54b7-8e6d94a12c60" executionId="30b45fba-41bf-436d-84e8-e184e9b04e78" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="46201865-89d7-6c33-82be-0c7fea682aef" executionId="52ac17a9-b04d-43d1-8f4d-1d968786bb41" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ebd3fd4a-b57c-8a98-f9f0-12b42df6c970" executionId="2df9178c-a522-465c-981b-25b7bd34780e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d9ec7088-35d5-3d79-10fb-ccd1693e1dee" executionId="223dc68c-c3a3-4e2a-91ab-860d1b85c40e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b18e84a8-97bf-38ef-9aab-de73a9ab7b35" executionId="465d12a9-f4d0-4e53-84df-9c7ae388a09b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b96988c6-390e-6801-5c2e-ae70f7daea01" executionId="094947f7-5da9-40f9-9b4c-144d9cc27b10" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f5dff999-76e1-7779-c211-d3e0081d6c1e" executionId="8a95114b-a3d9-43e7-bab0-f299748c151d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fb9fce6c-70af-de69-482b-a119cf19aa7d" executionId="eebe8c0d-2f7f-4c40-abcf-9167dc3e5791" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1bf8b0f2-ca65-3884-314e-663d1aad4389" executionId="f84fb96c-fbb9-4e6a-91eb-484be7cf2d71" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="83c78f36-750a-bf3b-67fe-f9ecbaedba56" executionId="53d59b75-55a2-4c4d-9b2e-caf35bfc44de" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="13edc2b1-15b3-f43d-034d-040a3dbb1a33" executionId="52613bdd-67e9-46be-b5fd-92f439c932c5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="944cbb2f-e227-b1d4-9397-561e23c2ef1f" executionId="f3521f03-8b1f-4dd0-8486-ec644c87f43f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8eb60d83-8f13-6e74-43dc-31672542ed9b" executionId="fa6406c1-e7ac-4633-b782-1df39d587760" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="78d0e7c5-4f3e-731b-f64e-357da355fac6" executionId="37b40739-f575-4155-be96-e9f1b333a399" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e751412d-3599-47cf-65b4-33ce6a79b85a" executionId="15b80476-b7d5-4318-9747-dfaa9b2ac5a6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="89629152-8480-3137-88b9-612fdeab50bd" executionId="7e3918b6-4cd8-44c8-8313-514ea1db3094" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="32306d35-9c9f-1d86-b120-ea8a5c28278e" executionId="7b761930-3b0c-4d41-bef2-d8db3b57abcd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3f804b83-8cd0-a050-1077-4dd46089dbf3" executionId="c8f4a2cb-bc7d-48e6-9845-e2e21e52aafd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ba3b659e-50fc-1124-5254-b4b04461d3d6" executionId="42edbe76-cb11-40c2-bc43-6a833a5a856f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6e3acbb9-34fe-b0b1-4df4-3c65cb57b4dd" executionId="25b6b3f4-8225-4957-9d2a-3478b4069fd0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="87" executed="87" passed="87" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.5+1b188a7b0a (64-bit .NET 10.0.16)
+[xUnit.net 00:00:00.10]   Discovering: SecureTicketApi.Tests
+[xUnit.net 00:00:00.19]   Discovered:  SecureTicketApi.Tests
+[xUnit.net 00:00:00.23]   Starting:    SecureTicketApi.Tests
+[21:48:35 ERR] Failed executing DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:35 INF] Application started. Press Ctrl+C to shut down.
+[21:48:35 INF] Hosting environment: Testing
+[21:48:35 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:36 INF] HTTP POST /api/reservations responded 400 in 109.7688 ms
+[21:48:37 INF] Reservation 7751a3eb-4dd7-4219-831f-e6c2e0f0af5b created: seat 22fc68a4-2f57-4f04-97b6-60add8b45f3b, user 1bbbe2a7-b10b-4675-8cef-90d1f5f82472, expires 2026-12-20T17:58:33.9988155Z
+[21:48:37 INF] HTTP POST /api/reservations responded 201 in 183.5180 ms
+[21:48:37 INF] HTTP POST /api/auth/register responded 400 in 29.0145 ms
+[21:48:37 INF] User registered: ea1997ff-abc5-44e7-bfa7-3de3982806da
+[21:48:37 INF] HTTP POST /api/auth/register responded 201 in 100.9564 ms
+[21:48:37 INF] HTTP POST /lab/vulnerable/auth/register responded 201 in 89.4796 ms
+[21:48:37 INF] Reservation 562cd2d5-b599-4e87-8a2a-f3e28b52db54 created: seat 8e0e94d8-baa6-423d-8e5b-dc874bd3c2d2, user 370f7e73-752a-43f3-bdd7-12a9a52a7d0e, expires 2026-12-20T17:58:33.9988155Z
+[21:48:37 INF] HTTP POST /api/reservations responded 201 in 22.9684 ms
+[21:48:37 INF] HTTP GET /api/events/e253d81b-82ca-42ec-9e92-945043575514/seats responded 200 in 34.5657 ms
+[21:48:37 INF] Application is shutting down...
+[21:48:37 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:37 INF] Application started. Press Ctrl+C to shut down.
+[21:48:37 INF] Hosting environment: Testing
+[21:48:37 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:38 INF] Reservation 90c9e316-e007-4a43-ae29-d7623f96a90d created: seat bb859bc9-37bc-441c-83ba-8dcc3c203ea0, user 07fdb41f-9e3d-49fd-b86c-722449bd8db6, expires 2026-12-20T17:58:37.7889400Z
+[21:48:38 INF] Reservation 12fd234a-6144-40dd-bda4-82bab2284102 created: seat 9b0de1cc-7838-46ff-81b8-ba19d244b447, user 07fdb41f-9e3d-49fd-b86c-722449bd8db6, expires 2026-12-20T17:58:37.7889400Z
+[21:48:38 INF] HTTP POST /api/reservations responded 201 in 95.5208 ms
+[21:48:38 INF] HTTP POST /api/reservations responded 201 in 72.8740 ms
+[21:48:38 INF] Reservation 6aa3fda3-7944-483b-866c-8d4bd598130d created: seat b075a2a3-ba5d-4b57-89d3-adadf46126a6, user 07fdb41f-9e3d-49fd-b86c-722449bd8db6, expires 2026-12-20T17:58:37.7889400Z
+[21:48:38 INF] HTTP POST /api/reservations responded 201 in 94.6484 ms
+[21:48:38 INF] Reservation 5e61f802-7c86-4b9d-a41e-5ed7f6fae617 created: seat 0d151512-b988-4622-ae49-af6ca42540c4, user 07fdb41f-9e3d-49fd-b86c-722449bd8db6, expires 2026-12-20T17:58:37.7889400Z
+[21:48:38 INF] HTTP POST /api/reservations responded 201 in 82.1428 ms
+[21:48:38 WRN] Hold limit reached for user 07fdb41f-9e3d-49fd-b86c-722449bd8db6 (limit 4)
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 114.5225 ms
+[21:48:38 WRN] Hold limit reached for user 07fdb41f-9e3d-49fd-b86c-722449bd8db6 (limit 4)
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 100.1911 ms
+[21:48:38 WRN] Hold limit reached for user 07fdb41f-9e3d-49fd-b86c-722449bd8db6 (limit 4)
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 121.1542 ms
+[21:48:38 WRN] Hold limit reached for user 07fdb41f-9e3d-49fd-b86c-722449bd8db6 (limit 4)
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 119.0885 ms
+[21:48:38 WRN] Hold limit reached for user 07fdb41f-9e3d-49fd-b86c-722449bd8db6 (limit 4)
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 103.2902 ms
+[21:48:38 WRN] Hold limit reached for user 07fdb41f-9e3d-49fd-b86c-722449bd8db6 (limit 4)
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 127.3127 ms
+[21:48:38 INF] Reservation 2e79a8a6-6c15-4b5e-a1f0-a1483a2a544f created: seat d189b5cd-2b52-470d-a9e4-41b32172956a, user 6a5af03c-9c78-453f-9d48-a6005069caee, expires 2026-12-20T17:58:37.7889400Z
+[21:48:38 INF] HTTP POST /api/reservations responded 201 in 8.6190 ms
+[21:48:38 INF] Reservation 859f2495-4be1-40b8-b81d-e1259da21ff1 created: seat 2aa0ef48-91d0-4375-a026-15edf9880901, user 6a5af03c-9c78-453f-9d48-a6005069caee, expires 2026-12-20T17:58:37.7889400Z
+[21:48:38 INF] HTTP POST /api/reservations responded 201 in 8.7698 ms
+[21:48:38 INF] Reservation 9d5da079-8251-48a1-9d4d-c5fce497d800 created: seat 1fbfca74-bc2e-492c-8e08-095c9fb31560, user 6a5af03c-9c78-453f-9d48-a6005069caee, expires 2026-12-20T17:58:37.7889400Z
+[21:48:38 INF] HTTP POST /api/reservations responded 201 in 7.9485 ms
+[21:48:38 INF] Reservation 92ffd182-cbdc-4c1a-aadd-a1e454567c91 created: seat da139d96-5788-4dd3-8470-bccfef19c996, user 6a5af03c-9c78-453f-9d48-a6005069caee, expires 2026-12-20T17:58:37.7889400Z
+[21:48:38 INF] HTTP POST /api/reservations responded 201 in 9.0083 ms
+[21:48:38 WRN] Hold limit reached for user 6a5af03c-9c78-453f-9d48-a6005069caee (limit 4)
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 4.3313 ms
+[21:48:38 INF] Reservation 2e79a8a6-6c15-4b5e-a1f0-a1483a2a544f cancelled by user 6a5af03c-9c78-453f-9d48-a6005069caee
+[21:48:38 INF] HTTP POST /api/reservations/2e79a8a6-6c15-4b5e-a1f0-a1483a2a544f/cancel responded 200 in 43.3457 ms
+[21:48:38 INF] Reservation 7bf458ae-c75e-462b-969f-93b347c8523b created: seat 96472d08-fa42-492c-8520-17759672ad36, user 6a5af03c-9c78-453f-9d48-a6005069caee, expires 2026-12-20T17:58:37.7889400Z
+[21:48:38 INF] HTTP POST /api/reservations responded 201 in 10.2784 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 245.8646 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 236.5410 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 239.4401 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 242.1562 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 238.4661 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 241.7881 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 249.4346 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 244.9689 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 262.8671 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 246.5821 ms
+[21:48:38 INF] Reservation d50032c7-481b-485e-a78b-0cd0e739d3b1 created: seat 0a7e153c-e78c-4426-b28b-138477018b06, user 899b558f-ff85-4de9-bb3e-75ab7a4f5c2c, expires 2026-12-20T17:58:37.7889400Z
+[21:48:38 INF] HTTP POST /api/reservations responded 201 in 64.4602 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 097126a6-670f-44d2-bbbf-1102c659b488
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 60.5185 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 1af055f7-f0ba-4c01-9a59-cae7c6559767
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 67.5779 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 05f5202d-1f8d-45cf-bb68-e3f92849a359
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 63.6615 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 5a97792f-c894-42d7-938b-3462f7b40561
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 30.7301 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user d0c0782b-d333-49cc-99ca-630197daca45
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user d478ba87-a8e4-4ae2-89a3-e5d67fe7d28d
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 7985fe9a-e08d-420f-8855-3987474cf685
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 74.9965 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 754dbe36-419d-4eb9-9ee1-35c48c3308f4
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 67.9513 ms
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 78.3790 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 5b2794b0-9df4-4a9f-847d-5fb0230434e3
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 78.5881 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 97c21908-46dd-437c-950f-4b460c231db5
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 83.4373 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 248e7f58-9030-40a3-8b7d-68cc339aeec0
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 82.8831 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 1a7c772a-7395-46a1-ad12-d18850a08d9a
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 92.0035 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 8c0ae176-d545-4bf9-8df1-c29b2a2de93d
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 77.3551 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user b0158bdf-a0e4-456f-bd09-a63aaed4b63d
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 81.9114 ms
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 91.8217 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 14c5bfaf-e055-43ba-b80a-6a9e65762ee6
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 88.0526 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 13ffa71e-ab69-4cac-8ce4-fe37c7c25d3d
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 88.8504 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user c13faebd-09de-4a15-85cc-9d5fb7e9976b
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 90.2995 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user 0c260f59-aada-4568-a335-9be49b557eef
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 86.7012 ms
+[21:48:38 INF] Seat 0a7e153c-e78c-4426-b28b-138477018b06 is not available for user cd465f2a-a46b-4285-9215-adc3be85d1b2
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 94.3241 ms
+[21:48:38 INF] Reservation e53cd115-e59b-4aab-8d3c-79d384fd39ef created: seat 410eea5c-84ee-41f6-a947-32a73ed581b6, user 62eb847f-9283-4d3d-a00a-8650390bfbe3, expires 2026-12-20T17:58:37.7889400Z
+[21:48:38 INF] HTTP POST /api/reservations responded 201 in 8.9459 ms
+[21:48:38 INF] Seat 410eea5c-84ee-41f6-a947-32a73ed581b6 is not available for user 11caf4c0-e285-483c-bbef-70bbcf9ce877
+[21:48:38 INF] HTTP POST /api/reservations responded 409 in 5.5311 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 210.2933 ms
+[21:48:38 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 208.8617 ms
+[21:48:38 INF] Application is shutting down...
+[21:48:39 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:39 INF] Application started. Press Ctrl+C to shut down.
+[21:48:39 INF] Hosting environment: Testing
+[21:48:39 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:39 INF] HTTP GET /api/reservations responded 401 in 6.7481 ms
+[21:48:39 INF] HTTP GET /api/reservations responded 401 in 2.6728 ms
+[21:48:39 INF] HTTP GET /api/reservations responded 401 in 2.5916 ms
+[21:48:39 WRN] Failed login attempt for u***@***
+[21:48:39 INF] HTTP POST /api/auth/login responded 401 in 100.2854 ms
+[21:48:39 WRN] Failed login attempt for n***@***
+[21:48:39 INF] HTTP POST /api/auth/login responded 401 in 161.3665 ms
+[21:48:39 INF] HTTP GET /api/reservations responded 401 in 0.2268 ms
+[21:48:39 INF] HTTP GET /api/reservations responded 401 in 0.8356 ms
+[21:48:39 INF] User registered: 142f8c6c-1010-4c73-b167-7efa9fe5a3fb
+[21:48:39 INF] HTTP POST /api/auth/register responded 201 in 88.1585 ms
+[21:48:39 INF] HTTP POST /api/auth/register responded 409 in 3.9559 ms
+[21:48:39 INF] HTTP POST /api/events responded 403 in 2.5165 ms
+[21:48:39 INF] Event 8b70d016-5b2d-4572-9ceb-536e32ca4b15 created by admin 67858bd9-ace9-44cb-8f16-10057ad0b1bc with 30 seats
+[21:48:39 INF] HTTP POST /api/events responded 201 in 43.7603 ms
+[21:48:39 INF] User registered: b41c976f-954f-4b4f-ba46-f92703b70c6d
+[21:48:39 INF] HTTP POST /api/auth/register responded 201 in 81.8167 ms
+[21:48:39 INF] HTTP GET /api/reservations responded 401 in 0.4600 ms
+[21:48:39 INF] User registered: c8bb108c-8756-4aa6-b1f6-43c65b84c466
+[21:48:39 INF] HTTP POST /api/auth/register responded 201 in 79.9542 ms
+[21:48:39 INF] User logged in: c8bb108c-8756-4aa6-b1f6-43c65b84c466
+[21:48:39 INF] HTTP POST /api/auth/login responded 200 in 81.2150 ms
+[21:48:39 INF] HTTP GET /api/reservations responded 200 in 44.1335 ms
+[21:48:39 INF] HTTP GET /api/reservations responded 200 in 4.2236 ms
+[21:48:39 INF] HTTP GET /api/reservations responded 401 in 0.6044 ms
+[21:48:39 INF] HTTP POST /api/events responded 400 in 6.3867 ms
+[21:48:39 INF] HTTP GET /api/reservations responded 401 in 0.4132 ms
+[21:48:39 INF] Application is shutting down...
+[21:48:40 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:40 ERR] Hosting failed to start
+Microsoft.Extensions.Options.OptionsValidationException: Jwt:Key is missing or shorter than 32 bytes. Set it with user-secrets or an environment variable.
+   at Microsoft.Extensions.Options.OptionsFactory`1.Create(String name)
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at Microsoft.Extensions.Options.OptionsCache`1.GetOrAdd[TArg](String name, Func`3 createOptions, TArg factoryArgument)
+   at Microsoft.Extensions.DependencyInjection.OptionsBuilderExtensions.&lt;&gt;c__DisplayClass0_1`1.&lt;ValidateOnStart&gt;b__1()
+   at Microsoft.Extensions.Options.StartupValidator.Validate()
+--- End of stack trace from previous location ---
+   at Microsoft.Extensions.Options.StartupValidator.Validate()
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+[21:48:40 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:40 ERR] Hosting failed to start
+Microsoft.Extensions.Options.OptionsValidationException: Jwt:Key is missing or shorter than 32 bytes. Set it with user-secrets or an environment variable.
+   at Microsoft.Extensions.Options.OptionsFactory`1.Create(String name)
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at Microsoft.Extensions.Options.OptionsCache`1.GetOrAdd[TArg](String name, Func`3 createOptions, TArg factoryArgument)
+   at Microsoft.Extensions.DependencyInjection.OptionsBuilderExtensions.&lt;&gt;c__DisplayClass0_1`1.&lt;ValidateOnStart&gt;b__1()
+   at Microsoft.Extensions.Options.StartupValidator.Validate()
+--- End of stack trace from previous location ---
+   at Microsoft.Extensions.Options.StartupValidator.Validate()
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+[21:48:40 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:40 INF] Application started. Press Ctrl+C to shut down.
+[21:48:40 INF] Hosting environment: Testing
+[21:48:40 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:40 INF] HTTP GET /lab/vulnerable/crash responded 404 in 0.8978 ms
+[21:48:40 INF] Application is shutting down...
+[21:48:40 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:40 INF] Application started. Press Ctrl+C to shut down.
+[21:48:40 INF] Hosting environment: Testing
+[21:48:40 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:40 WRN] Failed login attempt for u***@***
+[21:48:40 INF] HTTP POST /api/auth/login responded 401 in 89.9932 ms
+[21:48:40 WRN] Failed login attempt for u***@***
+[21:48:40 INF] HTTP POST /api/auth/login responded 401 in 77.5064 ms
+[21:48:40 WRN] Failed login attempt for u***@***
+[21:48:40 INF] HTTP POST /api/auth/login responded 401 in 84.8180 ms
+[21:48:40 WRN] Rate limit exceeded: SecureTicketApi.Controllers.AuthController.Login (SecureTicketApi) by ip:unknown
+[21:48:40 INF] HTTP POST /api/auth/login responded 429 in 3.3728 ms
+[21:48:40 WRN] Rate limit exceeded: SecureTicketApi.Controllers.AuthController.Login (SecureTicketApi) by ip:unknown
+[21:48:40 INF] HTTP POST /api/auth/login responded 429 in 0.3529 ms
+[21:48:40 WRN] Rate limit exceeded: SecureTicketApi.Controllers.AuthController.Login (SecureTicketApi) by ip:unknown
+[21:48:40 INF] HTTP POST /api/auth/login responded 429 in 0.1714 ms
+[21:48:40 WRN] Rate limit exceeded: SecureTicketApi.Controllers.AuthController.Login (SecureTicketApi) by ip:unknown
+[21:48:40 INF] HTTP POST /api/auth/login responded 429 in 0.2721 ms
+[21:48:40 INF] Reservation aa361b32-6fea-46eb-8828-c8c9dcba3146 created: seat ded74320-ef29-4cc4-ae90-b4f9fbc24ca3, user 0b7ff3c7-88bd-4155-a8dd-6b2846402d43, expires 2026-12-20T17:58:40.5103314Z
+[21:48:40 INF] HTTP POST /api/reservations responded 201 in 17.4400 ms
+[21:48:40 INF] Reservation fe4817d6-328d-4443-8fbf-33db906f2a68 created: seat 35081014-a192-4c23-84ca-6f0d58db952f, user 0b7ff3c7-88bd-4155-a8dd-6b2846402d43, expires 2026-12-20T17:58:40.5103314Z
+[21:48:40 INF] HTTP POST /api/reservations responded 201 in 6.8661 ms
+[21:48:40 INF] Reservation 3339cfb9-c81b-4132-9359-94fb00ae3c34 created: seat 77e56e59-d5a1-40e9-aac5-8c2967b17804, user 0b7ff3c7-88bd-4155-a8dd-6b2846402d43, expires 2026-12-20T17:58:40.5103314Z
+[21:48:40 INF] HTTP POST /api/reservations responded 201 in 9.6495 ms
+[21:48:40 INF] Reservation e5973488-b898-4944-a517-7ec12b435101 created: seat aebfcb0d-9cef-4785-89df-d1a6af4581e4, user 0b7ff3c7-88bd-4155-a8dd-6b2846402d43, expires 2026-12-20T17:58:40.5103314Z
+[21:48:40 INF] HTTP POST /api/reservations responded 201 in 7.4942 ms
+[21:48:40 WRN] Hold limit reached for user 0b7ff3c7-88bd-4155-a8dd-6b2846402d43 (limit 4)
+[21:48:40 INF] HTTP POST /api/reservations responded 409 in 3.8861 ms
+[21:48:40 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:0b7ff3c7-88bd-4155-a8dd-6b2846402d43
+[21:48:40 INF] HTTP POST /api/reservations responded 429 in 0.3313 ms
+[21:48:40 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:0b7ff3c7-88bd-4155-a8dd-6b2846402d43
+[21:48:40 INF] HTTP POST /api/reservations responded 429 in 0.3108 ms
+[21:48:40 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:0b7ff3c7-88bd-4155-a8dd-6b2846402d43
+[21:48:40 INF] HTTP POST /api/reservations responded 429 in 0.2027 ms
+[21:48:40 INF] Reservation d6517206-b85e-487e-aa96-a5b949dfd430 created: seat a986bfe9-c3f9-4f4e-b902-83affc5fcc3e, user f7b7c0e1-8047-45bf-9895-63d2f39c7c05, expires 2026-12-20T17:58:40.5103314Z
+[21:48:40 INF] HTTP POST /api/reservations responded 201 in 7.3476 ms
+[21:48:40 INF] Reservation f45376ae-9bc4-46dc-ad06-5fd9e5a55038 created: seat 67650e9c-4dd7-4993-a16b-0edac47c043b, user 32d8e262-693b-43a7-b982-cd58e1f2b96b, expires 2026-12-20T17:58:40.5103314Z
+[21:48:40 INF] HTTP POST /api/reservations responded 201 in 8.0087 ms
+[21:48:41 INF] Reservation daf3171d-3f73-49e7-95df-b2d35340a6ab created: seat 8f49c8ea-f8e0-478b-80b2-e94b32e80436, user 32d8e262-693b-43a7-b982-cd58e1f2b96b, expires 2026-12-20T17:58:40.5103314Z
+[21:48:41 INF] HTTP POST /api/reservations responded 201 in 7.8632 ms
+[21:48:41 INF] Reservation b461c288-ec29-4668-8b31-8dd4e190aea3 created: seat ae5976ad-0932-46dd-ad5a-116b6c7fe6cc, user 32d8e262-693b-43a7-b982-cd58e1f2b96b, expires 2026-12-20T17:58:40.5103314Z
+[21:48:41 INF] HTTP POST /api/reservations responded 201 in 6.8003 ms
+[21:48:41 INF] Reservation 74f075ed-2d7f-4ae2-a00b-eea126a24283 created: seat 20b2aba9-e45a-49bd-8359-8300c7d52ea0, user 32d8e262-693b-43a7-b982-cd58e1f2b96b, expires 2026-12-20T17:58:40.5103314Z
+[21:48:41 INF] HTTP POST /api/reservations responded 201 in 7.5579 ms
+[21:48:41 WRN] Hold limit reached for user 32d8e262-693b-43a7-b982-cd58e1f2b96b (limit 4)
+[21:48:41 INF] HTTP POST /api/reservations responded 409 in 3.8592 ms
+[21:48:41 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:32d8e262-693b-43a7-b982-cd58e1f2b96b
+[21:48:41 INF] HTTP POST /api/reservations responded 429 in 0.3429 ms
+[21:48:41 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:32d8e262-693b-43a7-b982-cd58e1f2b96b
+[21:48:41 INF] HTTP POST /api/reservations responded 429 in 0.3722 ms
+[21:48:41 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:32d8e262-693b-43a7-b982-cd58e1f2b96b
+[21:48:41 INF] HTTP POST /api/reservations responded 429 in 0.2869 ms
+[21:48:41 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:32d8e262-693b-43a7-b982-cd58e1f2b96b
+[21:48:41 INF] HTTP POST /api/reservations responded 429 in 0.2905 ms
+[21:48:41 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:32d8e262-693b-43a7-b982-cd58e1f2b96b
+[21:48:41 INF] HTTP POST /api/reservations responded 429 in 0.2528 ms
+[21:48:41 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:32d8e262-693b-43a7-b982-cd58e1f2b96b
+[21:48:41 INF] HTTP POST /api/reservations responded 429 in 0.3669 ms
+[21:48:41 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:32d8e262-693b-43a7-b982-cd58e1f2b96b
+[21:48:41 INF] HTTP POST /api/reservations responded 429 in 0.2602 ms
+[21:48:41 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 207.2320 ms
+[21:48:41 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 206.5661 ms
+[21:48:41 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 207.9950 ms
+[21:48:41 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 209.4518 ms
+[21:48:42 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 209.6379 ms
+[21:48:42 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 206.0969 ms
+[21:48:42 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 206.8111 ms
+[21:48:42 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 203.8128 ms
+[21:48:42 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 207.0311 ms
+[21:48:43 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 207.6088 ms
+[21:48:43 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 209.8231 ms
+[21:48:43 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 203.1750 ms
+[21:48:43 INF] Application is shutting down...
+[21:48:43 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:43 INF] Application started. Press Ctrl+C to shut down.
+[21:48:43 INF] Hosting environment: Testing
+[21:48:43 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:43 INF] HTTP POST /api/auth/register responded 400 in 12.2957 ms
+[21:48:43 INF] HTTP POST /api/auth/register responded 400 in 4.3392 ms
+[21:48:43 INF] User registered: 4e963810-e0fd-4e98-9aa7-2d8dcf23aa9f
+[21:48:43 INF] HTTP POST /api/auth/register responded 201 in 85.6732 ms
+[21:48:43 INF] User logged in: 4e963810-e0fd-4e98-9aa7-2d8dcf23aa9f
+[21:48:44 INF] HTTP POST /api/auth/login responded 200 in 86.0026 ms
+[21:48:44 WRN] Failed login attempt for l***@***
+[21:48:44 INF] HTTP POST /api/auth/login responded 401 in 77.6026 ms
+[21:48:44 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT * FROM table_that_does_not_exist
+[21:48:44 ERR] HTTP GET /lab/secure/crash responded 500 in 3.5962 ms
+Npgsql.PostgresException (0x80004005): 42P01: relation "table_that_does_not_exist" does not exist
+POSITION: 15
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.ExecuteSqlRawAsync(DatabaseFacade databaseFacade, String sql, IEnumerable`1 parameters, CancellationToken cancellationToken)
+   at SecureTicketApi.Lab.LabEndpoints.&lt;&gt;c.&lt;&lt;MapLabEndpoints&gt;b__2_7&gt;d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Lab/LabEndpoints.cs:line 184
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "table_that_does_not_exist" does not exist
+    Position: 15
+    File: parse_relation.c
+    Line: 1449
+    Routine: parserOpenTable
+[21:48:44 ERR] Unhandled exception. TraceId=0HNQUO5SL4NJK
+Npgsql.PostgresException (0x80004005): 42P01: relation "table_that_does_not_exist" does not exist
+POSITION: 15
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.ExecuteSqlRawAsync(DatabaseFacade databaseFacade, String sql, IEnumerable`1 parameters, CancellationToken cancellationToken)
+   at SecureTicketApi.Lab.LabEndpoints.&lt;&gt;c.&lt;&lt;MapLabEndpoints&gt;b__2_7&gt;d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Lab/LabEndpoints.cs:line 184
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Program.&lt;&gt;c.&lt;&lt;&lt;Main&gt;$&gt;b__0_16&gt;d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Program.cs:line 220
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "table_that_does_not_exist" does not exist
+    Position: 15
+    File: parse_relation.c
+    Line: 1449
+    Routine: parserOpenTable
+[21:48:44 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT * FROM table_that_does_not_exist
+[21:48:44 ERR] HTTP GET /lab/secure/crash responded 500 in 1.9520 ms
+Npgsql.PostgresException (0x80004005): 42P01: relation "table_that_does_not_exist" does not exist
+POSITION: 15
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.ExecuteSqlRawAsync(DatabaseFacade databaseFacade, String sql, IEnumerable`1 parameters, CancellationToken cancellationToken)
+   at SecureTicketApi.Lab.LabEndpoints.&lt;&gt;c.&lt;&lt;MapLabEndpoints&gt;b__2_7&gt;d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Lab/LabEndpoints.cs:line 184
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "table_that_does_not_exist" does not exist
+    Position: 15
+    File: parse_relation.c
+    Line: 1449
+    Routine: parserOpenTable
+[21:48:44 ERR] Unhandled exception. TraceId=0HNQUO5SL4NJL
+Npgsql.PostgresException (0x80004005): 42P01: relation "table_that_does_not_exist" does not exist
+POSITION: 15
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.ExecuteSqlRawAsync(DatabaseFacade databaseFacade, String sql, IEnumerable`1 parameters, CancellationToken cancellationToken)
+   at SecureTicketApi.Lab.LabEndpoints.&lt;&gt;c.&lt;&lt;MapLabEndpoints&gt;b__2_7&gt;d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Lab/LabEndpoints.cs:line 184
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Program.&lt;&gt;c.&lt;&lt;&lt;Main&gt;$&gt;b__0_16&gt;d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Program.cs:line 220
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "table_that_does_not_exist" does not exist
+    Position: 15
+    File: parse_relation.c
+    Line: 1449
+    Routine: parserOpenTable
+[21:48:44 WRN] Failed login attempt for f***@***
+[21:48:44 INF] HTTP POST /api/auth/login responded 401 in 79.3312 ms
+[21:48:44 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT * FROM table_that_does_not_exist
+[21:48:44 ERR] HTTP GET /lab/vulnerable/crash responded 500 in 6.0000 ms
+[21:48:44 INF] Application is shutting down...
+[21:48:44 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:44 INF] Application started. Press Ctrl+C to shut down.
+[21:48:44 INF] Hosting environment: Testing
+[21:48:44 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:44 INF] HTTP GET /swagger/v1/swagger.json responded 200 in 100.5110 ms
+[21:48:44 INF] Application is shutting down...
+[21:48:44 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:44 INF] Application started. Press Ctrl+C to shut down.
+[21:48:44 INF] Hosting environment: Testing
+[21:48:44 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:44 INF] HTTP GET /api/reservations responded 400 in 20.0549 ms
+[21:48:44 INF] HTTP GET /api/reservations responded 400 in 2.9358 ms
+[21:48:44 INF] HTTP GET /api/reservations responded 400 in 6.0878 ms
+[21:48:44 INF] HTTP POST /api/auth/register responded 400 in 7.9726 ms
+[21:48:44 INF] HTTP POST /api/auth/register responded 400 in 1.2376 ms
+[21:48:44 INF] HTTP POST /api/auth/register responded 400 in 2.1855 ms
+[21:48:44 INF] HTTP POST /api/auth/register responded 400 in 0.9663 ms
+[21:48:44 INF] HTTP POST /api/auth/register responded 400 in 1.1096 ms
+[21:48:44 INF] HTTP POST /api/auth/register responded 400 in 1.0970 ms
+[21:48:44 INF] HTTP POST /api/events responded 400 in 9.0777 ms
+[21:48:44 INF] HTTP POST /api/events responded 400 in 0.8456 ms
+[21:48:44 INF] HTTP POST /api/reservations responded 400 in 8.5477 ms
+[21:48:44 INF] HTTP GET /api/reservations responded 200 in 5.5228 ms
+[21:48:44 INF] HTTP POST /api/reservations responded 404 in 3.2396 ms
+[21:48:44 INF] HTTP POST /api/reservations responded 400 in 1.0031 ms
+[21:48:44 INF] HTTP POST /api/reservations responded 400 in 1.3524 ms
+[21:48:44 INF] Application is shutting down...
+[21:48:44 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:44 INF] Application started. Press Ctrl+C to shut down.
+[21:48:44 INF] Hosting environment: Testing
+[21:48:44 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:45 INF] HTTP GET /api/events/b5eb16c1-58a4-4079-afc8-2a79087c7ffa/seats responded 400 in 10.7209 ms
+[21:48:45 INF] HTTP GET /api/events/673aa08e-79bb-46f8-9c42-839118c310e6/seats responded 400 in 1.1373 ms
+[21:48:45 INF] HTTP GET /api/events/ab23f46b-b83c-483c-87b2-5a63e9447a83/seats responded 400 in 5.3171 ms
+[21:48:45 INF] HTTP GET /api/events/11a2118c-2275-4186-85d1-a351b2ad03f1/seats responded 400 in 1.0274 ms
+[21:48:45 INF] HTTP GET /lab/vulnerable/events/5eee820b-2960-4a69-814d-1225525b8fe6/seats/search responded 200 in 17.0517 ms
+[21:48:45 INF] HTTP GET /lab/vulnerable/events/5eee820b-2960-4a69-814d-1225525b8fe6/seats/search responded 200 in 4.7645 ms
+[21:48:45 INF] HTTP GET /api/events/ebbb0c55-a084-4d67-99cf-b7a5a7b5aa56/seats responded 200 in 8.4415 ms
+[21:48:45 INF] HTTP GET /api/events/ebbb0c55-a084-4d67-99cf-b7a5a7b5aa56/seats responded 200 in 2.4667 ms
+[21:48:45 INF] HTTP GET /lab/vulnerable/events/90d108d6-efaa-4197-92e3-1f728b31f1b7/seats/search responded 200 in 3.7901 ms
+[21:48:45 INF] Application is shutting down...
+[21:48:45 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:45 INF] Application started. Press Ctrl+C to shut down.
+[21:48:45 INF] Hosting environment: Testing
+[21:48:45 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:45 INF] Reservation 491cbfec-0d45-4ea9-ae3e-b2e425162770 created: seat 87548385-b53d-46ba-8cc3-4cbafcf15ceb, user 5c8345e4-2a63-48f1-a3da-cce963dc2aec, expires 2026-12-20T17:58:45.2527311Z
+[21:48:45 INF] HTTP POST /api/reservations responded 201 in 18.6726 ms
+[21:48:45 WRN] Confirm denied: reservation 491cbfec-0d45-4ea9-ae3e-b2e425162770 not found for user b20c1454-0476-4840-94f3-7c1c48aa6709
+[21:48:45 INF] HTTP POST /api/reservations/491cbfec-0d45-4ea9-ae3e-b2e425162770/confirm responded 404 in 11.9431 ms
+[21:48:45 INF] HTTP GET /api/reservations/491cbfec-0d45-4ea9-ae3e-b2e425162770 responded 200 in 12.7255 ms
+[21:48:45 INF] Reservation 561d9b4d-743c-4c26-8b74-9f2ae4ce5f7b created: seat 61ab696a-73ac-44b4-a77c-32d017dd2429, user acc20562-6a56-4397-999f-0f96315b6f45, expires 2026-12-20T17:58:45.2527311Z
+[21:48:45 INF] HTTP POST /api/reservations responded 201 in 7.6104 ms
+[21:48:45 INF] HTTP GET /lab/vulnerable/reservations/561d9b4d-743c-4c26-8b74-9f2ae4ce5f7b responded 200 in 10.2667 ms
+[21:48:45 INF] Reservation f0ee3f34-48c0-4cd4-91b4-b7cd307601d3 created: seat 21f4c6db-3f44-494d-a30f-60c998a4c3e5, user 1c56c47a-250b-4aac-9ab8-045c09daee94, expires 2026-12-20T17:58:45.2527311Z
+[21:48:45 INF] HTTP POST /api/reservations responded 201 in 8.4012 ms
+[21:48:45 INF] HTTP GET /api/reservations/f0ee3f34-48c0-4cd4-91b4-b7cd307601d3 responded 404 in 1.9726 ms
+[21:48:45 INF] HTTP GET /api/reservations/f0ee3f34-48c0-4cd4-91b4-b7cd307601d3 responded 200 in 1.9956 ms
+[21:48:45 INF] Reservation 8b818f15-57e4-40b0-8e03-38aa3febc536 created: seat 9b3653aa-a4b7-4218-94b2-c35cb277cb45, user b4e509a6-fec5-4809-bdff-974a139a28ac, expires 2026-12-20T17:58:45.2527311Z
+[21:48:45 INF] HTTP POST /api/reservations responded 201 in 7.0328 ms
+[21:48:45 INF] HTTP GET /api/reservations/8b818f15-57e4-40b0-8e03-38aa3febc536 responded 404 in 2.1140 ms
+[21:48:45 INF] HTTP GET /api/reservations/3f84cbfc-7993-4799-a778-876fdd136827 responded 404 in 1.7758 ms
+[21:48:45 INF] Reservation 65f01329-a8cd-488e-8c3f-c90d220ec3b7 created: seat ce49f446-c3e9-467a-9452-03cd988f6f89, user c6a0e898-5e3f-4e38-98da-6973f69050cd, expires 2026-12-20T17:58:45.2527311Z
+[21:48:45 INF] HTTP POST /api/reservations responded 201 in 7.2366 ms
+[21:48:45 INF] HTTP GET /api/reservations responded 200 in 10.3360 ms
+[21:48:45 INF] HTTP GET /api/reservations responded 200 in 3.0470 ms
+[21:48:45 INF] Reservation a2585972-286d-49d6-a195-816f0cc92cd2 created: seat fd9df88c-4191-48e4-86af-890582d37dd9, user cea9bd05-4965-4e38-b6a2-20809179ca91, expires 2026-12-20T17:58:45.2527311Z
+[21:48:45 INF] HTTP POST /api/reservations responded 201 in 10.3670 ms
+[21:48:45 INF] HTTP POST /lab/vulnerable/reservations/a2585972-286d-49d6-a195-816f0cc92cd2/confirm responded 200 in 23.3893 ms
+[21:48:45 INF] Reservation 9fbfaf00-3f35-47f2-a045-ff7970bca53c created: seat 409bbf60-2b5e-478f-bcc7-489caed68e9d, user 04d25aa6-198d-4c74-98ea-7d0845068f03, expires 2026-12-20T17:58:45.2527311Z
+[21:48:45 INF] HTTP POST /api/reservations responded 201 in 6.7868 ms
+[21:48:45 WRN] Cancel denied: reservation 9fbfaf00-3f35-47f2-a045-ff7970bca53c not found for user b2c14552-788a-456b-aac9-f9abc02c6f21
+[21:48:45 INF] HTTP POST /api/reservations/9fbfaf00-3f35-47f2-a045-ff7970bca53c/cancel responded 404 in 7.8895 ms
+[21:48:45 INF] Reservation 36e1f3c9-93ff-4daf-b213-3edc4b5be2cd created: seat 8a5141ba-b865-4c51-bd88-fcca17435fc2, user 245d7f2a-b98a-4756-8997-36a0a699feb6, expires 2026-12-20T17:58:45.2527311Z
+[21:48:45 INF] HTTP POST /api/reservations responded 201 in 6.4059 ms
+[21:48:45 INF] HTTP POST /lab/vulnerable/reservations/36e1f3c9-93ff-4daf-b213-3edc4b5be2cd/cancel responded 200 in 6.0324 ms
+[21:48:45 INF] Application is shutting down...
+[21:48:45 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:45 INF] Application started. Press Ctrl+C to shut down.
+[21:48:45 INF] Hosting environment: Testing
+[21:48:45 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:45 INF] Reservation 561a121a-7fc4-416b-83af-3de59bfc48b7 created: seat 92a9fdbe-1d10-4151-93a7-62fc24fc8301, user 7ed3d91a-5411-4caa-b10d-6d347cf385b8, expires 2026-12-20T17:58:45.7605977Z
+[21:48:45 INF] HTTP POST /api/reservations responded 201 in 18.2654 ms
+[21:48:45 INF] Reservation 561a121a-7fc4-416b-83af-3de59bfc48b7 confirmed by user 7ed3d91a-5411-4caa-b10d-6d347cf385b8
+[21:48:45 INF] HTTP POST /api/reservations/561a121a-7fc4-416b-83af-3de59bfc48b7/confirm responded 200 in 17.7853 ms
+[21:48:45 INF] Seat 92a9fdbe-1d10-4151-93a7-62fc24fc8301 is not available for user 08098be3-8908-4e82-9f33-99f751cf432a
+[21:48:45 INF] HTTP POST /api/reservations responded 409 in 10.1474 ms
+[21:48:46 ERR] Failed executing DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+UPDATE "Seats" SET "Status" = 'Held' WHERE "Id" = @p0
+[21:48:46 INF] Reservation 6f0eca03-bd11-4515-9f6e-fc5ea792e682 created: seat 49089815-0822-4fe4-af19-673d354d4d07, user a8f0b87b-e595-4d1e-b365-adc8cef4965e, expires 2026-12-21T17:58:45.7605977Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 8.7497 ms
+[21:48:46 WRN] Confirm rejected for reservation 6f0eca03-bd11-4515-9f6e-fc5ea792e682, user a8f0b87b-e595-4d1e-b365-adc8cef4965e: Expired
+[21:48:46 INF] HTTP POST /api/reservations/6f0eca03-bd11-4515-9f6e-fc5ea792e682/confirm responded 409 in 13.0638 ms
+[21:48:46 INF] HTTP GET /api/reservations/6f0eca03-bd11-4515-9f6e-fc5ea792e682 responded 200 in 8.1658 ms
+[21:48:46 INF] Reservation 31095ae2-19d6-4e1b-98d4-19360f305f7e created: seat f136d7a8-3e66-4864-a285-89e19fe45ca1, user a4df4abe-6119-4471-9ccb-5fa0f5e557c1, expires 2026-12-21T18:09:45.7605977Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 6.6737 ms
+[21:48:46 INF] Cleanup: 2 seats released, 2 reservations expired
+[21:48:46 INF] Reservation db684c3f-ade1-47d8-baf1-e740145db858 created: seat d18669b5-88c6-4b18-a904-7901f40f6e28, user d0ea0690-499f-4a2a-92e2-e21e45d8dc45, expires 2026-12-21T18:20:45.7605977Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 7.7314 ms
+[21:48:46 INF] Reservation db684c3f-ade1-47d8-baf1-e740145db858 cancelled by user d0ea0690-499f-4a2a-92e2-e21e45d8dc45
+[21:48:46 INF] HTTP POST /api/reservations/db684c3f-ade1-47d8-baf1-e740145db858/cancel responded 200 in 11.7598 ms
+[21:48:46 WRN] Confirm rejected for reservation db684c3f-ade1-47d8-baf1-e740145db858, user d0ea0690-499f-4a2a-92e2-e21e45d8dc45: InvalidState
+[21:48:46 INF] HTTP POST /api/reservations/db684c3f-ade1-47d8-baf1-e740145db858/confirm responded 409 in 3.8802 ms
+[21:48:46 INF] Reservation 70198957-2029-487b-a9bb-794cb47c5815 created: seat 3fe8396e-6355-4165-a16e-d284218e7894, user fc33d492-bf87-4026-bf7d-b9fb9843204d, expires 2026-12-21T18:20:45.7605977Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 8.0605 ms
+[21:48:46 INF] Seat 3fe8396e-6355-4165-a16e-d284218e7894 is not available for user 3e908444-5e6f-43eb-a618-4c2a3d286a39
+[21:48:46 INF] HTTP POST /api/reservations responded 409 in 4.2784 ms
+[21:48:46 INF] Reservation 9c86915d-4fa3-4aa4-831a-0fe06f94c5c0 created: seat 3fe8396e-6355-4165-a16e-d284218e7894, user 3e908444-5e6f-43eb-a618-4c2a3d286a39, expires 2026-12-21T18:31:45.7605977Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 6.6210 ms
+[21:48:46 WRN] Confirm rejected for reservation 70198957-2029-487b-a9bb-794cb47c5815, user fc33d492-bf87-4026-bf7d-b9fb9843204d: Expired
+[21:48:46 INF] HTTP POST /api/reservations/70198957-2029-487b-a9bb-794cb47c5815/confirm responded 409 in 3.3953 ms
+[21:48:46 INF] Reservation 9c86915d-4fa3-4aa4-831a-0fe06f94c5c0 confirmed by user 3e908444-5e6f-43eb-a618-4c2a3d286a39
+[21:48:46 INF] HTTP POST /api/reservations/9c86915d-4fa3-4aa4-831a-0fe06f94c5c0/confirm responded 200 in 4.5191 ms
+[21:48:46 INF] Reservation 896f59f9-28cd-472c-919e-cbceb786b322 created: seat c09dbcaa-5355-4d81-aad0-1d611d229a38, user e0bf0311-a39d-4f85-8e10-f3e3b45b5fa4, expires 2026-12-21T18:31:45.7605977Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 6.8759 ms
+[21:48:46 INF] Reservation 896f59f9-28cd-472c-919e-cbceb786b322 confirmed by user e0bf0311-a39d-4f85-8e10-f3e3b45b5fa4
+[21:48:46 INF] HTTP POST /api/reservations/896f59f9-28cd-472c-919e-cbceb786b322/confirm responded 200 in 5.3980 ms
+[21:48:46 WRN] Confirm rejected for reservation 896f59f9-28cd-472c-919e-cbceb786b322, user e0bf0311-a39d-4f85-8e10-f3e3b45b5fa4: InvalidState
+[21:48:46 INF] HTTP POST /api/reservations/896f59f9-28cd-472c-919e-cbceb786b322/confirm responded 409 in 3.6250 ms
+[21:48:46 INF] Reservation 896f59f9-28cd-472c-919e-cbceb786b322 cancelled by user e0bf0311-a39d-4f85-8e10-f3e3b45b5fa4
+[21:48:46 INF] HTTP POST /api/reservations/896f59f9-28cd-472c-919e-cbceb786b322/cancel responded 200 in 5.1347 ms
+[21:48:46 WRN] Cancel rejected for reservation 896f59f9-28cd-472c-919e-cbceb786b322, user e0bf0311-a39d-4f85-8e10-f3e3b45b5fa4: InvalidState
+[21:48:46 INF] HTTP POST /api/reservations/896f59f9-28cd-472c-919e-cbceb786b322/cancel responded 409 in 3.6534 ms
+[21:48:46 INF] Reservation c0e33b97-fc6b-458b-9db2-f834f3b8b758 created: seat 91c469a9-d731-4df8-8aeb-bade45b0396e, user 161b2208-aaf6-4fd6-a5da-c76145022c48, expires 2026-12-21T18:31:45.7605977Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 6.9356 ms
+[21:48:46 INF] Reservation c0e33b97-fc6b-458b-9db2-f834f3b8b758 confirmed by user 161b2208-aaf6-4fd6-a5da-c76145022c48
+[21:48:46 INF] HTTP POST /api/reservations/c0e33b97-fc6b-458b-9db2-f834f3b8b758/confirm responded 200 in 6.1685 ms
+[21:48:46 INF] Reservation 06766a5e-dd44-4726-aa67-4bb610ebc490 created: seat efcda047-9774-473c-b0d6-766f4b78f3b4, user 9b56da2d-ef74-473c-9d91-4014a24c8c15, expires 2026-12-21T18:40:45.7605977Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 6.7883 ms
+[21:48:46 INF] HTTP POST /lab/vulnerable/reservations/06766a5e-dd44-4726-aa67-4bb610ebc490/confirm responded 200 in 4.0400 ms
+[21:48:46 INF] HTTP POST /api/reservations responded 409 in 2.1869 ms
+[21:48:46 INF] Reservation 36ba0303-04ee-4e6d-94df-0ce888a7bc3e created: seat 5908537c-ebd0-47f8-8867-77b9fadc53ce, user 61f1f6f0-7648-4a7a-b859-c79730be3d5e, expires 2026-12-21T18:51:45.7605977Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 7.0001 ms
+[21:48:46 INF] Reservation 36ba0303-04ee-4e6d-94df-0ce888a7bc3e confirmed by user 61f1f6f0-7648-4a7a-b859-c79730be3d5e
+[21:48:46 INF] HTTP POST /api/reservations/36ba0303-04ee-4e6d-94df-0ce888a7bc3e/confirm responded 200 in 5.1504 ms
+[21:48:46 INF] Reservation 36ba0303-04ee-4e6d-94df-0ce888a7bc3e cancelled by user 61f1f6f0-7648-4a7a-b859-c79730be3d5e
+[21:48:46 INF] HTTP POST /api/reservations/36ba0303-04ee-4e6d-94df-0ce888a7bc3e/cancel responded 200 in 5.1436 ms
+[21:48:46 INF] Reservation 9ad92b7e-a539-4c27-8ef3-4c02bef20aec created: seat 5908537c-ebd0-47f8-8867-77b9fadc53ce, user a8eaac49-33f2-4807-8c86-c90da9d8789c, expires 2026-12-21T18:51:45.7605977Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 7.0697 ms
+[21:48:46 INF] Reservation b31f29ea-4a7e-4b86-99a5-871ad42a8e4b created: seat 2b85f0e3-f0bd-4dc2-be0e-653e17219a3d, user 0f63c3cd-dd7e-40ee-b1ca-f2e48338b575, expires 2026-12-21T18:51:45.7605977Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 6.7791 ms
+[21:48:46 INF] HTTP POST /lab/vulnerable/reservations/b31f29ea-4a7e-4b86-99a5-871ad42a8e4b/cancel responded 200 in 3.8187 ms
+[21:48:46 INF] HTTP POST /lab/vulnerable/reservations/b31f29ea-4a7e-4b86-99a5-871ad42a8e4b/confirm responded 200 in 4.9823 ms
+[21:48:46 INF] Application is shutting down...
+[21:48:46 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:48:46 INF] Application started. Press Ctrl+C to shut down.
+[21:48:46 INF] Hosting environment: Testing
+[21:48:46 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:48:46 INF] Reservation 044de873-2456-4ab1-9e54-188d5fa865d3 created: seat ceaf021c-143a-438e-b7b4-1f85caf16879, user f1ab027f-f1e2-4651-a188-902f89893aed, expires 2026-12-20T17:58:46.3925358Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 21.0465 ms
+[21:48:46 INF] Reservation b25d9fc7-b2d8-47e5-a380-3137fcd8adf9 created: seat c36554e7-6d7c-495f-8338-a2fd65ff8c60, user f1ab027f-f1e2-4651-a188-902f89893aed, expires 2026-12-20T17:58:46.3925358Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 9.4142 ms
+[21:48:46 INF] Reservation b6ccb3ff-64ae-4883-a017-978c140656de created: seat 7fc8fb41-1e40-48f7-b065-7e613cc74616, user f1ab027f-f1e2-4651-a188-902f89893aed, expires 2026-12-20T17:58:46.3925358Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 11.1521 ms
+[21:48:46 INF] HTTP GET /api/reservations responded 200 in 9.4547 ms
+[21:48:46 INF] Event 91289f16-f4c8-4818-8acc-c6d48bc8c0e5 created by admin 8b5ed076-17a1-4f33-a415-c05bd980f3a3 with 24 seats
+[21:48:46 INF] HTTP POST /api/events responded 201 in 16.2148 ms
+[21:48:46 INF] HTTP GET /api/events/91289f16-f4c8-4818-8acc-c6d48bc8c0e5/seats responded 200 in 13.9422 ms
+[21:48:46 INF] Reservation 4f997090-5915-49bf-96ac-02ee347eceb0 created: seat 2c74a870-bec4-446e-bb84-6a944628cffa, user 125a97de-6c47-45e8-bb80-ae77ad3eacf6, expires 2026-12-20T17:58:46.3925358Z
+[21:48:46 INF] HTTP POST /api/reservations responded 201 in 6.8939 ms
+[21:48:46 INF] HTTP GET /api/events/91289f16-f4c8-4818-8acc-c6d48bc8c0e5/seats responded 200 in 2.6455 ms
+[21:48:46 INF] Reservation 4f997090-5915-49bf-96ac-02ee347eceb0 confirmed by user 125a97de-6c47-45e8-bb80-ae77ad3eacf6
+[21:48:46 INF] HTTP POST /api/reservations/4f997090-5915-49bf-96ac-02ee347eceb0/confirm responded 200 in 11.1978 ms
+[21:48:46 INF] Reservation 4f997090-5915-49bf-96ac-02ee347eceb0 cancelled by user 125a97de-6c47-45e8-bb80-ae77ad3eacf6
+[21:48:46 INF] HTTP POST /api/reservations/4f997090-5915-49bf-96ac-02ee347eceb0/cancel responded 200 in 11.3478 ms
+[21:48:46 INF] HTTP GET /api/events/91289f16-f4c8-4818-8acc-c6d48bc8c0e5/seats responded 200 in 2.9947 ms
+[21:48:46 INF] Application is shutting down...
+[xUnit.net 00:00:12.96]   Finished:    SecureTicketApi.Tests
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

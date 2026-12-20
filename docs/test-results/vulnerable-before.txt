@@ -1,0 +1,18 @@
+  Determining projects to restore...
+/home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/SecureTicketApi.Tests.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/home/claude/SecureTicketApi/SecureTicketApi.slnx]
+/home/claude/SecureTicketApi/src/SecureTicketApi/SecureTicketApi.csproj : warning NU1903: Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg [/home/claude/SecureTicketApi/SecureTicketApi.slnx]
+  All projects are up-to-date for restore.
+
+The following sources were used:
+   https://api.nuget.org/v3/index.json
+
+Project `SecureTicketApi` has the following vulnerable packages
+   [net10.0]: 
+   Transitive Package                Resolved   Severity   Advisory URL                                     
+   > Microsoft.Bcl.Cryptography      10.0.2     High       https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+
+Project `SecureTicketApi.Tests` has the following vulnerable packages
+   [net10.0]: 
+   Transitive Package                Resolved   Severity   Advisory URL                                     
+   > Microsoft.Bcl.Cryptography      10.0.2     High       https://github.com/advisories/GHSA-jhxf-6qff-p2jg
+

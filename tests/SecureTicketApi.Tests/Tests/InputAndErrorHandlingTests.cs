@@ -192,6 +192,24 @@ public class ErrorHandlingAndLoggingTests(ApiFactory factory) : IClassFixture<Ap
         Assert.Contains("   at ", body);                      // stack trace
     }
 
+    [Theory(DisplayName = "MÜDAFİƏ: yanlış JSON və naməlum sahə cavabı daxili .NET tip adlarını və parser detallarını göstərmir")]
+    [InlineData("{bu json deyil")]
+    [InlineData("{\"email\":\"x@example.test\",\"password\":\"Str0ng-Password-123\",\"role\":\"Admin\"}")]
+    public async Task Secure_MalformedRequest_DoesNotLeakInternalDetails(string json)
+    {
+        var client = factory.CreateClient();
+
+        var response = await client.PostAsync("/api/auth/register", new StringContent(json, System.Text.Encoding.UTF8, "application/json"));
+        var body = await response.Content.ReadAsStringAsync();
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+        Assert.DoesNotContain("SecureTicketApi", body);        // daxili namespace / sinif adı
+        Assert.DoesNotContain("RegisterRequest", body);
+        Assert.DoesNotContain(".NET", body);
+        Assert.DoesNotContain("LineNumber", body);             // JSON parser-in daxili mesajı
+        Assert.DoesNotContain("BytePositionInLine", body);
+    }
+
     [Fact(DisplayName = "MÜDAFİƏ: eyni xəta zamanı istifadəçi yalnız ümumi mesaj və traceId görür")]
     public async Task Secure_Crash_HidesInternals()
     {

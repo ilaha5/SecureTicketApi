@@ -14,7 +14,7 @@ public class SqlInjectionTests(ApiFactory factory) : IClassFixture<ApiFactory>
 
     private static string Enc(string value) => Uri.EscapeDataString(value);
 
-    [Fact(DisplayName = "ZƏİFLİK: ' OR '1'='1 ilə axtarış bütün yerləri qaytarır (20 əvəzinə yalnız 1 gözlənilirdi)")]
+    [Fact(DisplayName = "ZƏİFLİK: ' OR '1'='1 ilə axtarış yalnız 1 yer əvəzinə bazadakı BÜTÜN tədbirlərin bütün yerlərini qaytarır")]
     public async Task Vulnerable_BooleanInjection_ReturnsAllSeats()
     {
         var (eventId, _) = await factory.CreateEventAsync(rows: 2, seatsPerRow: 10);
@@ -23,8 +23,12 @@ public class SqlInjectionTests(ApiFactory factory) : IClassFixture<ApiFactory>
         var normal = await user.Client.GetFromJsonAsync<string[]>($"/lab/vulnerable/events/{eventId}/seats/search?label=A1");
         var attack = await user.Client.GetFromJsonAsync<string[]>($"/lab/vulnerable/events/{eventId}/seats/search?label={Enc(BooleanPayload)}");
 
-        Assert.Single(normal!);
-        Assert.Equal(20, attack!.Length);
+        // Hücum "EventId" süzgəcini də keçir: SQL-də AND, OR-dan güclüdür, ona görə şərt "həmişə doğru" olur.
+        var totalSeatsInDatabase = await factory.WithDbAsync(db => db.Seats.CountAsync());
+
+        Assert.Single(normal!);                          // normal axtarış: yalnız 1 yer
+        Assert.True(attack!.Length > 20);                // bu tədbirin öz 20 yerindən də çox qayıtdı
+        Assert.Equal(totalSeatsInDatabase, attack.Length); // yəni bazadakı bütün tədbirlərin bütün yerləri sızdı
     }
 
     [Fact(DisplayName = "ZƏİFLİK: UNION hücumu ilə istifadəçilərin e-poçt ünvanları oğurlanır")]

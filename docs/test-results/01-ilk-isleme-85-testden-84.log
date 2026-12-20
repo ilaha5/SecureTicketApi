@@ -1,0 +1,712 @@
+  SecureTicketApi -> /home/claude/SecureTicketApi/src/SecureTicketApi/bin/Debug/net10.0/SecureTicketApi.dll
+  SecureTicketApi.Tests -> /home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll
+Test run for /home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.01] xUnit.net VSTest Adapter v3.1.5+1b188a7b0a (64-bit .NET 10.0.16)
+[xUnit.net 00:00:00.35]   Discovering: SecureTicketApi.Tests
+[xUnit.net 00:00:00.64]   Discovered:  SecureTicketApi.Tests
+[xUnit.net 00:00:00.76]   Starting:    SecureTicketApi.Tests
+[21:33:50 ERR] Failed executing DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:33:50 WRN] No XML encryptor configured. Key {23dbabdb-31db-4582-9bb0-4b23044f54fd} may be persisted to storage in unencrypted form.
+[21:33:50 INF] Application started. Press Ctrl+C to shut down.
+[21:33:50 INF] Hosting environment: Testing
+[21:33:50 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:33:52 INF] Reservation a301ef3a-55e9-4751-bd85-57295a642fd8 created: seat 4c25d8a1-7848-40dc-bcbe-a88e831dbf43, user 27ff81c5-2233-41b8-a3e8-18726c525175, expires 2026-12-20T17:43:47.0008012Z
+[21:33:52 INF] HTTP POST /api/reservations responded 201 in 475.6007 ms
+[21:33:52 INF] Reservation e8fb02b2-76f0-4971-a107-8b1a89a49b87 created: seat aa1e77ea-e63e-451b-8a8f-11d9e579183d, user 27ff81c5-2233-41b8-a3e8-18726c525175, expires 2026-12-20T17:43:47.0008012Z
+[21:33:52 INF] HTTP POST /api/reservations responded 201 in 31.6320 ms
+[21:33:52 INF] Reservation 3807949b-c956-4da4-a22e-ab8e4a21281b created: seat 0d2ba46c-043b-4a9f-9009-9c5c9ff20a10, user 27ff81c5-2233-41b8-a3e8-18726c525175, expires 2026-12-20T17:43:47.0008012Z
+[21:33:52 INF] HTTP POST /api/reservations responded 201 in 20.4169 ms
+[21:33:52 INF] HTTP GET /api/reservations responded 200 in 89.7200 ms
+  Passed Siyahı: öz rezervasiyalar səhifələnərək qaytarılır [4 s]
+[21:33:52 INF] Event 0831cde4-74d9-4517-aca3-b90ff0eb866a created by admin d5f2b832-adde-48f7-9fc8-6cd9ef740b1f with 24 seats
+[21:33:52 INF] HTTP POST /api/events responded 201 in 79.3837 ms
+[21:33:52 INF] HTTP GET /api/events/0831cde4-74d9-4517-aca3-b90ff0eb866a/seats responded 200 in 31.4715 ms
+[21:33:52 INF] Reservation a081bcc5-dcea-4a3f-936f-3445a0500950 created: seat 37563345-d909-4aa7-a205-612f4cf6dddb, user e5e87601-d486-45e5-ac2b-1a95b75946a1, expires 2026-12-20T17:43:47.0008012Z
+[21:33:52 INF] HTTP POST /api/reservations responded 201 in 8.6930 ms
+[21:33:52 INF] HTTP GET /api/events/0831cde4-74d9-4517-aca3-b90ff0eb866a/seats responded 200 in 3.4487 ms
+[21:33:52 INF] Reservation a081bcc5-dcea-4a3f-936f-3445a0500950 confirmed by user e5e87601-d486-45e5-ac2b-1a95b75946a1
+[21:33:52 INF] HTTP POST /api/reservations/a081bcc5-dcea-4a3f-936f-3445a0500950/confirm responded 200 in 38.4700 ms
+[21:33:52 INF] Reservation a081bcc5-dcea-4a3f-936f-3445a0500950 cancelled by user e5e87601-d486-45e5-ac2b-1a95b75946a1
+[21:33:52 INF] HTTP POST /api/reservations/a081bcc5-dcea-4a3f-936f-3445a0500950/cancel responded 200 in 30.3415 ms
+[21:33:52 INF] HTTP GET /api/events/0831cde4-74d9-4517-aca3-b90ff0eb866a/seats responded 200 in 4.0362 ms
+[21:33:52 INF] Application is shutting down...
+[21:33:52 ERR] Failed executing DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:33:52 INF] Application started. Press Ctrl+C to shut down.
+[21:33:52 INF] Hosting environment: Testing
+[21:33:52 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:33:52 INF] HTTP GET /api/reservations responded 401 in 8.6159 ms
+  Passed Tam axın: tədbir yarat -> boş yerlər -> rezerv et -> təsdiqlə -> ləğv et [235 ms]
+[21:33:53 INF] HTTP GET /api/reservations responded 401 in 9.6394 ms
+[21:33:53 INF] HTTP GET /api/reservations responded 401 in 3.2358 ms
+  Passed Başqa açarla imzalanmış token -> 401 [254 ms]
+[21:33:53 WRN] Failed login attempt for u***@***
+[21:33:53 INF] HTTP POST /api/auth/login responded 401 in 111.9742 ms
+[21:33:54 WRN] Failed login attempt for n***@***
+[21:33:54 INF] HTTP POST /api/auth/login responded 401 in 241.9202 ms
+[21:33:54 INF] HTTP GET /api/reservations responded 401 in 0.1819 ms
+[21:33:54 INF] HTTP GET /api/reservations responded 401 in 0.9397 ms
+[21:33:54 INF] User registered: 22ea11ca-a804-438e-87fe-6f622226a0b4
+[21:33:54 INF] HTTP POST /api/auth/register responded 201 in 155.3887 ms
+[21:33:54 INF] HTTP POST /api/auth/register responded 409 in 3.6239 ms
+[21:33:54 INF] HTTP POST /api/events responded 403 in 1.7550 ms
+[21:33:54 INF] Event 8e329620-f724-49b6-98ec-26bf3f6dff65 created by admin 483f34ee-44ce-48cc-beee-5c42ea99ad1b with 30 seats
+[21:33:54 INF] HTTP POST /api/events responded 201 in 41.6225 ms
+[21:33:54 INF] User registered: c41662ca-709a-42c0-8a5d-ea1721c3a214
+[21:33:54 INF] HTTP POST /api/auth/register responded 201 in 85.6504 ms
+[21:33:54 INF] HTTP GET /api/reservations responded 401 in 0.5024 ms
+[21:33:54 INF] User registered: 98a7688b-b899-4553-be92-ed9128ca1900
+[21:33:54 INF] HTTP POST /api/auth/register responded 201 in 85.3516 ms
+[21:33:54 INF] User logged in: 98a7688b-b899-4553-be92-ed9128ca1900
+[21:33:54 INF] HTTP POST /api/auth/login responded 200 in 85.6433 ms
+[21:33:54 INF] HTTP GET /api/reservations responded 200 in 16.6583 ms
+  Passed Yanlış audience və ya issuer olan token -> 401 [927 ms]
+  Passed MÜDAFİƏ (user enumeration): mövcud olmayan e-poçt və səhv parol EYNİ cavabı verir [380 ms]
+  Passed Token olmadan qorunan endpointə müraciət -> 401 [10 ms]
+  Passed Etibarsız (zibil) token -> 401 [27 ms]
+  Passed Eyni e-poçtla ikinci qeydiyyat -> 409 [171 ms]
+  Passed Adi istifadəçi tədbir yarada bilmir (403), administrator yarada bilir (201) [57 ms]
+  Passed Parol bazada açıq mətnlə deyil, heş şəklində saxlanılır [109 ms]
+  Passed Tokenin məzmunu (role=Admin) dəyişdirilib, imza saxlanılıb -> 401 [21 ms]
+  Passed Qeydiyyat -> giriş -> token ilə qorunan endpoint: tam axın işləyir [205 ms]
+[21:33:54 INF] HTTP GET /api/reservations responded 200 in 3.7584 ms
+[21:33:54 INF] HTTP GET /api/reservations responded 401 in 0.6369 ms
+[21:33:54 INF] HTTP POST /api/events responded 400 in 8.3543 ms
+[21:33:54 INF] HTTP GET /api/reservations responded 401 in 0.4306 ms
+[21:33:54 INF] Application is shutting down...
+[21:33:55 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:33:55 INF] Application started. Press Ctrl+C to shut down.
+[21:33:55 INF] Hosting environment: Testing
+[21:33:55 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:33:55 WRN] Failed login attempt for u***@***
+[21:33:55 INF] HTTP POST /api/auth/login responded 401 in 93.4326 ms
+[21:33:55 WRN] Failed login attempt for u***@***
+[21:33:55 INF] HTTP POST /api/auth/login responded 401 in 87.5224 ms
+[21:33:55 WRN] Failed login attempt for u***@***
+[21:33:55 INF] HTTP POST /api/auth/login responded 401 in 198.1070 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.AuthController.Login (SecureTicketApi) by ip:unknown
+[21:33:55 INF] HTTP POST /api/auth/login responded 429 in 8.4597 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.AuthController.Login (SecureTicketApi) by ip:unknown
+[21:33:55 INF] HTTP POST /api/auth/login responded 429 in 0.3908 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.AuthController.Login (SecureTicketApi) by ip:unknown
+[21:33:55 INF] HTTP POST /api/auth/login responded 429 in 0.2242 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.AuthController.Login (SecureTicketApi) by ip:unknown
+[21:33:55 INF] HTTP POST /api/auth/login responded 429 in 0.5703 ms
+[21:33:55 INF] Reservation 8c01bb95-4478-4520-bc29-20cf601e4b10 created: seat 323e0908-5802-4112-be3e-0ce3b4b93064, user c973e299-6e9b-4e90-aead-097969e05a8f, expires 2026-12-20T17:43:54.9572757Z
+[21:33:55 INF] HTTP POST /api/reservations responded 201 in 20.0837 ms
+[21:33:55 INF] Reservation 0938176c-f2b9-42cc-b519-61957cd34328 created: seat 9be11d9f-33f1-4f17-96ee-686cd6f84515, user c973e299-6e9b-4e90-aead-097969e05a8f, expires 2026-12-20T17:43:54.9572757Z
+[21:33:55 INF] HTTP POST /api/reservations responded 201 in 7.5304 ms
+[21:33:55 INF] Reservation bbb571c7-0ee9-4c82-aec1-9d7a3c2ea967 created: seat 732faa69-9f74-4726-a920-68a1f2160701, user c973e299-6e9b-4e90-aead-097969e05a8f, expires 2026-12-20T17:43:54.9572757Z
+[21:33:55 INF] HTTP POST /api/reservations responded 201 in 8.9253 ms
+[21:33:55 INF] Reservation 9e38c5e9-1700-4470-af6c-9ef29e5dd315 created: seat 57c6eb1c-86a8-441f-817e-5d3202596ec3, user c973e299-6e9b-4e90-aead-097969e05a8f, expires 2026-12-20T17:43:54.9572757Z
+[21:33:55 INF] HTTP POST /api/reservations responded 201 in 6.6482 ms
+[21:33:55 WRN] Hold limit reached for user c973e299-6e9b-4e90-aead-097969e05a8f (limit 4)
+[21:33:55 INF] HTTP POST /api/reservations responded 409 in 6.9403 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:c973e299-6e9b-4e90-aead-097969e05a8f
+[21:33:55 INF] HTTP POST /api/reservations responded 429 in 0.4594 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:c973e299-6e9b-4e90-aead-097969e05a8f
+[21:33:55 INF] HTTP POST /api/reservations responded 429 in 0.2926 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:c973e299-6e9b-4e90-aead-097969e05a8f
+[21:33:55 INF] HTTP POST /api/reservations responded 429 in 0.2330 ms
+[21:33:55 INF] Reservation 47bc2631-ac5e-4e77-9059-06fd6b218a62 created: seat 1772c6a7-950e-4541-8bcd-ee33702b7e3c, user 3ca8946d-df6c-47dd-9a1f-96b91e6a53cd, expires 2026-12-20T17:43:54.9572757Z
+[21:33:55 INF] HTTP POST /api/reservations responded 201 in 9.4644 ms
+[21:33:55 INF] Reservation 72e89d24-2e94-4630-bd55-4fd4eae91608 created: seat 5908c5f2-723a-493a-9fd8-7ab680834e89, user 4e59ae6b-f102-423c-a913-1ab0144b233c, expires 2026-12-20T17:43:54.9572757Z
+[21:33:55 INF] HTTP POST /api/reservations responded 201 in 30.7640 ms
+[21:33:55 INF] Reservation a7fcf0dd-8515-4b50-9da7-483db6997bd9 created: seat f97edfce-58bc-4c37-b949-8157c0eb38f0, user 4e59ae6b-f102-423c-a913-1ab0144b233c, expires 2026-12-20T17:43:54.9572757Z
+[21:33:55 INF] HTTP POST /api/reservations responded 201 in 28.7392 ms
+[21:33:55 INF] Reservation 121381b7-77fb-4793-8941-6db2ad3b51b5 created: seat a8deb3b3-c0d9-4eca-a95d-530a76bdb078, user 4e59ae6b-f102-423c-a913-1ab0144b233c, expires 2026-12-20T17:43:54.9572757Z
+[21:33:55 INF] HTTP POST /api/reservations responded 201 in 23.2146 ms
+[21:33:55 INF] Reservation 7cb247da-7fcd-4451-a3c1-5ba3318effed created: seat 71efeb9e-7474-4ba6-9399-59ac6e0a1986, user 4e59ae6b-f102-423c-a913-1ab0144b233c, expires 2026-12-20T17:43:54.9572757Z
+[21:33:55 INF] HTTP POST /api/reservations responded 201 in 22.2594 ms
+[21:33:55 WRN] Hold limit reached for user 4e59ae6b-f102-423c-a913-1ab0144b233c (limit 4)
+[21:33:55 INF] HTTP POST /api/reservations responded 409 in 14.0311 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:4e59ae6b-f102-423c-a913-1ab0144b233c
+[21:33:55 INF] HTTP POST /api/reservations responded 429 in 0.7283 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:4e59ae6b-f102-423c-a913-1ab0144b233c
+[21:33:55 INF] HTTP POST /api/reservations responded 429 in 0.4262 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:4e59ae6b-f102-423c-a913-1ab0144b233c
+[21:33:55 INF] HTTP POST /api/reservations responded 429 in 0.2557 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:4e59ae6b-f102-423c-a913-1ab0144b233c
+[21:33:55 INF] HTTP POST /api/reservations responded 429 in 0.2176 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:4e59ae6b-f102-423c-a913-1ab0144b233c
+[21:33:55 INF] HTTP POST /api/reservations responded 429 in 0.2511 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:4e59ae6b-f102-423c-a913-1ab0144b233c
+[21:33:55 INF] HTTP POST /api/reservations responded 429 in 0.2034 ms
+[21:33:55 WRN] Rate limit exceeded: SecureTicketApi.Controllers.ReservationsController.Reserve (SecureTicketApi) by user:4e59ae6b-f102-423c-a913-1ab0144b233c
+[21:33:55 INF] HTTP POST /api/reservations responded 429 in 0.2930 ms
+[21:33:56 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 243.8359 ms
+[21:33:56 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 208.9628 ms
+  Passed Etibarlı token ilə sorğu -> 200 [18 ms]
+  Passed Müddəti bitmiş token -> 401 [15 ms]
+  Passed Tədbir yaradılarkən həddindən çox yer (>500) rədd edilir (resurs tükənməsi) [18 ms]
+  Passed İmzasız token (alg=none) ilə Admin rolu iddiası -> 401 [4 ms]
+  Passed MÜDAFİƏ (brute force): eyni IP-dən 6 səhv giriş cəhdindən 3-ü keçir, qalanı 429 alır [593 ms]
+  Passed MÜDAFİƏ: limit istifadəçi başınadır - başqa istifadəçi təsirlənmir [101 ms]
+  Passed MÜDAFİƏ: eyni istifadəçinin 12 rezervasiya sorğusundan yalnız 5-i limitdən keçir, qalanı 429 alır [168 ms]
+[21:33:56 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 207.8981 ms
+[21:33:56 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 211.7068 ms
+[21:33:56 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 211.4169 ms
+[21:33:57 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 213.0762 ms
+[21:33:57 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 207.6498 ms
+[21:33:57 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 210.3072 ms
+[21:33:57 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 210.1853 ms
+[21:33:58 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 208.2387 ms
+[21:33:58 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 207.3172 ms
+[21:33:58 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 203.6423 ms
+[21:33:58 INF] Application is shutting down...
+  Passed ZƏİFLİK: limitsiz endpointə 12 sorğu göndərilir -> hamısı qəbul edilir, 12 yer tutulur [2 s]
+[21:33:58 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:33:58 INF] Application started. Press Ctrl+C to shut down.
+[21:33:58 INF] Hosting environment: Testing
+[21:33:58 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:33:58 INF] Reservation 6a5c7929-3de1-4856-a6e6-a87b60b08eee created: seat e2f6e4f3-4cf4-4064-9d83-9b179e54ee99, user 8a1f5d99-5fd1-486b-84d4-9a85ce0c4489, expires 2026-12-20T17:43:58.4714480Z
+[21:33:58 INF] HTTP POST /api/reservations responded 201 in 21.6503 ms
+[21:33:58 INF] Reservation 6a5c7929-3de1-4856-a6e6-a87b60b08eee confirmed by user 8a1f5d99-5fd1-486b-84d4-9a85ce0c4489
+[21:33:58 INF] HTTP POST /api/reservations/6a5c7929-3de1-4856-a6e6-a87b60b08eee/confirm responded 200 in 11.5325 ms
+[21:33:58 INF] Seat e2f6e4f3-4cf4-4064-9d83-9b179e54ee99 is not available for user 2dbc644f-4a29-4940-b486-554d9350b685
+[21:33:58 INF] HTTP POST /api/reservations responded 409 in 11.3559 ms
+[21:33:58 ERR] Failed executing DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+UPDATE "Seats" SET "Status" = 'Held' WHERE "Id" = @p0
+[21:33:58 INF] Reservation aa1bf1f2-a565-4660-9c7e-57344a54142f created: seat 91dfafd8-67e3-45d5-94bb-2d4624895afa, user 1131a19a-3f5c-4dd8-b4ec-6dcdc53fd1cc, expires 2026-12-21T17:43:58.4714480Z
+[21:33:58 INF] HTTP POST /api/reservations responded 201 in 8.9249 ms
+[21:33:58 WRN] Confirm rejected for reservation aa1bf1f2-a565-4660-9c7e-57344a54142f, user 1131a19a-3f5c-4dd8-b4ec-6dcdc53fd1cc: Expired
+[21:33:58 INF] HTTP POST /api/reservations/aa1bf1f2-a565-4660-9c7e-57344a54142f/confirm responded 409 in 13.3464 ms
+[21:33:58 INF] HTTP GET /api/reservations/aa1bf1f2-a565-4660-9c7e-57344a54142f responded 200 in 9.1187 ms
+[21:33:58 INF] Reservation ea3f354f-2e3d-4ebb-b4c9-c248461fac34 created: seat f3d301f0-f32d-4272-ad2d-9231509d0a7a, user b4669a95-b05e-430d-9a46-9ccc60c7060d, expires 2026-12-21T17:54:58.4714480Z
+[21:33:58 INF] HTTP POST /api/reservations responded 201 in 7.9966 ms
+[21:33:58 INF] Cleanup: 2 seats released, 2 reservations expired
+[21:33:58 INF] Reservation fa13cddc-3187-4551-ac8a-69ece0efd5d1 created: seat 4ebaa29a-61ba-4c0f-b8a6-041325473990, user c13ae839-0b7e-4f46-a4e1-4a2e95dfb4fa, expires 2026-12-21T18:05:58.4714480Z
+[21:33:58 INF] HTTP POST /api/reservations responded 201 in 8.9212 ms
+[21:33:58 INF] Reservation fa13cddc-3187-4551-ac8a-69ece0efd5d1 cancelled by user c13ae839-0b7e-4f46-a4e1-4a2e95dfb4fa
+[21:33:58 INF] HTTP POST /api/reservations/fa13cddc-3187-4551-ac8a-69ece0efd5d1/cancel responded 200 in 11.5718 ms
+[21:33:58 WRN] Confirm rejected for reservation fa13cddc-3187-4551-ac8a-69ece0efd5d1, user c13ae839-0b7e-4f46-a4e1-4a2e95dfb4fa: InvalidState
+[21:33:58 INF] HTTP POST /api/reservations/fa13cddc-3187-4551-ac8a-69ece0efd5d1/confirm responded 409 in 4.0753 ms
+[21:33:58 INF] Reservation ba816b04-7bc5-48e8-9ad0-26543d434e84 created: seat 42375bcb-13a4-4f8c-abe0-6ada3390de84, user 9bf5f429-9d21-4830-8015-4b9556930f1f, expires 2026-12-21T18:05:58.4714480Z
+[21:33:58 INF] HTTP POST /api/reservations responded 201 in 7.0387 ms
+[21:33:58 INF] Seat 42375bcb-13a4-4f8c-abe0-6ada3390de84 is not available for user 5e7107ff-6b03-4214-8bdc-a2349ceecede
+[21:33:58 INF] HTTP POST /api/reservations responded 409 in 4.6304 ms
+[21:33:58 INF] Reservation 1106c4cb-2bda-461a-bdf1-40e05549d7ee created: seat 42375bcb-13a4-4f8c-abe0-6ada3390de84, user 5e7107ff-6b03-4214-8bdc-a2349ceecede, expires 2026-12-21T18:16:58.4714480Z
+[21:33:58 INF] HTTP POST /api/reservations responded 201 in 7.0972 ms
+[21:33:58 WRN] Confirm rejected for reservation ba816b04-7bc5-48e8-9ad0-26543d434e84, user 9bf5f429-9d21-4830-8015-4b9556930f1f: Expired
+[21:33:58 INF] HTTP POST /api/reservations/ba816b04-7bc5-48e8-9ad0-26543d434e84/confirm responded 409 in 3.9704 ms
+[21:33:58 INF] Reservation 1106c4cb-2bda-461a-bdf1-40e05549d7ee confirmed by user 5e7107ff-6b03-4214-8bdc-a2349ceecede
+[21:33:58 INF] HTTP POST /api/reservations/1106c4cb-2bda-461a-bdf1-40e05549d7ee/confirm responded 200 in 5.3778 ms
+[21:33:58 INF] Reservation 721fddfa-7155-436f-b10e-8f35f379603e created: seat a068f099-a7b4-43cf-996c-dac660512768, user e7d2b2d1-5d3f-4953-9198-8cedfcba3192, expires 2026-12-21T18:16:58.4714480Z
+[21:33:58 INF] HTTP POST /api/reservations responded 201 in 7.7740 ms
+[21:33:58 INF] Reservation 721fddfa-7155-436f-b10e-8f35f379603e confirmed by user e7d2b2d1-5d3f-4953-9198-8cedfcba3192
+[21:33:58 INF] HTTP POST /api/reservations/721fddfa-7155-436f-b10e-8f35f379603e/confirm responded 200 in 5.1497 ms
+[21:33:58 WRN] Confirm rejected for reservation 721fddfa-7155-436f-b10e-8f35f379603e, user e7d2b2d1-5d3f-4953-9198-8cedfcba3192: InvalidState
+[21:33:58 INF] HTTP POST /api/reservations/721fddfa-7155-436f-b10e-8f35f379603e/confirm responded 409 in 3.7183 ms
+[21:33:58 INF] Reservation 721fddfa-7155-436f-b10e-8f35f379603e cancelled by user e7d2b2d1-5d3f-4953-9198-8cedfcba3192
+[21:33:58 INF] HTTP POST /api/reservations/721fddfa-7155-436f-b10e-8f35f379603e/cancel responded 200 in 5.0859 ms
+[21:33:58 WRN] Cancel rejected for reservation 721fddfa-7155-436f-b10e-8f35f379603e, user e7d2b2d1-5d3f-4953-9198-8cedfcba3192: InvalidState
+[21:33:58 INF] HTTP POST /api/reservations/721fddfa-7155-436f-b10e-8f35f379603e/cancel responded 409 in 4.0235 ms
+[21:33:58 INF] Reservation 346292eb-9133-4c7e-87d6-044d19ed2bdc created: seat eeff62eb-df1e-4d6c-beb5-289f91924943, user e6260491-98fd-4368-a410-15428c56cc83, expires 2026-12-21T18:16:58.4714480Z
+[21:33:58 INF] HTTP POST /api/reservations responded 201 in 7.2518 ms
+[21:33:59 INF] Reservation 346292eb-9133-4c7e-87d6-044d19ed2bdc confirmed by user e6260491-98fd-4368-a410-15428c56cc83
+[21:33:59 INF] HTTP POST /api/reservations/346292eb-9133-4c7e-87d6-044d19ed2bdc/confirm responded 200 in 4.6823 ms
+[21:33:59 INF] Reservation fe09588a-eab6-447f-a92f-808fdd2caaa5 created: seat b67419fc-809f-4a8f-9ce5-5161877bbb59, user 70da2b6c-8caa-4a13-947e-9e66c3286eb1, expires 2026-12-21T18:25:58.4714480Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 7.3494 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations/fe09588a-eab6-447f-a92f-808fdd2caaa5/confirm responded 200 in 32.4119 ms
+  Passed MÜDAFİƏ: təsdiqlənmiş (satılmış) yer başqası tərəfindən rezerv edilə bilmir [199 ms]
+  Passed VERİLƏNLƏR BAZASI: yerin uyğunsuz vəziyyəti CHECK məhdudiyyəti ilə rədd edilir [31 ms]
+  Passed MÜDAFİƏ: müddəti bitmiş rezervasiya təsdiqlənmir (server saatına görə) [48 ms]
+  Passed MÜDAFİƏ: arxa plan təmizləyicisi müddəti bitmiş tutmaları azad edir [77 ms]
+  Passed MÜDAFİƏ: ləğv edilmiş rezervasiya təsdiqlənmir (409) [42 ms]
+  Passed MÜDAFİƏ: müddət bitəndən sonra yer başqasına açılır, köhnə sahib artıq təsdiqləyə bilmir [45 ms]
+  Passed MÜDAFİƏ: eyni rezervasiya iki dəfə təsdiqlənmir və iki dəfə ləğv edilmir [40 ms]
+  Passed MÜDAFİƏ: müddət bitməmişdən əvvəl təsdiq uğurlu olur [29 ms]
+  Passed ZƏİFLİK: müddəti bitmiş rezervasiya təsdiqlənir (müddət yoxlanılmır) [53 ms]
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 2.4358 ms
+[21:33:59 INF] Reservation 8b3374eb-2997-48b3-8c24-9160c40229ce created: seat ab109da3-9ed2-4de1-971c-e7bff6aec428, user 9fd7bea1-16fb-4c30-b77e-2fd3bf28656f, expires 2026-12-21T18:36:58.4714480Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 7.9807 ms
+[21:33:59 INF] Reservation 8b3374eb-2997-48b3-8c24-9160c40229ce confirmed by user 9fd7bea1-16fb-4c30-b77e-2fd3bf28656f
+[21:33:59 INF] HTTP POST /api/reservations/8b3374eb-2997-48b3-8c24-9160c40229ce/confirm responded 200 in 4.9597 ms
+[21:33:59 INF] Reservation 8b3374eb-2997-48b3-8c24-9160c40229ce cancelled by user 9fd7bea1-16fb-4c30-b77e-2fd3bf28656f
+[21:33:59 INF] HTTP POST /api/reservations/8b3374eb-2997-48b3-8c24-9160c40229ce/cancel responded 200 in 5.2035 ms
+[21:33:59 INF] Reservation e764781c-9e84-433e-87b0-03f96a6af025 created: seat ab109da3-9ed2-4de1-971c-e7bff6aec428, user 0f89f15d-5b3f-4a51-ac05-22982b7f9bee, expires 2026-12-21T18:36:58.4714480Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 5.8603 ms
+[21:33:59 INF] Reservation dba7bdb9-4e7d-4478-a3f6-013cfb2c590d created: seat c8bb72d6-d609-44f8-83ff-1c097bee830b, user 72490392-750b-44c0-bd4c-3dac818e10e1, expires 2026-12-21T18:36:58.4714480Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 6.4665 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations/dba7bdb9-4e7d-4478-a3f6-013cfb2c590d/cancel responded 200 in 6.0889 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations/dba7bdb9-4e7d-4478-a3f6-013cfb2c590d/confirm responded 200 in 4.7686 ms
+[21:33:59 INF] Application is shutting down...
+[21:33:59 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:33:59 INF] Application started. Press Ctrl+C to shut down.
+[21:33:59 INF] Hosting environment: Testing
+[21:33:59 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:33:59 INF] Reservation bfc3723a-ab25-4f77-a3b0-bb43936aac76 created: seat 5dc9fc01-9b31-4b35-acc3-5364cea053b9, user ae7286a6-6be1-4201-9a83-786f5d8bc371, expires 2026-12-20T17:43:59.2137305Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 67.3655 ms
+[21:33:59 INF] Reservation fe43c168-dc82-4264-b675-f7529b458c69 created: seat ed748772-1ef1-41df-809b-8751003ff0c0, user ae7286a6-6be1-4201-9a83-786f5d8bc371, expires 2026-12-20T17:43:59.2137305Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 64.9798 ms
+[21:33:59 INF] Reservation 5d26655a-a103-4bb6-a00d-636214971b00 created: seat b9d213b6-b4b5-4b69-8d3e-7ce87b2673c4, user ae7286a6-6be1-4201-9a83-786f5d8bc371, expires 2026-12-20T17:43:59.2137305Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 66.7143 ms
+[21:33:59 INF] Reservation 6d4cae27-c3da-4718-a1e7-9680328f1ba9 created: seat 57c22f98-73ef-424a-a091-870811299dc3, user ae7286a6-6be1-4201-9a83-786f5d8bc371, expires 2026-12-20T17:43:59.2137305Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 82.8697 ms
+[21:33:59 WRN] Hold limit reached for user ae7286a6-6be1-4201-9a83-786f5d8bc371 (limit 4)
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 72.1125 ms
+[21:33:59 WRN] Hold limit reached for user ae7286a6-6be1-4201-9a83-786f5d8bc371 (limit 4)
+[21:33:59 WRN] Hold limit reached for user ae7286a6-6be1-4201-9a83-786f5d8bc371 (limit 4)
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 62.0119 ms
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 77.5723 ms
+[21:33:59 WRN] Hold limit reached for user ae7286a6-6be1-4201-9a83-786f5d8bc371 (limit 4)
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 88.9251 ms
+[21:33:59 WRN] Hold limit reached for user ae7286a6-6be1-4201-9a83-786f5d8bc371 (limit 4)
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 78.5541 ms
+[21:33:59 WRN] Hold limit reached for user ae7286a6-6be1-4201-9a83-786f5d8bc371 (limit 4)
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 74.3718 ms
+[21:33:59 INF] Reservation 954b0530-c063-430b-bdd5-3df4909d6692 created: seat a0048cf5-218f-485d-81fe-32f531582d2a, user 751243e4-e97c-4871-b8d6-31a010d933bc, expires 2026-12-20T17:43:59.2137305Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 8.1207 ms
+[21:33:59 INF] Reservation 8068f693-90eb-45d6-8e23-6b4a75bc88d7 created: seat f7a9b73a-57c9-48d4-9e1c-5c8bb0e9a89d, user 751243e4-e97c-4871-b8d6-31a010d933bc, expires 2026-12-20T17:43:59.2137305Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 7.3069 ms
+[21:33:59 INF] Reservation 6715703b-779a-4111-b588-59250599cffc created: seat d5c79cf6-bed3-466e-8877-dfff0931d973, user 751243e4-e97c-4871-b8d6-31a010d933bc, expires 2026-12-20T17:43:59.2137305Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 7.1715 ms
+[21:33:59 INF] Reservation f7e9b637-9a75-47e3-891a-913e3e14a48f created: seat f3b6623d-7a64-44c4-b38e-ad6668eb885c, user 751243e4-e97c-4871-b8d6-31a010d933bc, expires 2026-12-20T17:43:59.2137305Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 6.9166 ms
+[21:33:59 WRN] Hold limit reached for user 751243e4-e97c-4871-b8d6-31a010d933bc (limit 4)
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 3.3933 ms
+[21:33:59 INF] Reservation 954b0530-c063-430b-bdd5-3df4909d6692 cancelled by user 751243e4-e97c-4871-b8d6-31a010d933bc
+[21:33:59 INF] HTTP POST /api/reservations/954b0530-c063-430b-bdd5-3df4909d6692/cancel responded 200 in 11.7908 ms
+[21:33:59 INF] Reservation 9696eb3d-c28f-4202-b575-575bf89d6c3a created: seat 19e974bc-9a07-40b3-bb51-cc2bdfa01098, user 751243e4-e97c-4871-b8d6-31a010d933bc, expires 2026-12-20T17:43:59.2137305Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 7.3024 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 224.2825 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 218.6761 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 224.6622 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 222.0797 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 233.1259 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 229.8840 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 228.7566 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 225.3740 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 224.3685 ms
+[21:33:59 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 223.1176 ms
+[21:33:59 INF] Reservation a40bfdc9-95f5-4324-b67a-a7610f59b402 created: seat 092a435c-861c-4f60-a0a2-c6e49cf9985d, user d465d16f-10cb-476e-8b68-50abf4d34444, expires 2026-12-20T17:43:59.2137305Z
+[21:33:59 INF] HTTP POST /api/reservations responded 201 in 50.2258 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user 91d34e1f-9acc-45a4-8c94-c7d0714a1641
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 55.0604 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user d83adf6d-f00e-47e0-8639-db08cc65fc08
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 56.6800 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user b43e2503-fa93-4f7b-aa52-769fa8975dd2
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 56.3116 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user 5055e48f-236a-4227-87b2-dea9f8b01fbb
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user 476e51fe-bbe8-40c7-8639-f6dbe15467b4
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 68.5052 ms
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 74.4956 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user d2c4f6c8-3e37-40e3-b862-633ae1be769d
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 68.2078 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user 032787d9-7b6a-4fc5-9150-e1d42535b519
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 69.3950 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user 3fc3d5b2-bf07-46db-8826-bd55252a3870
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 69.4804 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user de6e95ec-a30d-4168-91d6-d2263506b3c7
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 76.3353 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user adae8c37-0415-4cab-95fc-7ebe5b7f5177
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 72.3512 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user bc4afbbc-81c3-46f6-89c9-af1e771c4481
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user fe10be1d-ac08-4929-8ce8-f69003431cd3
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 64.3478 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user b20d4e21-3496-4e8f-8777-b8eeae964413
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 78.1330 ms
+[21:33:59 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user 99523681-b28d-4314-b142-f91312655f9d
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 78.0411 ms
+[21:33:59 INF] HTTP POST /api/reservations responded 409 in 78.4690 ms
+[21:34:00 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user 30993e78-d281-4c7b-82f2-172db107beb5
+[21:34:00 INF] HTTP POST /api/reservations responded 409 in 167.0644 ms
+[21:34:00 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user b9f65e68-526f-497e-900c-84403c3ae2e3
+[21:34:00 INF] HTTP POST /api/reservations responded 409 in 170.6032 ms
+[21:34:00 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user 7e7f6d97-3e0f-4dc3-8c68-171937651636
+[21:34:00 INF] HTTP POST /api/reservations responded 409 in 172.7474 ms
+[21:34:00 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user 12090704-84e8-4c75-966d-d2d7bc76a8f4
+[21:34:00 INF] HTTP POST /api/reservations responded 409 in 167.8489 ms
+[21:34:00 INF] Seat 092a435c-861c-4f60-a0a2-c6e49cf9985d is not available for user 4f5be3b1-8a5d-4895-943a-e725ab81880d
+[21:34:00 INF] HTTP POST /api/reservations responded 409 in 188.2109 ms
+[21:34:00 INF] Reservation 3c91590b-f1e1-4c92-b894-c8c2121cd828 created: seat 0e762bc3-f22c-4bfe-9f04-2b9e8db6ced2, user 16a0762b-b9b4-4bff-809f-0a4543a7e10a, expires 2026-12-20T17:43:59.2137305Z
+[21:34:00 INF] HTTP POST /api/reservations responded 201 in 9.7533 ms
+[21:34:00 INF] Seat 0e762bc3-f22c-4bfe-9f04-2b9e8db6ced2 is not available for user 6a06b9d8-9be2-4afe-afbb-ac17b94d4212
+[21:34:00 INF] HTTP POST /api/reservations responded 409 in 7.7899 ms
+[21:34:00 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 205.8892 ms
+[21:34:00 INF] HTTP POST /lab/vulnerable/reservations responded 201 in 205.2639 ms
+[21:34:00 INF] Application is shutting down...
+  Passed MÜDAFİƏ: tədbir başlayıbsa rezervasiya edilmir [20 ms]
+  Passed MÜDAFİƏ: təsdiqlənmiş rezervasiya ləğv edilə bilər və yer yenidən boşalır [45 ms]
+  Passed ZƏİFLİK: ləğv edilmiş rezervasiya yenidən təsdiqlənir (status keçidi yoxlanılmır) [40 ms]
+  Passed MÜDAFİƏ: bir istifadəçi 10 paralel sorğu göndərsə də yalnız 4 yer tuta bilir [245 ms]
+  Passed MÜDAFİƏ: limitə çatan istifadəçi rezervasiyanı ləğv edəndən sonra yenidən yer tuta bilir [70 ms]
+  Passed ZƏİFLİK: bir istifadəçi 10 paralel sorğu ilə 10 yer tutur (limit yoxdur) [264 ms]
+  Passed MÜDAFİƏ: 20 istifadəçi eyni yeri eyni anda tutmağa çalışır -> düz 1 qalib [248 ms]
+  Passed MÜDAFİƏ: iki istifadəçi A12-ni eyni anda rezerv edir -> yalnız biri uğurlu olur [31 ms]
+  Passed ZƏİFLİK: iki istifadəçi A12-ni eyni anda rezerv edir -> hər ikisi uğurlu olur (ikiqat satış) [225 ms]
+[21:34:00 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:34:00 ERR] Hosting failed to start
+Microsoft.Extensions.Options.OptionsValidationException: Jwt:Key is missing or shorter than 32 bytes. Set it with user-secrets or an environment variable.
+   at Microsoft.Extensions.Options.OptionsFactory`1.Create(String name)
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at Microsoft.Extensions.Options.OptionsCache`1.GetOrAdd[TArg](String name, Func`3 createOptions, TArg factoryArgument)
+   at Microsoft.Extensions.DependencyInjection.OptionsBuilderExtensions.<>c__DisplayClass0_1`1.<ValidateOnStart>b__1()
+   at Microsoft.Extensions.Options.StartupValidator.Validate()
+--- End of stack trace from previous location ---
+   at Microsoft.Extensions.Options.StartupValidator.Validate()
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+[21:34:00 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:34:00 ERR] Hosting failed to start
+Microsoft.Extensions.Options.OptionsValidationException: Jwt:Key is missing or shorter than 32 bytes. Set it with user-secrets or an environment variable.
+   at Microsoft.Extensions.Options.OptionsFactory`1.Create(String name)
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at Microsoft.Extensions.Options.OptionsCache`1.GetOrAdd[TArg](String name, Func`3 createOptions, TArg factoryArgument)
+   at Microsoft.Extensions.DependencyInjection.OptionsBuilderExtensions.<>c__DisplayClass0_1`1.<ValidateOnStart>b__1()
+   at Microsoft.Extensions.Options.StartupValidator.Validate()
+--- End of stack trace from previous location ---
+   at Microsoft.Extensions.Options.StartupValidator.Validate()
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+[21:34:00 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:34:00 INF] Application started. Press Ctrl+C to shut down.
+[21:34:00 INF] Hosting environment: Testing
+[21:34:00 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:34:00 INF] HTTP GET /lab/vulnerable/crash responded 404 in 0.7862 ms
+[21:34:00 INF] Application is shutting down...
+[21:34:00 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:34:00 INF] Application started. Press Ctrl+C to shut down.
+[21:34:00 INF] Hosting environment: Testing
+[21:34:00 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:34:01 INF] Reservation 7cf388a9-e2cd-4fbc-a887-81c7ef7a3718 created: seat dc6f3adc-9744-4692-b622-edd8a596ea74, user f4376d12-1fe0-45fd-bcd5-1362ee985be6, expires 2026-12-20T17:44:00.8722461Z
+[21:34:01 INF] HTTP POST /api/reservations responded 201 in 16.6783 ms
+[21:34:01 WRN] Confirm denied: reservation 7cf388a9-e2cd-4fbc-a887-81c7ef7a3718 not found for user 437edd0f-12f4-420a-b535-86159dcf9c03
+[21:34:01 INF] HTTP POST /api/reservations/7cf388a9-e2cd-4fbc-a887-81c7ef7a3718/confirm responded 404 in 8.4721 ms
+[21:34:01 INF] HTTP GET /api/reservations/7cf388a9-e2cd-4fbc-a887-81c7ef7a3718 responded 200 in 10.9250 ms
+[21:34:01 INF] Reservation 5b7a80c8-a6a7-4acb-81bc-f76db02c0372 created: seat a70795da-8e8e-4bd0-aac2-4e7f69b8ee98, user ff16a94c-8097-4d1f-b93d-baca81e3bff1, expires 2026-12-20T17:44:00.8722461Z
+[21:34:01 INF] HTTP POST /api/reservations responded 201 in 7.1682 ms
+[21:34:01 INF] HTTP GET /lab/vulnerable/reservations/5b7a80c8-a6a7-4acb-81bc-f76db02c0372 responded 200 in 8.7959 ms
+[21:34:01 INF] Reservation d9a5e18c-725c-4ba7-be53-7a37750dd71d created: seat 1813fefe-ebce-4bb9-b6a8-8464acad952a, user b0a7bb50-e3ba-4435-b374-b37a59aa49ce, expires 2026-12-20T17:44:00.8722461Z
+[21:34:01 INF] HTTP POST /api/reservations responded 201 in 7.6146 ms
+[21:34:01 INF] HTTP GET /api/reservations/d9a5e18c-725c-4ba7-be53-7a37750dd71d responded 404 in 1.7079 ms
+[21:34:01 INF] HTTP GET /api/reservations/d9a5e18c-725c-4ba7-be53-7a37750dd71d responded 200 in 1.6129 ms
+  Passed Mənbə kodunda sərt kodlanmış açar və parol yoxdur [3 ms]
+  Passed appsettings.json-da məxfi məlumat yoxdur (JWT açarı, bağlantı sətri, parol) [10 ms]
+  Passed JWT açarı verilməyibsə tətbiq işə düşmür (fail fast) [113 ms]
+  Passed JWT açarı çox qısadırsa (<32 bayt) tətbiq işə düşmür [169 ms]
+  Passed Production mühitində Lab:Enabled=true olarsa tətbiq işə düşmür [67 ms]
+  Passed Lab endpointləri standart olaraq söndürülüb (404) [127 ms]
+  Passed MÜDAFİƏ: başqasının rezervasiyasını təsdiqləmək olmur (404), status dəyişmir [169 ms]
+  Passed ZƏİFLİK (IDOR): başqasının rezervasiyasının id-sini bilən hücumçu onu oxuya bilir [30 ms]
+  Passed MÜDAFİƏ (IDOR): başqasının rezervasiyası 404 qaytarır, öz rezervasiyası oxunur [25 ms]
+[21:34:01 INF] Reservation a6da2694-b84c-4629-a511-d5f470937145 created: seat ade3acad-bd1e-4350-8ef2-afa96e365609, user 4d8061f1-18c9-4438-935b-42f99bc1c517, expires 2026-12-20T17:44:00.8722461Z
+[21:34:01 INF] HTTP POST /api/reservations responded 201 in 5.2065 ms
+[21:34:01 INF] HTTP GET /api/reservations/a6da2694-b84c-4629-a511-d5f470937145 responded 404 in 1.6526 ms
+[21:34:01 INF] HTTP GET /api/reservations/944249ab-58c8-464a-9870-20a7a3dede9d responded 404 in 1.5136 ms
+[21:34:01 INF] Reservation d26d62d2-5b4a-40d8-9aa9-bb2ea77e7fd5 created: seat e2219697-326d-4570-bf0f-a4a57299cd45, user 612b47c5-5193-438e-9449-1ac3a76fe37d, expires 2026-12-20T17:44:00.8722461Z
+[21:34:01 INF] HTTP POST /api/reservations responded 201 in 5.7466 ms
+[21:34:01 INF] HTTP GET /api/reservations responded 200 in 9.8663 ms
+[21:34:01 INF] HTTP GET /api/reservations responded 200 in 2.4341 ms
+[21:34:01 INF] Reservation 80153ffa-c1b4-4729-8d3c-62bd89ed1c59 created: seat 167accee-a9be-43dc-bf7a-43fb0fca251a, user b789f030-9c44-438a-b90d-d8e00ad16558, expires 2026-12-20T17:44:00.8722461Z
+[21:34:01 INF] HTTP POST /api/reservations responded 201 in 7.2981 ms
+[21:34:01 INF] HTTP POST /lab/vulnerable/reservations/80153ffa-c1b4-4729-8d3c-62bd89ed1c59/confirm responded 200 in 4.2791 ms
+[21:34:01 INF] Reservation 41adaa77-e343-43f9-bec9-e1ac4f5631cc created: seat 513d9d58-a753-46b5-989e-ae4d084f52d7, user 35efea52-d3a4-486c-b9e9-1d4def5152f0, expires 2026-12-20T17:44:00.8722461Z
+[21:34:01 INF] HTTP POST /api/reservations responded 201 in 7.7941 ms
+[21:34:01 WRN] Cancel denied: reservation 41adaa77-e343-43f9-bec9-e1ac4f5631cc not found for user 7aeb4a1b-06fb-49a9-b570-8a2ad001649e
+[21:34:01 INF] HTTP POST /api/reservations/41adaa77-e343-43f9-bec9-e1ac4f5631cc/cancel responded 404 in 7.7971 ms
+[21:34:01 INF] Reservation 7ccc735c-242d-4fe8-b575-5c4fe6ebae20 created: seat 713a6952-9878-4f79-ad38-352e860b6a78, user ccf72190-3d6f-4722-9761-6af0cdd7625e, expires 2026-12-20T17:44:00.8722461Z
+[21:34:01 INF] HTTP POST /api/reservations responded 201 in 6.5079 ms
+[21:34:01 INF] HTTP POST /lab/vulnerable/reservations/7ccc735c-242d-4fe8-b575-5c4fe6ebae20/cancel responded 200 in 3.5030 ms
+[21:34:01 INF] Application is shutting down...
+[21:34:01 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:34:01 INF] Application started. Press Ctrl+C to shut down.
+[21:34:01 INF] Hosting environment: Testing
+[21:34:01 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:34:01 INF] User registered: 54f52006-5a27-4b89-8d3c-48833b6b8396
+[21:34:01 INF] HTTP POST /api/auth/register responded 201 in 93.6080 ms
+[21:34:01 INF] User logged in: 54f52006-5a27-4b89-8d3c-48833b6b8396
+[21:34:01 INF] HTTP POST /api/auth/login responded 200 in 87.9158 ms
+[21:34:01 WRN] Failed login attempt for l***@***
+[21:34:01 INF] HTTP POST /api/auth/login responded 401 in 83.5661 ms
+[21:34:01 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT * FROM table_that_does_not_exist
+[21:34:01 ERR] HTTP GET /lab/secure/crash responded 500 in 2.8592 ms
+Npgsql.PostgresException (0x80004005): 42P01: relation "table_that_does_not_exist" does not exist
+POSITION: 15
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.ExecuteSqlRawAsync(DatabaseFacade databaseFacade, String sql, IEnumerable`1 parameters, CancellationToken cancellationToken)
+   at SecureTicketApi.Lab.LabEndpoints.<>c.<<MapLabEndpoints>b__2_7>d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Lab/LabEndpoints.cs:line 184
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "table_that_does_not_exist" does not exist
+    Position: 15
+    File: parse_relation.c
+    Line: 1449
+    Routine: parserOpenTable
+[21:34:01 ERR] Unhandled exception. TraceId=0HNQUNTKRG1JG
+Npgsql.PostgresException (0x80004005): 42P01: relation "table_that_does_not_exist" does not exist
+POSITION: 15
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.ExecuteSqlRawAsync(DatabaseFacade databaseFacade, String sql, IEnumerable`1 parameters, CancellationToken cancellationToken)
+   at SecureTicketApi.Lab.LabEndpoints.<>c.<<MapLabEndpoints>b__2_7>d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Lab/LabEndpoints.cs:line 184
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Program.<>c.<<<Main>$>b__0_15>d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Program.cs:line 219
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "table_that_does_not_exist" does not exist
+    Position: 15
+    File: parse_relation.c
+    Line: 1449
+    Routine: parserOpenTable
+[21:34:01 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT * FROM table_that_does_not_exist
+[21:34:01 ERR] HTTP GET /lab/secure/crash responded 500 in 1.5165 ms
+Npgsql.PostgresException (0x80004005): 42P01: relation "table_that_does_not_exist" does not exist
+POSITION: 15
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.ExecuteSqlRawAsync(DatabaseFacade databaseFacade, String sql, IEnumerable`1 parameters, CancellationToken cancellationToken)
+   at SecureTicketApi.Lab.LabEndpoints.<>c.<<MapLabEndpoints>b__2_7>d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Lab/LabEndpoints.cs:line 184
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "table_that_does_not_exist" does not exist
+    Position: 15
+    File: parse_relation.c
+    Line: 1449
+    Routine: parserOpenTable
+[21:34:01 ERR] Unhandled exception. TraceId=0HNQUNTKRG1JH
+Npgsql.PostgresException (0x80004005): 42P01: relation "table_that_does_not_exist" does not exist
+POSITION: 15
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteNonQuery(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteNonQueryAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.ExecuteSqlRawAsync(DatabaseFacade databaseFacade, String sql, IEnumerable`1 parameters, CancellationToken cancellationToken)
+   at SecureTicketApi.Lab.LabEndpoints.<>c.<<MapLabEndpoints>b__2_7>d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Lab/LabEndpoints.cs:line 184
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Program.<>c.<<<Main>$>b__0_15>d.MoveNext() in /home/claude/SecureTicketApi/src/SecureTicketApi/Program.cs:line 219
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "table_that_does_not_exist" does not exist
+    Position: 15
+    File: parse_relation.c
+    Line: 1449
+    Routine: parserOpenTable
+[21:34:01 WRN] Failed login attempt for f***@***
+[21:34:01 INF] HTTP POST /api/auth/login responded 401 in 77.9431 ms
+  Passed MÜDAFİƏ (IDOR): mövcud olmayan id ilə başqasının id-si EYNİ cavabı verir (404) - varlıq bilinmir [26 ms]
+  Passed MÜDAFİƏ: istifadəçi yalnız öz rezervasiyalarını siyahıda görür [34 ms]
+  Passed ZƏİFLİK: hücumçu qurbanın rezervasiyasını təsdiqləyir [27 ms]
+  Passed MÜDAFİƏ: başqasının rezervasiyasını ləğv etmək olmur (404), yer qurbanda qalır [34 ms]
+  Passed ZƏİFLİK: hücumçu qurbanın rezervasiyasını ləğv edir və yeri boşaldır [25 ms]
+  Passed MÜDAFİƏ: parol, JWT token və tam e-poçt jurnala yazılmır; uğursuz giriş maskalı e-poçtla qeyd olunur [382 ms]
+  Passed MÜDAFİƏ: eyni xəta zamanı istifadəçi yalnız ümumi mesaj və traceId görür [17 ms]
+  Passed MÜDAFİƏ: xəta server jurnalına yazılır (araşdırma üçün), istifadəçiyə yox [10 ms]
+  Passed MÜDAFİƏ: log forging - e-poçtdakı yeni sətir simvolları jurnala keçmir [80 ms]
+[21:34:01 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT * FROM table_that_does_not_exist
+[21:34:01 ERR] HTTP GET /lab/vulnerable/crash responded 500 in 4.9786 ms
+[21:34:01 INF] Application is shutting down...
+[21:34:01 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:34:01 INF] Application started. Press Ctrl+C to shut down.
+[21:34:01 INF] Hosting environment: Testing
+[21:34:01 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:34:02 INF] HTTP GET /swagger/v1/swagger.json responded 200 in 104.3827 ms
+[21:34:02 INF] Application is shutting down...
+[21:34:02 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:34:02 INF] Application started. Press Ctrl+C to shut down.
+[21:34:02 INF] Hosting environment: Testing
+[21:34:02 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:34:02 INF] HTTP POST /api/reservations responded 400 in 11.0874 ms
+[21:34:02 INF] Reservation 4d5b4293-3124-41f0-9dd3-3a643dec9dc0 created: seat 4c2804ba-1d91-401c-96a8-60aedcb5fb84, user 0fa822f5-508f-47f6-bc87-3e95015cd00b, expires 2026-12-20T17:44:02.1597341Z
+[21:34:02 INF] HTTP POST /api/reservations responded 201 in 10.5283 ms
+[21:34:02 INF] HTTP POST /api/auth/register responded 400 in 10.0543 ms
+[21:34:02 INF] User registered: 72de9f1f-4d65-4156-ab39-90dda9f623c6
+[21:34:02 INF] HTTP POST /api/auth/register responded 201 in 80.5148 ms
+[21:34:02 INF] HTTP POST /lab/vulnerable/auth/register responded 201 in 84.3842 ms
+[21:34:02 INF] Reservation 4a38e7f2-5a03-4a30-a9cb-197dcced3f2f created: seat fa6ac377-1ee9-4412-8cd0-e92048366fd8, user 5cf0b798-1696-4d3d-8f3c-fe52d98e4f98, expires 2026-12-20T17:44:02.1597341Z
+[21:34:02 INF] HTTP POST /api/reservations responded 201 in 9.5080 ms
+[21:34:02 INF] HTTP GET /api/events/434efa10-4c7b-4d64-80bf-d1595f966aa2/seats responded 200 in 13.0106 ms
+[21:34:02 INF] Application is shutting down...
+[21:34:02 ERR] Failed executing DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:34:02 INF] Application started. Press Ctrl+C to shut down.
+[21:34:02 INF] Hosting environment: Testing
+[21:34:02 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:34:02 INF] HTTP GET /api/reservations responded 400 in 13.7642 ms
+  Passed ZƏİFLİK: zəif endpoint xəta zamanı stack trace və SQL mətnini istifadəçiyə göstərir [18 ms]
+  Passed Swagger/OpenAPI sənədi yaranır və JWT (Bearer) təhlükəsizlik sxemini təsvir edir [236 ms]
+  Passed MÜDAFİƏ: rezervasiya sorğusuna userId/status/expiresAtUtc qoşmaq olmur (400) [145 ms]
+  Passed MÜDAFİƏ: rezervasiyanın sahibi, statusu və bitmə vaxtı serverdə təyin olunur [41 ms]
+  Passed MÜDAFİƏ: qeydiyyat sorğusuna əlavə 'role' sahəsi qoşulsa sorğu rədd edilir, istifadəçi yaradılmır [16 ms]
+  Passed MÜDAFİƏ: adi qeydiyyat həmişə 'User' rolu ilə yaradılır [100 ms]
+  Passed ZƏİFLİK (Mass Assignment): qeydiyyatda role=Admin göndərən hücumçu administrator olur [90 ms]
+  Passed MÜDAFİƏ: seat siyahısı başqasının kimliyini göstərmir (yalnız IsAvailable) [37 ms]
+  Passed Səhifələmə: həddindən böyük və ya yanlış parametrlər rədd edilir (400)(query: "page=0&pageSize=10") [129 ms]
+[21:34:02 INF] HTTP GET /api/reservations responded 400 in 1.0764 ms
+[21:34:02 INF] HTTP GET /api/reservations responded 400 in 5.5569 ms
+[21:34:02 INF] HTTP POST /api/auth/register responded 400 in 8.2073 ms
+[21:34:02 INF] HTTP POST /api/auth/register responded 400 in 1.0451 ms
+[21:34:02 INF] HTTP POST /api/auth/register responded 400 in 1.7308 ms
+[21:34:02 INF] HTTP POST /api/auth/register responded 400 in 1.1185 ms
+[21:34:02 INF] HTTP POST /api/auth/register responded 400 in 0.8517 ms
+[21:34:02 INF] HTTP POST /api/auth/register responded 400 in 1.1004 ms
+[21:34:02 INF] HTTP POST /api/events responded 400 in 8.3289 ms
+[21:34:02 INF] HTTP POST /api/events responded 400 in 0.6817 ms
+  Passed Səhifələmə: həddindən böyük və ya yanlış parametrlər rədd edilir (400)(query: "page=-5&pageSize=10") [7 ms]
+  Passed Səhifələmə: həddindən böyük və ya yanlış parametrlər rədd edilir (400)(query: "page=1&pageSize=1000") [8 ms]
+  Passed Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: "a@example.com", password: "alllowercase12345") [10 ms]
+  Passed Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: "a@example.com", password: "short1A") [2 ms]
+  Passed Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: "not-an-email", password: "Str0ng-Test-Passw0rd!") [3 ms]
+  Passed Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: "a@example.com", password: "ALLUPPERCASE12345") [2 ms]
+  Passed Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: "a@example.com", password: "NoDigitsInThisPassword") [2 ms]
+  Passed Qeydiyyat: yanlış verilənlər rədd edilir (400)(email: "", password: "Str0ng-Test-Passw0rd!") [2 ms]
+  Passed Tədbir: keçmiş tarix və həddindən uzun ad rədd edilir (400) [14 ms]
+[21:34:02 INF] HTTP POST /api/reservations responded 400 in 7.4315 ms
+[21:34:02 INF] HTTP GET /api/reservations responded 200 in 4.8378 ms
+[21:34:02 INF] HTTP POST /api/reservations responded 404 in 2.5479 ms
+[21:34:02 INF] HTTP POST /api/reservations responded 400 in 1.0934 ms
+[21:34:02 INF] HTTP POST /api/reservations responded 400 in 1.0064 ms
+[21:34:02 INF] Application is shutting down...
+[21:34:02 ERR] Failed executing DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:34:03 INF] Application started. Press Ctrl+C to shut down.
+[21:34:03 INF] Hosting environment: Testing
+[21:34:03 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:34:03 INF] HTTP GET /api/events/82245ca6-5667-4b24-a7cf-c80ed428bec8/seats responded 400 in 13.1535 ms
+[21:34:03 INF] HTTP GET /api/events/83a29216-54d5-4e8f-b611-6a34eda9404c/seats responded 400 in 1.1655 ms
+[21:34:03 INF] HTTP GET /api/events/92adfc36-b97d-4592-b734-f0c60e7d3107/seats responded 400 in 5.5211 ms
+[21:34:03 INF] HTTP GET /api/events/45d11f66-dca3-4341-a6db-5512b0919a2d/seats responded 400 in 0.8038 ms
+[21:34:03 INF] HTTP GET /lab/vulnerable/events/1f6a7ee1-4e94-435c-a353-c5a0695cf2d7/seats/search responded 200 in 15.2843 ms
+[21:34:03 INF] HTTP GET /lab/vulnerable/events/1f6a7ee1-4e94-435c-a353-c5a0695cf2d7/seats/search responded 200 in 8.6519 ms
+[xUnit.net 00:00:17.00]     ZƏİFLİK: ' OR '1'='1 ilə axtarış bütün yerləri qaytarır (20 əvəzinə yalnız 1 gözlənilirdi) [FAIL]
+[xUnit.net 00:00:17.00]       Assert.Equal() Failure: Values differ
+[xUnit.net 00:00:17.00]       Expected: 20
+[xUnit.net 00:00:17.00]       Actual:   100
+[xUnit.net 00:00:17.00]       Stack Trace:
+[xUnit.net 00:00:17.00]         /home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/Tests/SqlInjectionTests.cs(27,0): at SecureTicketApi.Tests.Tests.SqlInjectionTests.Vulnerable_BooleanInjection_ReturnsAllSeats()
+[xUnit.net 00:00:17.01]         --- End of stack trace from previous location ---
+  Passed Rezervasiya: boş (Guid.Empty) seatId rədd edilir (400) [14 ms]
+  Passed Cavablarda istifadəçi və təhlükəsizlik başlıqları: nosniff, DENY, no-store [9 ms]
+  Passed Rezervasiya: mövcud olmayan yer -> 404 [6 ms]
+  Passed Rezervasiya: yanlış formatlı JSON və yanlış tip rədd edilir (400) [7 ms]
+  Passed MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: "' OR '1'='1") [145 ms]
+  Passed MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: "' UNION SELECT \"Email\" AS \"Value\" FROM \"Users"···) [17 ms]
+  Passed MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: "A1' --") [16 ms]
+  Passed MÜDAFİƏ: təhlükəli axtarış mətnləri doğrulama səviyyəsində rədd edilir (400)(payload: "A1; DROP TABLE \"Seats\"") [16 ms]
+  Failed ZƏİFLİK: ' OR '1'='1 ilə axtarış bütün yerləri qaytarır (20 əvəzinə yalnız 1 gözlənilirdi) [43 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 20
+Actual:   100
+  Stack Trace:
+     at SecureTicketApi.Tests.Tests.SqlInjectionTests.Vulnerable_BooleanInjection_ReturnsAllSeats() in /home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/Tests/SqlInjectionTests.cs:line 27
+--- End of stack trace from previous location ---
+[21:34:03 INF] HTTP GET /api/events/cfb16c85-af6f-4f18-87c0-62cf7361da40/seats responded 200 in 6.2733 ms
+[21:34:03 INF] HTTP GET /api/events/cfb16c85-af6f-4f18-87c0-62cf7361da40/seats responded 200 in 2.0756 ms
+[21:34:03 INF] HTTP GET /lab/vulnerable/events/bb1bad89-3db1-4311-8ee0-35dfe4c42c0a/seats/search responded 200 in 4.1116 ms
+[21:34:03 INF] Application is shutting down...
+[xUnit.net 00:00:17.10]   Finished:    SecureTicketApi.Tests
+  Passed MÜDAFİƏ: doğrulamadan keçən dəyər də parametr kimi göndərilir; normal axtarış düzgün işləyir [39 ms]
+  Passed ZƏİFLİK: UNION hücumu ilə istifadəçilərin e-poçt ünvanları oğurlanır [21 ms]
+Results File: /home/claude/SecureTicketApi/docs/test-results/test-results.trx
+
+Test Run Failed.
+Total tests: 85
+     Passed: 84
+     Failed: 1
+ Total time: 18.3505 Seconds
+VSTEST_ARTIFACTS_DIRECTORY environment variable was not found, falling back to a user-private temporary directory. This is most likely caused by an outdated Microsoft.NET.Test.Sdk package reference in the test project.

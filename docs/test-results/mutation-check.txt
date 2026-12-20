@@ -1,0 +1,33 @@
+MÜDAFİƏ POZMA YOXLAMASI (mutation check) - 2026-12-20
+Hər dəfə bir müdafiə qəsdən silinir, bütün 85 test işlədilir və düşən testlər qeyd olunur.
+
+== M1_atomar_sert_silinir
+Total tests: 85
+     Passed: 81
+     Failed: 4
+  Failed MÜDAFİƏ: təsdiqlənmiş (satılmış) yer başqası tərəfindən rezerv edilə bilmir
+  Failed MÜDAFİƏ: müddət bitəndən sonra yer başqasına açılır, köhnə sahib artıq təsdiqləyə bilmir
+  Failed MÜDAFİƏ: 20 istifadəçi eyni yeri eyni anda tutmağa çalışır -> düz 1 qalib
+  Failed MÜDAFİƏ: iki istifadəçi A12-ni eyni anda rezerv edir -> yalnız biri uğurlu olur
+
+== M2_IDOR_suzgec_silinir
+Total tests: 85
+     Passed: 81
+     Failed: 4
+  Failed MÜDAFİƏ: başqasının rezervasiyasını təsdiqləmək olmur (404), status dəyişmir
+  Failed MÜDAFİƏ (IDOR): başqasının rezervasiyası 404 qaytarır, öz rezervasiyası oxunur
+  Failed MÜDAFİƏ (IDOR): mövcud olmayan id ilə başqasının id-si EYNİ cavabı verir (404) - varlıq bilinmir
+  Failed MÜDAFİƏ: başqasının rezervasiyasını ləğv etmək olmur (404), yer qurbanda qalır
+
+== M3_muddet_yoxlamasi_silinir
+Total tests: 85
+     Passed: 84
+     Failed: 1
+  Failed MÜDAFİƏ: müddəti bitmiş rezervasiya təsdiqlənmir (server saatına görə)
+
+== M4_rate_limit_silinir
+Total tests: 85
+     Passed: 84
+     Failed: 1
+  Failed MÜDAFİƏ: eyni istifadəçinin 12 rezervasiya sorğusundan yalnız 5-i limitdən keçir, qalanı 429 alır
+

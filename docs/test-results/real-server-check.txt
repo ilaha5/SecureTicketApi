@@ -1,0 +1,48 @@
+REAL SERVER YOXLAMASI (Kestrel, Production mühiti, real HTTPS) - 2026-12-20T17:43:04Z
+Qeyd: bu yoxlama testlərdən ayrıdır; tətbiq real server kimi işə salınıb və curl ilə sorğular göndərilib.
+(Sandbox üçün müvəqqəti öz-imzalı sertifikat istifadə olunub, ona görə curl -k ilə.)
+
+### 1) HTTP sorğusu HTTPS-ə yönləndirilir
+HTTP/1.1 307 Temporary Redirect
+Location: https://ticket.test:5443/api/events
+
+### 2) HTTPS cavabında təhlükəsizlik başlıqları (token olmadan -> 401)
+HTTP/2 401 
+content-type: application/problem+json; charset=utf-8
+cache-control: no-store
+strict-transport-security: max-age=2592000
+x-content-type-options: nosniff
+x-frame-options: DENY
+referrer-policy: no-referrer
+
+### 3) Giriş etmiş admin üçün də Swagger və lab endpointləri Production-da MÖVCUD DEYİL (404)
+GET /swagger/index.html (admin tokeni ilə) -> HTTP 404
+GET /lab/vulnerable/crash (admin tokeni ilə)  -> HTTP 404
+
+### 4) Admin kimi giriş; cavabda parol və ya heş yoxdur
+{'accessToken': 'eyJhbGciOiJIUzI1NiIsInR5...', 'expiresAtUtc': '2026-12-20T17:58:05.02209Z'}
+
+### 5) Qeydiyyatda 'role':'Admin' göndərilir -> rədd edilir, daxili tip adı göstərilmir
+{"title":"One or more validation errors occurred.","status":400,"errors":{"request":["The request field is required."],"$.role":["The value is invalid or the field is not allowed."]},"traceId":"00-9777341767598d7b3e6b8ec9ecec3f27-1383e589b44705c4-00"}
+HTTP 400
+
+### 6) Pozuq JSON -> 400, parser detalı göstərilmir
+{"title":"One or more validation errors occurred.","status":400,"errors":{"$":["The value is invalid or the field is not allowed."],"request":["The request field is required."]},"traceId":"00-84bd79a0396c2d5f6cfd57f29d117f4f-8cd3909a0eefb7d0-00"}
+HTTP 400
+
+### 7) Rezervasiya, ikiqat rezerv cəhdi və başqa istifadəçinin müdaxiləsi (IDOR)
+alice yeri rezerv etdi: status = Pending, id = 21cf8779...
+bob EYNİ yeri rezerv edir                 -> HTTP 409 (gözlənilən 409)
+bob alice-in rezervasiyasını ləğv edir     -> HTTP 404 (gözlənilən 404)
+bob alice-in rezervasiyasını oxuyur        -> HTTP 404 (gözlənilən 404)
+alice öz rezervasiyasını təsdiqləyir      -> HTTP 200 (gözlənilən 200)
+alice ikinci dəfə təsdiqləyir (status keçidi) -> HTTP 409 (gözlənilən 409)
+
+### 8) Giriş cəhdlərinin sayı məhduddur (brute force-a qarşı): səhv parolla ardıcıl cəhdlər
+HTTP/2 401   (cəhd 1)
+HTTP/2 401   (cəhd 2)
+HTTP/2 429  retry-after: 60  (cəhd 3)
+HTTP/2 429  retry-after: 60  (cəhd 4)
+HTTP/2 429  retry-after: 60  (cəhd 5)
+HTTP/2 429  retry-after: 60  (cəhd 6)
+HTTP/2 429  retry-after: 60  (cəhd 7)

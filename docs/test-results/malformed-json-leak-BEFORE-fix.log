@@ -1,0 +1,57 @@
+Test run for /home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/bin/Debug/net10.0/SecureTicketApi.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.5+1b188a7b0a (64-bit .NET 10.0.16)
+[xUnit.net 00:00:00.11]   Discovering: SecureTicketApi.Tests
+[xUnit.net 00:00:00.17]   Discovered:  SecureTicketApi.Tests
+[xUnit.net 00:00:00.21]   Starting:    SecureTicketApi.Tests
+[21:41:35 ERR] Failed executing DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+[21:41:35 INF] Application started. Press Ctrl+C to shut down.
+[21:41:35 INF] Hosting environment: Testing
+[21:41:35 INF] Content root path: /home/claude/SecureTicketApi/src/SecureTicketApi
+[21:41:36 INF] HTTP POST /api/auth/register responded 400 in 83.6868 ms
+[xUnit.net 00:00:02.41]     MÜDAFİƏ: yanlış JSON və naməlum sahə cavabı daxili .NET tip adlarını və parser detallarını göstərmir(json: "{bu json deyil") [FAIL]
+[xUnit.net 00:00:02.41]       Assert.DoesNotContain() Failure: Sub-string found
+[xUnit.net 00:00:02.41]                                        ↓ (pos 211)
+[xUnit.net 00:00:02.41]       String: ···"d a '\\"'. Path: $ | LineNumber: 0 | ByteP"···
+[xUnit.net 00:00:02.42]       Found:  "LineNumber"
+[xUnit.net 00:00:02.42]       Stack Trace:
+[xUnit.net 00:00:02.42]         /home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/Tests/InputAndErrorHandlingTests.cs(209,0): at SecureTicketApi.Tests.Tests.ErrorHandlingAndLoggingTests.Secure_MalformedRequest_DoesNotLeakInternalDetails(String json)
+[xUnit.net 00:00:02.42]         --- End of stack trace from previous location ---
+[21:41:36 INF] HTTP POST /api/auth/register responded 400 in 10.9846 ms
+[xUnit.net 00:00:02.43]     MÜDAFİƏ: yanlış JSON və naməlum sahə cavabı daxili .NET tip adlarını və parser detallarını göstərmir(json: "{\"email\":\"x@example.test\",\"password\":\"Str0n"···) [FAIL]
+[xUnit.net 00:00:02.43]       Assert.DoesNotContain() Failure: Sub-string found
+[xUnit.net 00:00:02.43]                                       ↓ (pos 273)
+[xUnit.net 00:00:02.43]       String: ···" contained in type 'SecureTicketApi.Dtos."···
+[xUnit.net 00:00:02.43]       Found:  "SecureTicketApi"
+[xUnit.net 00:00:02.43]       Stack Trace:
+[xUnit.net 00:00:02.43]         /home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/Tests/InputAndErrorHandlingTests.cs(206,0): at SecureTicketApi.Tests.Tests.ErrorHandlingAndLoggingTests.Secure_MalformedRequest_DoesNotLeakInternalDetails(String json)
+[xUnit.net 00:00:02.43]         --- End of stack trace from previous location ---
+[21:41:36 INF] Application is shutting down...
+[xUnit.net 00:00:02.48]   Finished:    SecureTicketApi.Tests
+  Failed MÜDAFİƏ: yanlış JSON və naməlum sahə cavabı daxili .NET tip adlarını və parser detallarını göstərmir(json: "{bu json deyil") [1 s]
+  Error Message:
+   Assert.DoesNotContain() Failure: Sub-string found
+                                 ↓ (pos 211)
+String: ···"d a '\\"'. Path: $ | LineNumber: 0 | ByteP"···
+Found:  "LineNumber"
+  Stack Trace:
+     at SecureTicketApi.Tests.Tests.ErrorHandlingAndLoggingTests.Secure_MalformedRequest_DoesNotLeakInternalDetails(String json) in /home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/Tests/InputAndErrorHandlingTests.cs:line 209
+--- End of stack trace from previous location ---
+  Failed MÜDAFİƏ: yanlış JSON və naməlum sahə cavabı daxili .NET tip adlarını və parser detallarını göstərmir(json: "{\"email\":\"x@example.test\",\"password\":\"Str0n"···) [19 ms]
+  Error Message:
+   Assert.DoesNotContain() Failure: Sub-string found
+                                ↓ (pos 273)
+String: ···" contained in type 'SecureTicketApi.Dtos."···
+Found:  "SecureTicketApi"
+  Stack Trace:
+     at SecureTicketApi.Tests.Tests.ErrorHandlingAndLoggingTests.Secure_MalformedRequest_DoesNotLeakInternalDetails(String json) in /home/claude/SecureTicketApi/tests/SecureTicketApi.Tests/Tests/InputAndErrorHandlingTests.cs:line 206
+--- End of stack trace from previous location ---
+
+Test Run Failed.
+Total tests: 2
+     Failed: 2
+ Total time: 2.9154 Seconds
+VSTEST_ARTIFACTS_DIRECTORY environment variable was not found, falling back to a user-private temporary directory. This is most likely caused by an outdated Microsoft.NET.Test.Sdk package reference in the test project.

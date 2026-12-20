@@ -13,7 +13,7 @@ namespace SecureTicketApi.Tests.Infrastructure;
 /// Testlər üçün tətbiqi yaddaşda işə salır. Hər fabrik ÖZ verilənlər bazasını (ticket_test_xxx) yaradır və sonda silir.
 /// Verilənlər bazası MOCK deyil: real PostgreSQL işlədilir, çünki race condition yalnız real DB-də görünür.
 /// </summary>
-public sealed class ApiFactory : WebApplicationFactory<Program>
+public class ApiFactory : WebApplicationFactory<Program>
 {
     public const string JwtKey = "test-only-signing-key-0123456789-abcdefghijklmnop";   // yalnız testlər üçün, heç bir real sistemdə istifadə olunmur
     public const string TestPassword = "Str0ng-Test-Passw0rd!";

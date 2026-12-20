@@ -110,3 +110,40 @@ public sealed class GlobalExceptionHandler(ILogger<GlobalExceptionHandler> logge
         return await problemDetails.TryWriteAsync(new ProblemDetailsContext { HttpContext = httpContext, ProblemDetails = problem });
     }
 }
+
+// ---------------------------------------------------------------------------
+// Yanlış sorğu (məs. pozuq JSON, naməlum sahə) üçün TƏHLÜKƏSİZ 400 cavabı.
+// Standart cavab JSON parser-in daxili mesajını və .NET tip adını (namespace, sinif) göstərirdi.
+// Burada isə istisnadan gələn mətnlər ümumi mesajla əvəz olunur, yalnız bizim yazdığımız
+// doğrulama mesajları olduğu kimi qalır. (JSON parser-in mətnləri "$" ilə başlayan açarlarla gəlir.)
+// ---------------------------------------------------------------------------
+public static class SafeValidationResponse
+{
+    private const string GenericMessage = "The value is invalid or the field is not allowed.";
+
+    public static IActionResult Create(ActionContext context)
+    {
+        var errors = new Dictionary<string, string[]>();
+        foreach (var (key, entry) in context.ModelState)
+        {
+            if (entry.Errors.Count == 0) continue;
+
+            // JSON oxuma xətalarının açarı "$" ilə başlayır ("$", "$.role" kimi). Onların mətnini JSON parser yazır
+            // və daxili tip adlarını göstərə bilər, ona görə hamısı ümumi mesajla əvəz olunur.
+            var fromJsonParser = key.StartsWith('$');
+
+            errors[key] = entry.Errors
+                .Select(e => !fromJsonParser && e.Exception is null && !string.IsNullOrWhiteSpace(e.ErrorMessage) ? e.ErrorMessage : GenericMessage)
+                .Distinct()
+                .ToArray();
+        }
+
+        var problem = new ValidationProblemDetails(errors)
+        {
+            Status = StatusCodes.Status400BadRequest,
+            Title = "One or more validation errors occurred."
+        };
+        problem.Extensions["traceId"] = System.Diagnostics.Activity.Current?.Id ?? context.HttpContext.TraceIdentifier;
+        return new BadRequestObjectResult(problem);
+    }
+}

@@ -148,6 +148,7 @@ builder.Services.AddRateLimiter(options =>
 // 6) CONTROLLER-LƏR, GİRİŞ YOXLAMASI, XƏTA EMALI, SWAGGER
 // ---------------------------------------------------------------------------
 builder.Services.AddControllers(options => options.Filters.Add<ValidationFilter>())
+    .ConfigureApiBehaviorOptions(options => options.InvalidModelStateResponseFactory = SafeValidationResponse.Create)
     .AddJsonOptions(options =>
     {
         // Sorğuda tanımadığımız sahə (məs. "role", "userId") varsa sorğu rədd edilir -> Mass Assignment-ə qarşı əlavə qat
