@@ -1,9 +1,9 @@
 digraph ERD {
-  rankdir=LR;
-  graph [fontname="DejaVu Sans", pad=0.3, nodesep=0.7, ranksep=1.2, labelloc=t, fontsize=18,
+  rankdir=TB;
+  graph [fontname="DejaVu Sans", pad=0.3, nodesep=0.5, ranksep=0.55, labelloc=t, fontsize=18,
          label="Verilənlər bazasının strukturu (PostgreSQL)"];
-  node  [fontname="DejaVu Sans", fontsize=11, shape=none, margin=0];
-  edge  [fontname="DejaVu Sans", fontsize=10, color="#555555"];
+  node  [fontname="DejaVu Sans", fontsize=14, shape=none, margin=0];
+  edge  [fontname="DejaVu Sans", fontsize=13, color="#555555"];
 
   Users [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" BGCOLOR="white">
     <TR><TD BGCOLOR="#2c6fbb" COLSPAN="2"><FONT COLOR="white"><B>Users</B></FONT></TD></TR>

@@ -1,0 +1,28 @@
+digraph states {
+  rankdir=LR; fontname="DejaVu Sans"; fontsize=12; nodesep=0.5; ranksep=0.9; pad=0.3;
+  node [fontname="DejaVu Sans", fontsize=12, shape=box, style="rounded,filled", fillcolor="#EEF3FA", color="#4A6FA5", penwidth=1.4];
+  edge [fontname="DejaVu Sans", fontsize=10, color="#555555", arrowsize=0.8];
+
+  subgraph cluster_seat {
+    label="Yerin (Seat) vəziyyətləri"; style="rounded"; color="#4A6FA5"; fontsize=13;
+    Available [label="Available\n(boşdur)", fillcolor="#E3F4E5", color="#3C8D40"];
+    Held      [label="Held\n(10 dəq tutulub)", fillcolor="#FFF3D6", color="#C28A00"];
+    Booked    [label="Booked\n(satılıb)", fillcolor="#FBE3E3", color="#B03030"];
+    Available -> Held   [label="rezerv et\n(atomar UPDATE)"];
+    Held -> Booked      [label="sahibi təsdiqləyir\n(müddət bitməyib)"];
+    Held -> Available   [label="ləğv və ya\nmüddət bitdi"];
+    Booked -> Available [label="təsdiqlənmiş\nrezerv ləğv edilir"];
+  }
+
+  subgraph cluster_res {
+    label="Rezervasiyanın (Reservation) vəziyyətləri"; style="rounded"; color="#4A6FA5"; fontsize=13;
+    Pending   [label="Pending\n(gözləyir)", fillcolor="#FFF3D6", color="#C28A00"];
+    Confirmed [label="Confirmed\n(təsdiqlənib)", fillcolor="#E3F4E5", color="#3C8D40"];
+    Cancelled [label="Cancelled\n(ləğv edilib)", fillcolor="#EDEDED", color="#777777"];
+    Expired   [label="Expired\n(müddəti bitib)", fillcolor="#EDEDED", color="#777777"];
+    Pending -> Confirmed [label="təsdiq"];
+    Pending -> Cancelled [label="ləğv"];
+    Pending -> Expired   [label="müddət bitdi"];
+    Confirmed -> Cancelled [label="ləğv"];
+  }
+}
