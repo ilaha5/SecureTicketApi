@@ -1,0 +1,17 @@
+# PostgreSQL verilənlər bazasını Docker ilə işə salır:  docker compose up -d
+# Parol ".env" faylından oxunur (nümunə: .env.example).
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ticket
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?.env faylında POSTGRES_PASSWORD təyin edin}
+      POSTGRES_DB: ticketdb
+    ports:
+      - "127.0.0.1:5432:5432"   # yalnız bu kompüterdən əlçatandır
+    volumes:
+      - ticket_pgdata:/var/lib/postgresql/data
+
+volumes:
+  ticket_pgdata:

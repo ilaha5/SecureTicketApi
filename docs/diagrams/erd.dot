@@ -1,0 +1,53 @@
+digraph ERD {
+  rankdir=LR;
+  graph [fontname="DejaVu Sans", pad=0.3, nodesep=0.7, ranksep=1.2, labelloc=t, fontsize=18,
+         label="Verilənlər bazasının strukturu (PostgreSQL)"];
+  node  [fontname="DejaVu Sans", fontsize=11, shape=none, margin=0];
+  edge  [fontname="DejaVu Sans", fontsize=10, color="#555555"];
+
+  Users [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" BGCOLOR="white">
+    <TR><TD BGCOLOR="#2c6fbb" COLSPAN="2"><FONT COLOR="white"><B>Users</B></FONT></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>PK</B> Id</TD><TD ALIGN="LEFT">uuid</TD></TR>
+    <TR><TD ALIGN="LEFT">Email (unique)</TD><TD ALIGN="LEFT">varchar(254)</TD></TR>
+    <TR><TD ALIGN="LEFT">PasswordHash</TD><TD ALIGN="LEFT">varchar(512)</TD></TR>
+    <TR><TD ALIGN="LEFT">Role</TD><TD ALIGN="LEFT">User | Admin</TD></TR>
+    <TR><TD ALIGN="LEFT">CreatedAtUtc</TD><TD ALIGN="LEFT">timestamptz</TD></TR>
+  </TABLE>>];
+
+  Events [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" BGCOLOR="white">
+    <TR><TD BGCOLOR="#2c6fbb" COLSPAN="2"><FONT COLOR="white"><B>Events</B></FONT></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>PK</B> Id</TD><TD ALIGN="LEFT">uuid</TD></TR>
+    <TR><TD ALIGN="LEFT">Name, Venue</TD><TD ALIGN="LEFT">varchar(200)</TD></TR>
+    <TR><TD ALIGN="LEFT">StartsAtUtc</TD><TD ALIGN="LEFT">timestamptz</TD></TR>
+    <TR><TD ALIGN="LEFT">CreatedByUserId</TD><TD ALIGN="LEFT">uuid</TD></TR>
+    <TR><TD ALIGN="LEFT">CreatedAtUtc</TD><TD ALIGN="LEFT">timestamptz</TD></TR>
+  </TABLE>>];
+
+  Seats [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" BGCOLOR="white">
+    <TR><TD BGCOLOR="#1e8449" COLSPAN="2"><FONT COLOR="white"><B>Seats</B></FONT></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>PK</B> Id</TD><TD ALIGN="LEFT">uuid</TD></TR>
+    <TR><TD ALIGN="LEFT"><B>FK</B> EventId</TD><TD ALIGN="LEFT">uuid</TD></TR>
+    <TR><TD ALIGN="LEFT">Label (unique per event)</TD><TD ALIGN="LEFT">varchar(8)</TD></TR>
+    <TR><TD ALIGN="LEFT">Status</TD><TD ALIGN="LEFT">Available | Held | Booked</TD></TR>
+    <TR><TD ALIGN="LEFT">HeldByUserId</TD><TD ALIGN="LEFT">uuid, null</TD></TR>
+    <TR><TD ALIGN="LEFT">ReservationId</TD><TD ALIGN="LEFT">uuid, null</TD></TR>
+    <TR><TD ALIGN="LEFT">HoldExpiresAtUtc</TD><TD ALIGN="LEFT">timestamptz, null</TD></TR>
+    <TR><TD ALIGN="LEFT" COLSPAN="2"><I>CHECK CK_Seats_State</I></TD></TR>
+  </TABLE>>];
+
+  Reservations [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4" BGCOLOR="white">
+    <TR><TD BGCOLOR="#1e8449" COLSPAN="2"><FONT COLOR="white"><B>Reservations</B></FONT></TD></TR>
+    <TR><TD ALIGN="LEFT"><B>PK</B> Id</TD><TD ALIGN="LEFT">uuid</TD></TR>
+    <TR><TD ALIGN="LEFT"><B>FK</B> SeatId</TD><TD ALIGN="LEFT">uuid</TD></TR>
+    <TR><TD ALIGN="LEFT"><B>FK</B> UserId</TD><TD ALIGN="LEFT">uuid</TD></TR>
+    <TR><TD ALIGN="LEFT">Status</TD><TD ALIGN="LEFT">Pending | Confirmed | Cancelled | Expired</TD></TR>
+    <TR><TD ALIGN="LEFT">CreatedAtUtc</TD><TD ALIGN="LEFT">timestamptz</TD></TR>
+    <TR><TD ALIGN="LEFT">ExpiresAtUtc</TD><TD ALIGN="LEFT">timestamptz</TD></TR>
+    <TR><TD ALIGN="LEFT">ConfirmedAtUtc</TD><TD ALIGN="LEFT">timestamptz, null</TD></TR>
+    <TR><TD ALIGN="LEFT">CancelledAtUtc</TD><TD ALIGN="LEFT">timestamptz, null</TD></TR>
+  </TABLE>>];
+
+  Events -> Seats [label="1 : N", arrowhead=crow];
+  Seats -> Reservations [label="1 : N", arrowhead=crow];
+  Users -> Reservations [label="1 : N", arrowhead=crow];
+}

@@ -1,0 +1,14 @@
+# Build nəticələri
+bin/
+obj/
+.vs/
+.idea/
+*.user
+
+# MƏXFİ FAYLLAR - heç vaxt Git-ə əlavə edilməməlidir
+.env
+secrets.json
+appsettings.*.local.json
+
+# Test nəticələri
+TestResults/

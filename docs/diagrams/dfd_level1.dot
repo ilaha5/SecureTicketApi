@@ -1,0 +1,54 @@
+digraph DFD1 {
+  rankdir=LR;
+  graph [fontname="DejaVu Sans", pad=0.3, nodesep=0.55, ranksep=1.3, labelloc=t, fontsize=18,
+         label="DFD səviyyə 1 - Təhlükəsiz bilet rezervasiyası API-si (etibar sərhədləri ilə)"];
+  node  [fontname="DejaVu Sans", fontsize=12];
+  edge  [fontname="DejaVu Sans", fontsize=10];
+
+  subgraph cluster_internet {
+    label="Etibarsız zona (İnternet)"; labeljust=l; style=dashed; color="#c0392b"; fontcolor="#c0392b"; fontsize=13;
+    E1 [shape=box, style=filled, fillcolor="#fdebd0", label="E1\nİstifadəçi\n(müştəri)"];
+    E2 [shape=box, style=filled, fillcolor="#fdebd0", label="E2\nAdministrator"];
+  }
+
+  subgraph cluster_app {
+    label="Etibar sərhədi 1: API serveri (ASP.NET Core) - HTTPS, JWT, doğrulama, rate limiting"; labeljust=l;
+    style=dashed; color="#2c6fbb"; fontcolor="#2c6fbb"; fontsize=13;
+    P1 [shape=ellipse, style=filled, fillcolor="#d6eaf8", label="1.0\nAutentifikasiya\n(qeydiyyat, giriş, JWT)"];
+    P2 [shape=ellipse, style=filled, fillcolor="#d6eaf8", label="2.0\nTədbir və yer\nidarəsi (Admin)"];
+    P3 [shape=ellipse, style=filled, fillcolor="#d6eaf8", label="3.0\nBoş yerlərə\nbaxış / axtarış"];
+    P4 [shape=ellipse, style=filled, fillcolor="#aed6f1", label="4.0\nRezervasiya idarəsi\n(rezerv, təsdiq, ləğv)\natomar əməliyyatlar"];
+    P5 [shape=ellipse, style=filled, fillcolor="#d6eaf8", label="5.0\nMüddəti bitmişlərin\ntəmizlənməsi\n(arxa plan)"];
+  }
+
+  subgraph cluster_data {
+    label="Etibar sərhədi 2: verilənlər zonası"; labeljust=l; style=dashed; color="#1e8449"; fontcolor="#1e8449"; fontsize=13;
+    D1 [shape=none, margin=0, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" BGCOLOR="#d5f5e3"><TR><TD SIDES="TB" BORDER="2">D1  İstifadəçilər<BR/>(parol heşi, rol)</TD></TR></TABLE>>];
+    D2 [shape=none, margin=0, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" BGCOLOR="#d5f5e3"><TR><TD SIDES="TB" BORDER="2">D2  Tədbirlər və yerlər<BR/>(yerin vəziyyəti, tutma müddəti)</TD></TR></TABLE>>];
+    D3 [shape=none, margin=0, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" BGCOLOR="#d5f5e3"><TR><TD SIDES="TB" BORDER="2">D3  Rezervasiyalar<BR/>(status, sahib, müddət)</TD></TR></TABLE>>];
+    D4 [shape=none, margin=0, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" BGCOLOR="#d5f5e3"><TR><TD SIDES="TB" BORDER="2">D4  Təhlükəsizlik jurnalı<BR/>(parolsuz, tokensiz)</TD></TR></TABLE>>];
+  }
+
+  E1 -> P1 [label="F1 e-poçt, parol"];
+  P1 -> E1 [label="F2 JWT access token"];
+  P1 -> D1 [label="F3 yeni istifadəçi,\nparol heşi"];
+  D1 -> P1 [label="F4 heş yoxlaması"];
+
+  E2 -> P2 [label="F5 yeni tədbir\n(JWT + DTO)"];
+  P2 -> D2 [label="F6 tədbir + yerlər"];
+
+  E1 -> P3 [label="F7 sorğu (JWT, filtr)"];
+  D2 -> P3 [label="F8 yerlərin vəziyyəti"];
+  P3 -> E1 [label="F9 SeatDto siyahısı"];
+
+  E1 -> P4 [label="F10 rezerv / təsdiq / ləğv\n(JWT + DTO)"];
+  P4 -> E1 [label="F11 ReservationDto /\nProblemDetails"];
+  P4 -> D2 [label="F12 atomar UPDATE:\nyerin statusu", dir=both];
+  P4 -> D3 [label="F13 rezervasiya\nyazılır / oxunur", dir=both];
+
+  P5 -> D2 [label="F14 tutmanı azad et"];
+  P5 -> D3 [label="F15 Expired işarələ"];
+
+  P1 -> D4 [label="F16 giriş cəhdləri", style=dotted];
+  P4 -> D4 [label="F17 rezervasiya hadisələri", style=dotted];
+}

@@ -1,0 +1,32 @@
+digraph DFD0 {
+  rankdir=LR;
+  graph [fontname="DejaVu Sans", pad=0.3, nodesep=0.6, ranksep=1.4, labelloc=t, fontsize=16,
+         label="DFD səviyyə 0 (kontekst diaqramı) - Təhlükəsiz bilet rezervasiyası API-si"];
+  node  [fontname="DejaVu Sans", fontsize=12];
+  edge  [fontname="DejaVu Sans", fontsize=10];
+
+  subgraph cluster_internet {
+    label="Etibarsız zona (İnternet)"; labeljust=l; style=dashed; color="#c0392b"; fontcolor="#c0392b"; fontsize=12;
+    E1 [shape=box, style=filled, fillcolor="#fdebd0", label="E1\nİstifadəçi (müştəri)"];
+    E2 [shape=box, style=filled, fillcolor="#fdebd0", label="E2\nAdministrator"];
+  }
+
+  subgraph cluster_app {
+    label="Etibar sərhədi 1: API serveri"; labeljust=l; style=dashed; color="#2c6fbb"; fontcolor="#2c6fbb"; fontsize=12;
+    P0 [shape=circle, style=filled, fillcolor="#d6eaf8", width=2.2, fixedsize=true,
+        label="0\nBilet\nrezervasiyası\nAPI-si"];
+  }
+
+  subgraph cluster_data {
+    label="Etibar sərhədi 2: verilənlər zonası"; labeljust=l; style=dashed; color="#1e8449"; fontcolor="#1e8449"; fontsize=12;
+    DB [shape=none, margin=0, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" BGCOLOR="#d5f5e3"><TR><TD SIDES="TB" BORDER="2">PostgreSQL<BR/>istifadəçilər, tədbirlər,<BR/>yerlər, rezervasiyalar</TD></TR></TABLE>>];
+    LOG [shape=none, margin=0, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" BGCOLOR="#d5f5e3"><TR><TD SIDES="TB" BORDER="2">Təhlükəsizlik<BR/>jurnalı (Serilog)</TD></TR></TABLE>>];
+  }
+
+  E1 -> P0 [label="qeydiyyat, giriş,\nyerlərə baxış, rezerv,\ntəsdiq, ləğv"];
+  P0 -> E1 [label="JWT token, boş yerlər,\nrezervasiya nəticəsi"];
+  E2 -> P0 [label="tədbir yaratma"];
+  P0 -> DB [label="oxu / yaz"];
+  DB -> P0 [label="məlumatlar"];
+  P0 -> LOG [label="təhlükəsizlik\nhadisələri"];
+}
